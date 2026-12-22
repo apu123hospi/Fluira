@@ -1,0 +1,5 @@
+# Los archivos se guardan tal cual: si cambia un solo byte, Fluira rechaza la descarga.
+*.exe binary
+*.zip binary
+*.png binary
+version.json -text

@@ -1,0 +1,14 @@
+{
+  "version": "3.2.0",
+  "file": "versiones/Fluira-3.2.0.exe",
+  "size": 1522688,
+  "sha256": "24951f5ba0e956fa9f34c0f6077571cadbc3cf7db1884e46318afc76d7371f27",
+  "date": "2026-12-22",
+  "notes": [
+    "Fluira se actualiza sola o te avisa: ya no hay que descargar nada a mano.",
+    "Limpiezas de memoria programadas: cada cierto tiempo o a la hora que digas, con ideas listas para usar.",
+    "El widget de música se arrastra suave, se pega a los bordes y se desliza al soltarlo.",
+    "En Volumen eliges en qué altavoces o auriculares se hacen los cambios, o en todos a la vez.",
+    "Aparecen más juegos de Epic, también los que usan otro lanzador."
+  ]
+}
