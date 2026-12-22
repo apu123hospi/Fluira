@@ -1,14 +1,15 @@
 {
-  "version": "3.2.0",
-  "file": "versiones/Fluira-3.2.0.exe",
-  "size": 1522688,
-  "sha256": "24951f5ba0e956fa9f34c0f6077571cadbc3cf7db1884e46318afc76d7371f27",
+  "version": "3.3.0",
+  "file": "versiones/Fluira-3.3.0.exe",
+  "size": 1971200,
+  "sha256": "a34d007082dcff0cef5e1d7e02cf71f99fa31e0ee3c175f688ad02cc0853c5bc",
   "date": "2026-12-22",
   "notes": [
-    "Fluira se actualiza sola o te avisa: ya no hay que descargar nada a mano.",
-    "Limpiezas de memoria programadas: cada cierto tiempo o a la hora que digas, con ideas listas para usar.",
-    "El widget de música se arrastra suave, se pega a los bordes y se desliza al soltarlo.",
-    "En Volumen eliges en qué altavoces o auriculares se hacen los cambios, o en todos a la vez.",
-    "Aparecen más juegos de Epic, también los que usan otro lanzador."
+    "Tu propia barra de tareas, con 23 modelos: eliges qué lleva y dónde, con widgets, tus juegos y los atajos de Fluira.",
+    "Discord: un botón para silenciarte desde la barra, un overlay a tu gusto y un atajo que abre el menú del juego para poder pulsarlo.",
+    "Música: la letra de cinco formas, la barra de la canción se arrastra y puedes cambiar el volumen de Spotify.",
+    "Cursores animados y 21 rastros para el ratón.",
+    "Elige qué llevan el widget de música y la ventanita junto al reloj, que ahora también tiene música.",
+    "Ponle el logo que quieras a cada juego y aplicación."
   ]
 }

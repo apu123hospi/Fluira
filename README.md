@@ -15,10 +15,12 @@ Gratis y sin instalar nada: descomprime el zip y abre `Fluira.exe`.
   se ponen al abrirlo y se quitan al cerrarlo.
 - **Rendimiento y overlay.** Gráficas del equipo en directo, y FPS, temperaturas y ping encima del juego.
 - **Memoria.** Libera la RAM a mano, al llenarse o a las horas que digas.
+- **Barra de tareas.** Una propia en el sitio de la de Windows, con 23 modelos. Eliges qué lleva: tus juegos, widgets, música y atajos.
+- **Discord.** Un botón o un atajo para silenciarte, y un overlay a tu gusto encima del juego.
 - **Crosshair.** Una mirilla en el centro de la pantalla, distinta para cada juego si quieres.
-- **Cursor.** Diseña los punteros de Windows.
+- **Cursor y rastro.** Diseña los punteros de Windows, con animaciones, y lo que deja el ratón al moverse.
 - **Volumen.** El de cada programa por separado, con mezclas que los cambian todos de golpe.
-- **Música.** Un widget en el escritorio con lo que esté sonando.
+- **Música y letra.** Un widget con lo que esté sonando, el volumen de Spotify y la letra al ritmo de la canción.
 - **Red.** Un test que dice si el problema es tuyo o del operador.
 - **Consejos.** Qué puedes mejorar en tu equipo. No cambia nada por su cuenta.
 
