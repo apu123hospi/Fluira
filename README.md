@@ -4,13 +4,70 @@
 
 **Español** · [English](README.en.md)
 
-Configurador para Windows 10 y 11 que vive junto al reloj: tus juegos, el rendimiento, la memoria, el volumen, los cursores
-y mucho más, en un solo sitio y a tu gusto.
+**Cambia Windows 10 y 11 a tu gusto, sin tocar sus archivos.** Tu propia barra de tareas, cursores, música con letra, overlay para los juegos, control
+del volumen y la memoria, y mucho más. Todo en una aplicación pequeña que vive junto al reloj.
 
 ### [⬇ Descargar Fluira](https://github.com/apu123hospi/Fluira/raw/main/Fluira.zip)
 
 Gratis y sin instalar nada: descomprime el zip y abre `Fluira.exe`. En español y en inglés: sale en el idioma de tu Windows, y se cambia arriba
 del todo en **Aspecto**.
+
+[Qué hace](#qué-hace) · [Novedades](#novedades) · [Cómo funciona](#cómo-funciona) · [Seguridad](#seguridad) · [Idiomas](#idiomas)
+
+## Qué hace
+
+Cada cosa se enciende por separado y se ve antes de ponerla. Casi todo trae diseños hechos que puedes cambiar y guardar con tu nombre.
+
+### Tu barra de tareas
+
+![Once de los 23 modelos de barra de tareas, uno debajo de otro](imagenes/barra.jpg)
+
+- **23 modelos** que se ponen en el sitio de la de Windows: islas, muelle, burbujas, cristal, de otras épocas…
+- **Eliges qué lleva y dónde:** cualquier aplicación, música, letra, volumen, red, temperaturas, tus juegos y los atajos de Fluira.
+- **Los iconos de los demás programas**, dentro de la flecha o a la vista. Al pasar por una aplicación ves cómo está su ventana.
+
+### Para jugar
+
+![El overlay, el crosshair, Discord y los ajustes de un juego](imagenes/juegos.jpg)
+
+- **Juegos y apps.** Un lanzador que encuentra los juegos de Steam, Epic y Riot. Cada uno puede llevar su resolución y su color:
+  se ponen al abrirlo y se quitan al cerrarlo.
+- **Overlay.** FPS, temperaturas, consumo y ping encima del juego, sin tapar los clics.
+- **Crosshair.** Una mirilla en el centro de la pantalla, distinta para cada juego si quieres.
+- **Discord.** Un botón o un atajo para silenciarte, y un overlay a tu gusto con quién está hablando.
+
+### Tu música
+
+![El widget de música y la letra, con varios de sus diseños](imagenes/musica.jpg)
+
+- **Widget de música.** Lo que suena en Spotify, el navegador o cualquier reproductor. Se arrastra, se pega a los bordes y se oculta unos segundos si te
+  estorba.
+- **Letra.** Al ritmo de la canción, por la pantalla, en el widget o en la barra de tareas.
+
+### Cursores y rastros
+
+![La página de los cursores y los rastros que puede dejar el ratón](imagenes/cursor.jpg)
+
+- **Cursor.** Diseña los punteros de Windows: forma, tamaño, color y animación. Se ven en todo el ordenador.
+- **Rastro.** Lo que deja el ratón al moverse y al hacer clic: estrellas, chispas, humo, hojas, notas…
+
+### Tu equipo, a la vista
+
+![Las gráficas de rendimiento, el test de velocidad, los consejos y las mezclas de volumen](imagenes/equipo.jpg)
+
+- **Rendimiento.** Gráficas en directo y qué gasta cada aplicación.
+- **Memoria.** Libera la RAM a mano, al llenarse o a las horas que digas.
+- **Volumen.** El de cada programa por separado, con mezclas que los cambian todos de golpe.
+- **Pantalla.** La resolución, los hercios y la intensidad de los colores.
+- **Red.** Un test que dice si el problema es tuyo o del operador.
+- **Consejos.** Qué puedes mejorar en tu equipo. No cambia nada por su cuenta.
+
+### Su aspecto
+
+Siete temas para la ventana de Fluira: el original, claro, oscuro o de cristal, y seis hechos a mano, como si fuera de latón, de plastilina o de papel.
+Los tienes en la foto de [la 3.6.0](#360).
+
+Las fotos son de la aplicación, con datos de ejemplo.
 
 ## Novedades
 
@@ -80,39 +137,19 @@ del todo en **Aspecto**.
 hebreo, hindi, húngaro, indonesio, italiano, japonés, neerlandés, polaco, portugués de Brasil, ruso, tailandés, tamil, turco, ucraniano y
 vietnamita.
 
-## Qué hace
-
-![Las páginas de la barra de tareas, la música, el crosshair y Discord, con datos de ejemplo](imagenes/pantallas.png)
-
-- **Juegos y apps.** Un lanzador que encuentra los juegos de Steam, Epic y Riot. Cada uno puede llevar su resolución y su color:
-  se ponen al abrirlo y se quitan al cerrarlo.
-- **Rendimiento y overlay.** Gráficas del equipo en directo, y FPS, temperaturas y ping encima del juego.
-- **Memoria.** Libera la RAM a mano, al llenarse o a las horas que digas.
-- **Barra de tareas.** Una propia en el sitio de la de Windows, con 23 modelos. Eliges qué lleva: cualquier aplicación, widgets, música,
-  atajos y los iconos de los demás programas, dentro de la flecha o a la vista. Al pasar por una aplicación ves cómo está su ventana.
-- **Discord.** Un botón o un atajo para silenciarte, y un overlay a tu gusto encima del juego.
-- **Crosshair.** Una mirilla en el centro de la pantalla, distinta para cada juego si quieres.
-- **Cursor y rastro.** Diseña los punteros de Windows, con animaciones, y lo que deja el ratón al moverse.
-- **Volumen.** El de cada programa por separado, con mezclas que los cambian todos de golpe.
-- **Música y letra.** Un widget con lo que esté sonando, que se oculta unos segundos si te estorba, el volumen de Spotify y la letra al ritmo de la canción.
-- **Red.** Un test que dice si el problema es tuyo o del operador.
-- **Consejos.** Qué puedes mejorar en tu equipo. No cambia nada por su cuenta.
-- **Aspecto.** Siete temas para la ventana: el original, claro, oscuro o de cristal, y seis hechos a mano, como si fuera de latón, de plastilina o
-  de papel.
-
-Casi todo trae diseños hechos que puedes cambiar y guardar con tu nombre.
-
 ## Cómo funciona
 
 1. **Descárgala.** Descomprime el zip y abre `Fluira.exe`. No se instala: es un solo archivo, y puedes guardarlo donde quieras.
 2. **Elige lo que quieras usar.** Al abrirla aparece el configurador. La barra de tareas, el overlay, el crosshair, los cursores y lo demás
-   se encienden por separado.
+   se encienden por separado, y cada cosa tiene su página con una vista previa.
 3. **Se queda junto al reloj.** Al cerrar la ventana sigue en marcha. Clic izquierdo en el icono: tu conexión y tus juegos. Clic derecho:
    el menú, con **Iniciar con Windows** y **Salir**. Si no ves el icono, pulsa la flecha `^` y arrástralo a la barra.
 4. **Se actualiza desde aquí.** Fluira busca las versiones nuevas en este repositorio. En **Actualizaciones** eliges si te avisa, si se
    instala sola o si no dice nada. Cuando sale una nueva, la anterior deja de poder usarse (desde la 3.5.0): Fluira te lo dice y se actualiza
    con un botón, nunca en medio de una partida. Antes de cambiar nada comprueba que la descarga ha llegado entera y que la versión nueva
    arranca en tu equipo. Tus ajustes se conservan.
+
+![Las páginas de la barra de tareas, la música, el crosshair y Discord, con datos de ejemplo](imagenes/pantallas.png)
 
 ## Seguridad
 

@@ -4,13 +4,70 @@
 
 [Español](README.md) · **English**
 
-A customizer for Windows 10 and 11 that lives next to the clock: your games, performance, memory, volume, cursors and much more, all in one
-place and just the way you like it.
+**Make Windows 10 and 11 your own, without touching its files.** Your own taskbar, cursors, music with lyrics, an overlay for your games, control over
+volume and memory, and much more. All in one small app that lives next to the clock.
 
 ### [⬇ Download Fluira](https://github.com/apu123hospi/Fluira/raw/main/Fluira.zip)
 
 Free, with nothing to install: unzip it and open `Fluira.exe`. It starts out in the language of your Windows, and you can change it at the top of
 **Appearance**.
+
+[What it does](#what-it-does) · [What's new](#whats-new) · [How it works](#how-it-works) · [Security](#security) · [Languages](#languages)
+
+## What it does
+
+You turn on each thing separately, and see it before you apply it. Almost everything comes with presets that you can change and save under your own name.
+
+### Your taskbar
+
+![Eleven of the 23 taskbar models, one below the other](imagenes/barra.en.jpg)
+
+- **23 models** that take the place of the Windows one: islands, dock, bubbles, glass, from other times…
+- **You choose what goes on it and where:** any app, music, lyrics, volume, network, temperatures, your games and Fluira's shortcuts.
+- **Other programs' icons**, inside the arrow or in sight. Rest the mouse on an app to see its window.
+
+### For gaming
+
+![The overlay, the crosshair, Discord and the settings of a game](imagenes/juegos.en.jpg)
+
+- **Games and apps.** A launcher that finds your Steam, Epic and Riot games. Each one can have its own resolution and color: they're applied when
+  you open it and undone when you close it.
+- **Overlay.** FPS, temperatures, power and ping on top of the game, without blocking your clicks.
+- **Crosshair.** One in the center of the screen, different for each game if you like.
+- **Discord.** A button or a shortcut to mute yourself, and an overlay your way that shows who is talking.
+
+### Your music
+
+![The music widget and the lyrics, with several of their presets](imagenes/musica.en.jpg)
+
+- **Music widget.** Whatever is playing in Spotify, the browser or any player. Drag it, snap it to the edges, and hide it for a few seconds if it gets in
+  the way.
+- **Lyrics.** In time with the song, on the screen, in the widget or on the taskbar.
+
+### Cursors and trails
+
+![The cursor page and the trails the mouse can leave](imagenes/cursor.en.jpg)
+
+- **Cursor.** Design the Windows pointers: shape, size, color and animation. They show all over your PC.
+- **Trail.** What the mouse leaves behind as it moves and clicks: stars, sparks, smoke, leaves, notes…
+
+### Your PC at a glance
+
+![The performance charts, the speed test, the tips and the volume mixes](imagenes/equipo.en.jpg)
+
+- **Performance.** Live charts, and what each app is using.
+- **Memory.** Frees up RAM by hand, when it fills up or at the times you say.
+- **Volume.** Each program's volume separately, with mixes that change them all at once.
+- **Display.** Resolution, refresh rate and how strong the colors are.
+- **Network.** A test that tells you whether the problem is yours or your provider's.
+- **Tips.** What you can improve on your PC. It doesn't change anything on its own.
+
+### Its looks
+
+Seven themes for Fluira's window: the original one, light, dark or glass, and six handmade ones, as if it were made of brass, clay or paper. They are in
+the picture of [3.6.0](#360).
+
+The pictures are from the app, with sample data.
 
 ## What's new
 
@@ -56,38 +113,19 @@ Free, with nothing to install: unzip it and open `Fluira.exe`. It starts out in 
 Italian, Japanese, Korean, Polish, Russian, Simplified Chinese, Sinhala, Slovak, Tamil, Thai, Traditional Chinese, Turkish, Ukrainian and
 Vietnamese.
 
-## What it does
-
-![The taskbar, music, crosshair and Discord pages, with sample data](imagenes/pantallas.en.png)
-
-- **Games and apps.** A launcher that finds your Steam, Epic and Riot games. Each one can have its own resolution and color: they're applied when
-  you open it and undone when you close it.
-- **Performance and overlay.** Live charts of your PC, plus FPS, temperatures and ping on top of the game.
-- **Memory.** Frees up RAM by hand, when it fills up or at the times you say.
-- **Taskbar.** One of its own in place of the Windows one, with 23 models. You choose what goes on it: any app, widgets, music, shortcuts and
-  other programs' icons, inside the arrow or in sight. Rest the mouse on an app to see its window.
-- **Discord.** A button or a shortcut to mute yourself, and an overlay your way on top of the game.
-- **Crosshair.** One in the center of the screen, different for each game if you like.
-- **Cursor and trail.** Design the Windows pointers, with animations, and what the mouse leaves behind as it moves.
-- **Volume.** Each program's volume separately, with mixes that change them all at once.
-- **Music and lyrics.** A widget with whatever is playing, which hides for a few seconds if it gets in the way, Spotify's volume and the lyrics in time with the song.
-- **Network.** A test that tells you whether the problem is yours or your provider's.
-- **Tips.** What you can improve on your PC. It doesn't change anything on its own.
-- **Appearance.** Seven themes for the window: the original one, light, dark or glass, and six handmade ones, as if it were made of brass, clay or
-  paper.
-
-Almost everything comes with presets that you can change and save under your own name.
-
 ## How it works
 
 1. **Download it.** Unzip it and open `Fluira.exe`. There's no installer: it's a single file, and you can keep it wherever you want.
-2. **Choose what you want to use.** The settings window opens first. The taskbar, overlay, crosshair, cursors and the rest are turned on separately.
+2. **Choose what you want to use.** The settings window opens first. The taskbar, overlay, crosshair, cursors and the rest are turned on separately,
+   and each has its own page with a preview.
 3. **It stays next to the clock.** It keeps running when you close the window. Left-click the icon for your connection and your games. Right-click
    it for the menu, with **Start with Windows** and **Exit**. If you can't see the icon, click the `^` arrow and drag it onto the taskbar.
 4. **It updates from here.** Fluira looks for new versions in this repository. In **Updates** you choose whether it tells you, installs them on its
    own or says nothing. When a new one comes out, the previous one can no longer be used (from 3.5.0 on): Fluira tells you and updates with one
    button, never in the middle of a game. Before changing anything it checks that the download is complete and that the new version starts on
    your PC. Your settings are kept.
+
+![The taskbar, music, crosshair and Discord pages, with sample data](imagenes/pantallas.en.png)
 
 ## Security
 
