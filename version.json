@@ -1,22 +1,16 @@
 {
-  "version": "3.8.0",
-  "minimum": "3.8.0",
-  "file": "versiones/Fluira-3.8.0.exe",
-  "size": 5121536,
-  "sha256": "bf726220fada63f7aebb28bd677a7fc304a9867a95b9d75a5ca9a90670b57ab6",
+  "version": "3.8.1",
+  "minimum": "3.8.1",
+  "file": "versiones/Fluira-3.8.1.exe",
+  "size": 5124608,
+  "sha256": "cfaf43536318aae93f9aa7b303ee06515eba75c176fba531f626810628b9134e",
   "date": "2026-12-23",
   "notes": [
-    "Mascotas para el escritorio: gato, perro, zorro, conejo, hámster, capibara, panda, tortuga, ajolote, dragón, pingüino, pato, rana, gelatina, fantasma y robot. Hasta seis a la vez.",
-    "Se dejan coger, lanzar, acariciar y dar de comer, juegan a la pelota, se suben a tus ventanas y bailan con tu música. Con el botón derecho sale su menú.",
-    "Cada una a tu gusto: modelo, colores, ropa, tamaño, nombre y carácter, con una de prueba en su página que hace lo mismo que en el escritorio.",
-    "Eliges cuánto gastan. Quietas casi no se dibujan, y con un juego o un vídeo a pantalla completa se esconden y se paran.",
-    "Reloj: Ctrl y la rueda cambian su tamaño también cuando estás en otro programa."
+    "Actualizar ya no se atasca: si entretanto ha salido otra versión, Fluira pone directamente la última.",
+    "Si vienes de la 3.7: tienes mascotas para el escritorio, dieciséis animales que pasean, se suben a tus ventanas y se dejan coger. Se encienden en «Mascotas»."
   ],
   "notes_en": [
-    "Pets for your desktop: cat, dog, fox, bunny, hamster, capybara, panda, turtle, axolotl, dragon, penguin, duck, frog, jelly, ghost and robot. Up to six at once.",
-    "You can pick them up, throw them, stroke them and feed them; they play ball, climb onto your windows and dance to your music. Right-click for their menu.",
-    "Each one your way: model, colors, clothes, size, name and personality, with one to try on their page that does the same as on the desktop.",
-    "You choose how much they use. Sitting still they are hardly drawn, and with a full-screen game or video they hide and stop.",
-    "Clock: Ctrl and the wheel change its size also while you are in another program."
+    "Updating no longer gets stuck: if another version has come out in the meantime, Fluira installs the latest one straight away.",
+    "If you are coming from 3.7: there are pets for your desktop, sixteen animals that wander around, climb onto your windows and let you pick them up. Turn them on in “Pets”."
   ]
 }

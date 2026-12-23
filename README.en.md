@@ -111,16 +111,21 @@ The pictures are from the app, with sample data. The lettering may look slightly
 
 ## What's new
 
-### 3.8.0, the latest
+### 3.8.1, the latest
+
+- Updating no longer gets stuck: if another version has come out in the meantime, Fluira installs the latest one straight away.
+- If you are coming from 3.7: there are pets for your desktop, sixteen animals that wander around, climb onto your windows and let you pick them up. Turn them on in “Pets”.
+
+<details>
+<summary>Earlier versions</summary>
+
+### 3.8.0
 
 - Pets for your desktop: cat, dog, fox, bunny, hamster, capybara, panda, turtle, axolotl, dragon, penguin, duck, frog, jelly, ghost and robot. Up to six at once.
 - You can pick them up, throw them, stroke them and feed them; they play ball, climb onto your windows and dance to your music. Right-click for their menu.
 - Each one your way: model, colors, clothes, size, name and personality, with one to try on their page that does the same as on the desktop.
 - You choose how much they use. Sitting still they are hardly drawn, and with a full-screen game or video they hide and stop.
 - Clock: Ctrl and the wheel change its size also while you are in another program.
-
-<details>
-<summary>Earlier versions</summary>
 
 ### 3.7.0
 

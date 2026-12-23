@@ -112,16 +112,21 @@ Las fotos son de la aplicación, con datos de ejemplo. En tu equipo la letra pue
 
 ## Novedades
 
-### 3.8.0, la última
+### 3.8.1, la última
+
+- Actualizar ya no se atasca: si entretanto ha salido otra versión, Fluira pone directamente la última.
+- Si vienes de la 3.7: tienes mascotas para el escritorio, dieciséis animales que pasean, se suben a tus ventanas y se dejan coger. Se encienden en «Mascotas».
+
+<details>
+<summary>Versiones anteriores</summary>
+
+### 3.8.0
 
 - Mascotas para el escritorio: gato, perro, zorro, conejo, hámster, capibara, panda, tortuga, ajolote, dragón, pingüino, pato, rana, gelatina, fantasma y robot. Hasta seis a la vez.
 - Se dejan coger, lanzar, acariciar y dar de comer, juegan a la pelota, se suben a tus ventanas y bailan con tu música. Con el botón derecho sale su menú.
 - Cada una a tu gusto: modelo, colores, ropa, tamaño, nombre y carácter, con una de prueba en su página que hace lo mismo que en el escritorio.
 - Eliges cuánto gastan. Quietas casi no se dibujan, y con un juego o un vídeo a pantalla completa se esconden y se paran.
 - Reloj: Ctrl y la rueda cambian su tamaño también cuando estás en otro programa.
-
-<details>
-<summary>Versiones anteriores</summary>
 
 ### 3.7.0
 
