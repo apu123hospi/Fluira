@@ -5,7 +5,7 @@
 Configurador para Windows 10 y 11 que vive junto al reloj: tus juegos, el rendimiento, la memoria, el volumen, los cursores
 y mucho más, en un solo sitio y a tu gusto.
 
-### [⬇ Descargar Fluira](https://github.com/lafrutita/Fluira/raw/main/Fluira.zip)
+### [⬇ Descargar Fluira](https://github.com/apu123hospi/Fluira/raw/main/Fluira.zip)
 
 Gratis y sin instalar nada: descomprime el zip y abre `Fluira.exe`. En español y en inglés: sale en el idioma de tu Windows, y se cambia arriba
 del todo en **Aspecto**.
@@ -14,14 +14,24 @@ del todo en **Aspecto**.
 
 ## Novedades
 
-### 3.4.0, la última
+### 3.5.0, la última
+
+- La flecha de la barra, rehecha: ocho modelos, cuatro formas y cinco animaciones, con los colores que quieras y siempre legible.
+- Saca de la flecha los iconos que quieras tener a la vista: arrástralos hasta la barra, o márcalos con la chincheta o en Fluira.
+- Vista previa de las ventanas al dejar el ratón encima de una aplicación, en vivo y a tu gusto.
+- Inicio y el buscador se animan al abrirlos, también con la tecla de Windows, y la aplicación que estás usando va subrayada.
+- Los botones de Fluira en la barra llevan ya su logo, en blanco, y el de sus ajustes se reconoce a la primera.
+- El widget de música se oculta unos segundos pulsándolo en cualquier parte.
+- Desde esta versión, cuando sale una nueva la anterior deja de poder usarse: Fluira te lo dice y se actualiza con un botón, sin tocar tus ajustes.
+
+<details>
+<summary>Versiones anteriores</summary>
+
+### 3.4.0
 
 - Fluira, también en inglés: se elige en «Aspecto», arriba del todo, y al principio sale en el idioma de tu Windows.
 - En la barra de tareas eliges una a una las aplicaciones ancladas, y los juegos ya no se cuelan entre ellas.
 - El widget de música tiene un botón para ocultarlo unos segundos: vuelve solo. Y al cambiar de diseño se coloca bien al momento.
-
-<details>
-<summary>Versiones anteriores</summary>
 
 ### 3.3.1
 
@@ -64,7 +74,7 @@ vietnamita.
 - **Rendimiento y overlay.** Gráficas del equipo en directo, y FPS, temperaturas y ping encima del juego.
 - **Memoria.** Libera la RAM a mano, al llenarse o a las horas que digas.
 - **Barra de tareas.** Una propia en el sitio de la de Windows, con 23 modelos. Eliges qué lleva: cualquier aplicación, widgets, música,
-  atajos y los iconos de los demás programas.
+  atajos y los iconos de los demás programas, dentro de la flecha o a la vista. Al pasar por una aplicación ves cómo está su ventana.
 - **Discord.** Un botón o un atajo para silenciarte, y un overlay a tu gusto encima del juego.
 - **Crosshair.** Una mirilla en el centro de la pantalla, distinta para cada juego si quieres.
 - **Cursor y rastro.** Diseña los punteros de Windows, con animaciones, y lo que deja el ratón al moverse.
@@ -83,8 +93,9 @@ Casi todo trae diseños hechos que puedes cambiar y guardar con tu nombre.
 3. **Se queda junto al reloj.** Al cerrar la ventana sigue en marcha. Clic izquierdo en el icono: tu conexión y tus juegos. Clic derecho:
    el menú, con **Iniciar con Windows** y **Salir**. Si no ves el icono, pulsa la flecha `^` y arrástralo a la barra.
 4. **Se actualiza desde aquí.** Fluira busca las versiones nuevas en este repositorio. En **Actualizaciones** eliges si te avisa, si se
-   instala sola o si no busca. Antes de cambiar nada comprueba que la descarga ha llegado entera y que la versión nueva arranca en tu
-   equipo; si algo falla, te quedas con la que tenías. Tus ajustes se conservan.
+   instala sola o si no dice nada. Cuando sale una nueva, la anterior deja de poder usarse (desde la 3.5.0): Fluira te lo dice y se actualiza
+   con un botón, nunca en medio de una partida. Antes de cambiar nada comprueba que la descarga ha llegado entera y que la versión nueva
+   arranca en tu equipo. Tus ajustes se conservan.
 
 ## Seguridad
 
@@ -93,7 +104,7 @@ Casi todo trae diseños hechos que puedes cambiar y guardar con tu nombre.
 Porque no está firmada y todavía la ha descargado poca gente. Ese aviso dice que Windows no la conoce, no que haya encontrado un virus. Para
 abrirla, pulsa **Más información → Ejecutar de todas formas**.
 
-Si tu antivirus te da el nombre de una amenaza, no la abras y cuéntalo en [Issues](https://github.com/lafrutita/Fluira/issues).
+Si tu antivirus te da el nombre de una amenaza, no la abras y cuéntalo en [Issues](https://github.com/apu123hospi/Fluira/issues).
 
 ### Comprueba tu descarga
 
@@ -143,4 +154,4 @@ Apaga **Iniciar con Windows** y los cursores si los usas, pulsa **Salir** en el 
 
 ## Versiones
 
-Todas las que se han publicado aquí están en la carpeta [versiones](versiones). Este repositorio solo tiene el programa ya compilado.
+Aquí solo está la última: las anteriores ya no se ofrecen. Este repositorio solo tiene el programa ya compilado.

@@ -5,7 +5,7 @@
 A customizer for Windows 10 and 11 that lives next to the clock: your games, performance, memory, volume, cursors and much more, all in one
 place and just the way you like it.
 
-### [⬇ Download Fluira](https://github.com/lafrutita/Fluira/raw/main/Fluira.zip)
+### [⬇ Download Fluira](https://github.com/apu123hospi/Fluira/raw/main/Fluira.zip)
 
 Free, with nothing to install: unzip it and open `Fluira.exe`. It starts out in the language of your Windows, and you can change it at the top of
 **Appearance**.
@@ -14,11 +14,15 @@ Free, with nothing to install: unzip it and open `Fluira.exe`. It starts out in 
 
 ## What's new
 
-### 3.4.0, the latest
+### 3.5.0, the latest
 
-- Fluira now speaks English: choose the language at the top of “Appearance”. It starts out in the language of your Windows.
-- On the taskbar you choose the pinned apps one by one, and games no longer slip in among them.
-- The music widget has a button to hide it for a few seconds: it comes back by itself. And when you change its preset, it settles in the right place straight away.
+- The taskbar arrow, rebuilt: eight presets, four layouts and five animations, in any colors you like and always readable.
+- Take the icons you want in sight out of the arrow: drag them onto the taskbar, or select them with the pin or in Fluira.
+- Live window previews when you rest the mouse on an app, set up your way.
+- Start and Search come alive when you open them, with the Windows key too, and the app you are using is underlined.
+- Fluira’s buttons on the taskbar now carry its logo, in white, and you can tell its settings at a glance.
+- The music widget hides for a few seconds when you click it anywhere.
+- From this version on, when a new one comes out the previous one can no longer be used: Fluira tells you and updates with one button, without touching your settings.
 
 ## Languages
 
@@ -35,7 +39,7 @@ Vietnamese.
 - **Performance and overlay.** Live charts of your PC, plus FPS, temperatures and ping on top of the game.
 - **Memory.** Frees up RAM by hand, when it fills up or at the times you say.
 - **Taskbar.** One of its own in place of the Windows one, with 23 models. You choose what goes on it: any app, widgets, music, shortcuts and
-  other programs' icons.
+  other programs' icons, inside the arrow or in sight. Rest the mouse on an app to see its window.
 - **Discord.** A button or a shortcut to mute yourself, and an overlay your way on top of the game.
 - **Crosshair.** One in the center of the screen, different for each game if you like.
 - **Cursor and trail.** Design the Windows pointers, with animations, and what the mouse leaves behind as it moves.
@@ -53,8 +57,9 @@ Almost everything comes with presets that you can change and save under your own
 3. **It stays next to the clock.** It keeps running when you close the window. Left-click the icon for your connection and your games. Right-click
    it for the menu, with **Start with Windows** and **Exit**. If you can't see the icon, click the `^` arrow and drag it onto the taskbar.
 4. **It updates from here.** Fluira looks for new versions in this repository. In **Updates** you choose whether it tells you, installs them on its
-   own or doesn't look. Before changing anything it checks that the download is complete and that the new version starts on your PC; if something
-   goes wrong, you keep the one you had. Your settings are kept.
+   own or says nothing. When a new one comes out, the previous one can no longer be used (from 3.5.0 on): Fluira tells you and updates with one
+   button, never in the middle of a game. Before changing anything it checks that the download is complete and that the new version starts on
+   your PC. Your settings are kept.
 
 ## Security
 
@@ -63,7 +68,7 @@ Almost everything comes with presets that you can change and save under your own
 Because it isn't signed and few people have downloaded it yet. The warning means Windows doesn't know it, not that it has found a virus. To open it,
 click **More info → Run anyway**.
 
-If your antivirus gives you the name of a threat, don't open it and tell us in [Issues](https://github.com/lafrutita/Fluira/issues).
+If your antivirus gives you the name of a threat, don't open it and tell us in [Issues](https://github.com/apu123hospi/Fluira/issues).
 
 ### Check your download
 
@@ -113,4 +118,4 @@ Turn off **Start with Windows** and the cursors if you use them, click **Exit** 
 
 ## Versions
 
-Every version published here is in the [versiones](versiones) folder. This repository only holds the compiled program.
+Only the latest one is here: earlier ones are no longer offered. This repository only holds the compiled program.

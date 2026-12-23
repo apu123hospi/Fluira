@@ -1,17 +1,26 @@
 {
-  "version": "3.4.0",
-  "file": "versiones/Fluira-3.4.0.exe",
-  "size": 2112512,
-  "sha256": "5cd3eac5b4422d4ecf486bcb378db1028bef6a5378ceaf9d81e08ee49c731d49",
+  "version": "3.5.0",
+  "minimum": "3.5.0",
+  "file": "versiones/Fluira-3.5.0.exe",
+  "size": 2246656,
+  "sha256": "b028ab4e926838b878f256375eaf8857956bdf210d2c13d0ee266eae235a0497",
   "date": "2026-12-23",
   "notes": [
-    "Fluira, también en inglés: se elige en «Aspecto», arriba del todo, y al principio sale en el idioma de tu Windows.",
-    "En la barra de tareas eliges una a una las aplicaciones ancladas, y los juegos ya no se cuelan entre ellas.",
-    "El widget de música tiene un botón para ocultarlo unos segundos: vuelve solo. Y al cambiar de diseño se coloca bien al momento."
+    "La flecha de la barra, rehecha: ocho modelos, cuatro formas y cinco animaciones, con los colores que quieras y siempre legible.",
+    "Saca de la flecha los iconos que quieras tener a la vista: arrástralos hasta la barra, o márcalos con la chincheta o en Fluira.",
+    "Vista previa de las ventanas al dejar el ratón encima de una aplicación, en vivo y a tu gusto.",
+    "Inicio y el buscador se animan al abrirlos, también con la tecla de Windows, y la aplicación que estás usando va subrayada.",
+    "Los botones de Fluira en la barra llevan ya su logo, en blanco, y el de sus ajustes se reconoce a la primera.",
+    "El widget de música se oculta unos segundos pulsándolo en cualquier parte.",
+    "Desde esta versión, cuando sale una nueva la anterior deja de poder usarse: Fluira te lo dice y se actualiza con un botón, sin tocar tus ajustes."
   ],
   "notes_en": [
-    "Fluira now speaks English: choose the language at the top of “Appearance”. It starts out in the language of your Windows.",
-    "On the taskbar you choose the pinned apps one by one, and games no longer slip in among them.",
-    "The music widget has a button to hide it for a few seconds: it comes back by itself. And when you change its preset, it settles in the right place straight away."
+    "The taskbar arrow, rebuilt: eight presets, four layouts and five animations, in any colors you like and always readable.",
+    "Take the icons you want in sight out of the arrow: drag them onto the taskbar, or select them with the pin or in Fluira.",
+    "Live window previews when you rest the mouse on an app, set up your way.",
+    "Start and Search come alive when you open them, with the Windows key too, and the app you are using is underlined.",
+    "Fluira’s buttons on the taskbar now carry its logo, in white, and you can tell its settings at a glance.",
+    "The music widget hides for a few seconds when you click it anywhere.",
+    "From this version on, when a new one comes out the previous one can no longer be used: Fluira tells you and updates with one button, without touching your settings."
   ]
 }
