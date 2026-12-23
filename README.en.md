@@ -4,8 +4,8 @@
 
 [Español](README.md) · **English**
 
-**Make Windows 10 and 11 your own, without touching its files.** Your own taskbar, cursors, music with lyrics, an overlay for your games, control over
-volume and memory, and much more. All in one small app that lives next to the clock.
+**Make Windows 10 and 11 your own, without touching its files.** A dynamic island, your videos as wallpaper, a Mac-style clock, your own
+taskbar, cursors, music with lyrics, an overlay for your games and much more. All in one app that lives next to the clock.
 
 ### [⬇ Download Fluira](https://github.com/apu123hospi/Fluira/raw/main/Fluira.zip)
 
@@ -17,6 +17,32 @@ Free, with nothing to install: unzip it and open `Fluira.exe`. It starts out in 
 ## What it does
 
 You turn on each thing separately, and see it before you apply it. Almost everything comes with presets that you can change and save under your own name.
+
+### An island with everything at hand
+
+![The island open on the desktop, in liquid glass, and nine of its parts](imagenes/isla.en.jpg)
+
+- **At rest** it shows what you choose: the time, the song, the temperature, the battery…
+- **Bring the mouse close and it opens** with the parts you want: music, calendar with notes, timer, clipboard history, a place to keep files at hand,
+  glasses of water with a reminder, volume and quick settings, performance, the weather and your notifications, new and earlier ones.
+- **14 presets and seven shapes**, liquid glass included, which really bends what is behind it.
+
+![The 14 island presets at rest](imagenes/islas.en.jpg)
+
+### Your videos as wallpaper
+
+![The live wallpaper page, with four videos](imagenes/fondo.en.jpg)
+
+- **Put any videos you like** behind the icons. Each one remembers its speed, rotation, framing, brightness and color, and can have sound.
+- **You decide how much it uses:** frames per second, detail, and what it does while you play, when it is hidden or on battery.
+- MP4 files with H.264 work on almost every PC. If your Windows is missing something for another format, Fluira tells you what it is.
+
+### A clock on your desktop
+
+![The 16 clock presets](imagenes/reloj.en.jpg)
+
+- **16 presets**, Mac style, with animations for the hands and the digits.
+- **Set it up in Fluira or right on the clock:** its buttons show when you point at it, and a double click opens its options next to it.
 
 ### Your taskbar
 
@@ -57,6 +83,7 @@ You turn on each thing separately, and see it before you apply it. Almost everyt
 
 - **Performance.** Live charts, and what each app is using.
 - **Memory.** Frees up RAM by hand, when it fills up or at the times you say.
+- **Memory use.** How much Fluira itself takes up and what it keeps ready, so it uses less without losing any feature.
 - **Volume.** Each program's volume separately, with mixes that change them all at once.
 - **Display.** Resolution, refresh rate and how strong the colors are.
 - **Network.** A test that tells you whether the problem is yours or your provider's.
@@ -64,14 +91,27 @@ You turn on each thing separately, and see it before you apply it. Almost everyt
 
 ### Its looks
 
-Seven themes for Fluira's window: the original one, light, dark or glass, and six handmade ones, as if it were made of brass, clay or paper. They are in
-the picture of [3.6.0](#360).
+![The six handmade themes, on the Performance page](imagenes/temas.en.jpg)
 
-The pictures are from the app, with sample data.
+Seven themes for Fluira's window: the original one, light, dark or glass, and six that look like brass, clay or paper.
+
+The pictures are from the app, with sample data. The lettering may look slightly different on your PC.
 
 ## What's new
 
-### 3.6.1, the latest
+### 3.7.0, the latest
+
+- The volume no longer shows up twice: with Fluira’s notice on you only see that one, and with it off, only the one from Windows.
+- Island: music, calendar, timer, clipboard, files at hand, water, volume, quick settings, performance, the weather and your notifications, on the edge of the screen. Fourteen presets, with a preview.
+- Live wallpaper: put your videos behind the icons, with their own speed, rotation and sound, and choose how much they may use. It closes by itself while you play.
+- A clock on the desktop, Mac style: sixteen presets and animations to choose from. Set it up in Fluira or right on the clock.
+- Liquid glass for the island and the clock: it really bends what is behind them.
+- Fluira takes up less memory, and in “Memory use” you choose how much it keeps in exchange for opening sooner. No feature is lost.
+
+<details>
+<summary>Earlier versions</summary>
+
+### 3.6.1
 
 - The Steampunk theme works now: choosing it made Fluira show an error and close.
 - If you are coming from 3.5: Fluira’s window has six themes, under “Appearance”, and the music widget hides when you click it anywhere.
@@ -83,9 +123,6 @@ The pictures are from the app, with sample data.
 - Six themes for Fluira’s window: Steampunk, Clay, Collage, Blueprint, Notebook and Cut paper. Pick one in “Appearance”, where each has its thumbnail, and it changes right away.
 - Each theme dresses every section: the menu, buttons, charts, lists and even the speedometer of the network test. What shows on your desktop stays the way you have it.
 - The music widget no longer lets the mouse through to what is behind it: even with a transparent background, clicking it anywhere hides it.
-
-<details>
-<summary>Earlier versions</summary>
 
 ### 3.5.0
 
@@ -116,7 +153,7 @@ Vietnamese.
 ## How it works
 
 1. **Download it.** Unzip it and open `Fluira.exe`. There's no installer: it's a single file, and you can keep it wherever you want.
-2. **Choose what you want to use.** The settings window opens first. The taskbar, overlay, crosshair, cursors and the rest are turned on separately,
+2. **Choose what you want to use.** The settings window opens first. The island, wallpaper, taskbar, overlay, cursors and the rest are turned on separately,
    and each has its own page with a preview.
 3. **It stays next to the clock.** It keeps running when you close the window. Left-click the icon for your connection and your games. Right-click
    it for the menu, with **Start with Windows** and **Exit**. If you can't see the icon, click the `^` arrow and drag it onto the taskbar.
@@ -150,13 +187,16 @@ The result has to match the `sha256` in [version.json](version.json), ignoring u
 
 - It doesn't touch games or other programs: it neither reads nor changes their memory. The overlay and the crosshair are transparent windows on top.
   Even so, check your game's rules before using the crosshair in competitive matches.
-- It doesn't record what you type.
+- It doesn't record what you type. If you put the clipboard on the island, what you copy stays in memory while Fluira is open: it isn't saved to disk, never
+  leaves your PC, and skips anything from password managers.
+- It doesn't store your notifications or send them anywhere. It only reads them if you put that part on the island and allow it in Windows.
 - It has no ads or usage statistics, and it doesn't ask you for an account.
 - It doesn't change Windows files or Explorer. If you turn off its taskbar or close Fluira, the Windows one comes back.
 
 ### What it stores and what it changes
 
-- Your settings, games and history stay on your PC, in `%LOCALAPPDATA%\Fluira`.
+- Your settings, games, history and calendar notes stay on your PC, in `%LOCALAPPDATA%\Fluira`. For your videos and the files you leave on the island it
+  only remembers where they are: it doesn't copy or move them.
 - If you connect Discord, which is optional, its permission is stored there, encrypted by Windows.
 - In Windows it only changes what you ask it to, such as starting with Windows, the cursors, the resolution, the color or the volume.
 
@@ -168,6 +208,7 @@ The result has to match the `sha256` in [version.json](version.json), ignoring u
 | Measuring ping | Cloudflare (`1.1.1.1`) | Nothing of yours |
 | Running a network test | Cloudflare or LibreSpeed servers | Filler data, to measure the speed |
 | If you turn on lyrics | [LRCLIB](https://lrclib.net) | The song's title, artist, album and length |
+| If you choose a city for the weather | [Open-Meteo](https://open-meteo.com) | The name you search for and the rough coordinates of that city. It doesn't use your location |
 | If you connect Discord | Discord | The permission you give it |
 
 As with any connection, those services see your IP address.

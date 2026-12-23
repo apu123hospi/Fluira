@@ -1,16 +1,24 @@
 {
-  "version": "3.6.1",
-  "minimum": "3.6.1",
-  "file": "versiones/Fluira-3.6.1.exe",
-  "size": 4047360,
-  "sha256": "78fb5004e48c92eb7b5a0f6f4986e6db48a5ae0052887bbe4b95a258bd1aa678",
+  "version": "3.7.0",
+  "minimum": "3.7.0",
+  "file": "versiones/Fluira-3.7.0.exe",
+  "size": 4823552,
+  "sha256": "3a948cfd22cc198c875d227b5f4383ddcd09f7e3cc4343bcd04adc63184dfcaf",
   "date": "2026-12-23",
   "notes": [
-    "El tema Steampunk ya se puede poner: al elegirlo, Fluira daba un error y se cerraba.",
-    "Si vienes de la 3.5: la ventana de Fluira tiene seis temas, en «Aspecto», y el widget de música se oculta pulsándolo en cualquier parte."
+    "El volumen ya no sale dos veces: con el aviso de Fluira encendido solo se ve el suyo, y apagado, solo el de Windows.",
+    "Isla: música, calendario, temporizador, portapapeles, archivos a mano, agua, volumen, ajustes rápidos, rendimiento, el tiempo y tus notificaciones, en el borde de la pantalla. Catorce modelos, con vista previa.",
+    "Fondo animado: pon tus vídeos detrás de los iconos, con su velocidad, giro y sonido, y elige cuánto pueden gastar. Mientras juegas se cierra solo.",
+    "Reloj en el escritorio, al estilo del Mac: dieciséis diseños y animaciones para elegir. Se ajusta desde Fluira o tocándolo.",
+    "Cristal líquido para la isla y el reloj: curva de verdad lo que tienen detrás.",
+    "Fluira ocupa menos memoria, y en «Consumo» eliges cuánta se queda a cambio de abrirse antes. No se pierde ninguna función."
   ],
   "notes_en": [
-    "The Steampunk theme works now: choosing it made Fluira show an error and close.",
-    "If you are coming from 3.5: Fluira’s window has six themes, under “Appearance”, and the music widget hides when you click it anywhere."
+    "The volume no longer shows up twice: with Fluira’s notice on you only see that one, and with it off, only the one from Windows.",
+    "Island: music, calendar, timer, clipboard, files at hand, water, volume, quick settings, performance, the weather and your notifications, on the edge of the screen. Fourteen presets, with a preview.",
+    "Live wallpaper: put your videos behind the icons, with their own speed, rotation and sound, and choose how much they may use. It closes by itself while you play.",
+    "A clock on the desktop, Mac style: sixteen presets and animations to choose from. Set it up in Fluira or right on the clock.",
+    "Liquid glass for the island and the clock: it really bends what is behind them.",
+    "Fluira takes up less memory, and in “Memory use” you choose how much it keeps in exchange for opening sooner. No feature is lost."
   ]
 }

@@ -4,8 +4,8 @@
 
 **Español** · [English](README.en.md)
 
-**Cambia Windows 10 y 11 a tu gusto, sin tocar sus archivos.** Tu propia barra de tareas, cursores, música con letra, overlay para los juegos, control
-del volumen y la memoria, y mucho más. Todo en una aplicación pequeña que vive junto al reloj.
+**Cambia Windows 10 y 11 a tu gusto, sin tocar sus archivos.** Una isla dinámica, tus vídeos de fondo de escritorio, un reloj al estilo del
+Mac, tu propia barra de tareas, cursores, música con letra, overlay para los juegos y mucho más. Todo en una aplicación que vive junto al reloj.
 
 ### [⬇ Descargar Fluira](https://github.com/apu123hospi/Fluira/raw/main/Fluira.zip)
 
@@ -17,6 +17,33 @@ del todo en **Aspecto**.
 ## Qué hace
 
 Cada cosa se enciende por separado y se ve antes de ponerla. Casi todo trae diseños hechos que puedes cambiar y guardar con tu nombre.
+
+### Una isla con todo a mano
+
+![La isla abierta en el escritorio, con cristal líquido, y nueve de sus partes](imagenes/isla.jpg)
+
+- **En reposo** enseña lo que elijas: la hora, la canción, la temperatura, la batería…
+- **Al acercar el ratón se abre** con las partes que le pongas: música, calendario con notas, temporizador, historial del portapapeles, un hueco para
+  dejar archivos a mano, vasos de agua con recordatorio, volumen y ajustes rápidos, rendimiento, el tiempo y tus notificaciones, las que llegan y las
+  de antes.
+- **14 modelos y siete formas**, también de cristal líquido, que curva de verdad lo que tiene detrás.
+
+![Los 14 modelos de isla en reposo](imagenes/islas.jpg)
+
+### Tus vídeos, de fondo
+
+![La página del fondo animado, con cuatro vídeos](imagenes/fondo.jpg)
+
+- **Pon los vídeos que quieras** detrás de los iconos. Cada uno recuerda su velocidad, su giro, su encuadre, su brillo y su color, y puede llevar sonido.
+- **Tú decides cuánto gasta:** las imágenes por segundo, el detalle y qué hace mientras juegas, cuando no se ve o con batería.
+- Los MP4 con H.264 valen en casi todos los equipos. Si a tu Windows le falta algo para otro formato, Fluira te dice qué es.
+
+### Un reloj en el escritorio
+
+![Los 16 diseños del reloj](imagenes/reloj.jpg)
+
+- **16 diseños** al estilo del Mac, con animaciones para las agujas y para las cifras.
+- **Se ajusta desde Fluira o tocándolo:** sus botones salen al pasar el ratón, y con dos clics se abren sus opciones al lado.
 
 ### Tu barra de tareas
 
@@ -57,6 +84,7 @@ Cada cosa se enciende por separado y se ve antes de ponerla. Casi todo trae dise
 
 - **Rendimiento.** Gráficas en directo y qué gasta cada aplicación.
 - **Memoria.** Libera la RAM a mano, al llenarse o a las horas que digas.
+- **Consumo.** Cuánto ocupa la propia Fluira y qué se queda preparado, para que gaste menos sin perder ninguna función.
 - **Volumen.** El de cada programa por separado, con mezclas que los cambian todos de golpe.
 - **Pantalla.** La resolución, los hercios y la intensidad de los colores.
 - **Red.** Un test que dice si el problema es tuyo o del operador.
@@ -64,14 +92,27 @@ Cada cosa se enciende por separado y se ve antes de ponerla. Casi todo trae dise
 
 ### Su aspecto
 
-Siete temas para la ventana de Fluira: el original, claro, oscuro o de cristal, y seis hechos a mano, como si fuera de latón, de plastilina o de papel.
-Los tienes en la foto de [la 3.6.0](#360).
+![Los seis temas hechos a mano, en la página Rendimiento](imagenes/temas.jpg)
 
-Las fotos son de la aplicación, con datos de ejemplo.
+Siete temas para la ventana de Fluira: el original, claro, oscuro o de cristal, y seis que parecen de latón, de plastilina o de papel.
+
+Las fotos son de la aplicación, con datos de ejemplo. En tu equipo la letra puede verse algo distinta.
 
 ## Novedades
 
-### 3.6.1, la última
+### 3.7.0, la última
+
+- El volumen ya no sale dos veces: con el aviso de Fluira encendido solo se ve el suyo, y apagado, solo el de Windows.
+- Isla: música, calendario, temporizador, portapapeles, archivos a mano, agua, volumen, ajustes rápidos, rendimiento, el tiempo y tus notificaciones, en el borde de la pantalla. Catorce modelos, con vista previa.
+- Fondo animado: pon tus vídeos detrás de los iconos, con su velocidad, giro y sonido, y elige cuánto pueden gastar. Mientras juegas se cierra solo.
+- Reloj en el escritorio, al estilo del Mac: dieciséis diseños y animaciones para elegir. Se ajusta desde Fluira o tocándolo.
+- Cristal líquido para la isla y el reloj: curva de verdad lo que tienen detrás.
+- Fluira ocupa menos memoria, y en «Consumo» eliges cuánta se queda a cambio de abrirse antes. No se pierde ninguna función.
+
+<details>
+<summary>Versiones anteriores</summary>
+
+### 3.6.1
 
 - El tema Steampunk ya se puede poner: al elegirlo, Fluira daba un error y se cerraba.
 - Si vienes de la 3.5: la ventana de Fluira tiene seis temas, en «Aspecto», y el widget de música se oculta pulsándolo en cualquier parte.
@@ -83,9 +124,6 @@ Las fotos son de la aplicación, con datos de ejemplo.
 - Seis temas para la ventana de Fluira: Steampunk, Plastilina, Collage, Plano azul, Cuaderno y Papel recortado. Se eligen en «Aspecto», con una miniatura de cada uno, y se cambia al momento.
 - Cada tema viste todas las secciones: el menú, los botones, las gráficas, las listas y hasta el velocímetro del test de red. Lo que sale en tu escritorio sigue como lo tengas.
 - El widget de música ya no deja pasar el ratón a lo que tiene detrás: también con el fondo transparente se oculta pulsándolo en cualquier parte.
-
-<details>
-<summary>Versiones anteriores</summary>
 
 ### 3.5.0
 
@@ -140,7 +178,7 @@ vietnamita.
 ## Cómo funciona
 
 1. **Descárgala.** Descomprime el zip y abre `Fluira.exe`. No se instala: es un solo archivo, y puedes guardarlo donde quieras.
-2. **Elige lo que quieras usar.** Al abrirla aparece el configurador. La barra de tareas, el overlay, el crosshair, los cursores y lo demás
+2. **Elige lo que quieras usar.** Al abrirla aparece el configurador. La isla, el fondo, la barra de tareas, el overlay, los cursores y lo demás
    se encienden por separado, y cada cosa tiene su página con una vista previa.
 3. **Se queda junto al reloj.** Al cerrar la ventana sigue en marcha. Clic izquierdo en el icono: tu conexión y tus juegos. Clic derecho:
    el menú, con **Iniciar con Windows** y **Salir**. Si no ves el icono, pulsa la flecha `^` y arrástralo a la barra.
@@ -174,13 +212,16 @@ El resultado tiene que ser igual que el `sha256` de [version.json](version.json)
 
 - No se mete en los juegos ni en otros programas: no lee ni cambia su memoria. El overlay y el crosshair son ventanas transparentes
   por encima. Aun así, mira las normas de tu juego antes de usar el crosshair en partidas competitivas.
-- No registra lo que escribes.
+- No registra lo que escribes. Si pones el portapapeles en la isla, lo que copias se queda en la memoria mientras Fluira está abierta: no se guarda en el
+  disco ni sale de tu equipo, y se salta lo de los gestores de contraseñas.
+- No guarda tus notificaciones ni las manda a ningún sitio. Solo las lee si pones esa parte en la isla y le das permiso a Windows.
 - No tiene publicidad ni estadísticas de uso, y no te pide ninguna cuenta.
 - No cambia los archivos de Windows ni el Explorador. Si apagas su barra de tareas o cierras Fluira, vuelve la de Windows.
 
 ### Qué guarda y qué cambia
 
-- Tus ajustes, tus juegos y el historial se quedan en tu equipo, en `%LOCALAPPDATA%\Fluira`.
+- Tus ajustes, tus juegos, el historial y las notas del calendario se quedan en tu equipo, en `%LOCALAPPDATA%\Fluira`. De tus vídeos y de los archivos
+  que dejas en la isla solo recuerda dónde están: no los copia ni los mueve.
 - Si conectas Discord, que es opcional, su permiso se guarda ahí cifrado por Windows.
 - En Windows solo cambia lo que tú le pides, como el inicio automático, los cursores, la resolución, el color o el volumen.
 
@@ -192,6 +233,7 @@ El resultado tiene que ser igual que el `sha256` de [version.json](version.json)
 | Al medir el ping | Cloudflare (`1.1.1.1`) | Nada tuyo |
 | Al hacer un test de red | Cloudflare o servidores de LibreSpeed | Datos de relleno, para medir la velocidad |
 | Si enciendes la letra | [LRCLIB](https://lrclib.net) | El título, el artista, el álbum y la duración de la canción |
+| Si eliges una ciudad para ver el tiempo | [Open-Meteo](https://open-meteo.com) | El nombre que buscas y las coordenadas aproximadas de esa ciudad. No usa tu ubicación |
 | Si conectas Discord | Discord | El permiso que le das |
 
 Como en cualquier conexión, esos servicios ven tu dirección IP.
