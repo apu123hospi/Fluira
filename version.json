@@ -1,18 +1,16 @@
 {
-  "version": "3.6.0",
-  "minimum": "3.6.0",
-  "file": "versiones/Fluira-3.6.0.exe",
+  "version": "3.6.1",
+  "minimum": "3.6.1",
+  "file": "versiones/Fluira-3.6.1.exe",
   "size": 4047360,
-  "sha256": "37a8406467d841a23a3f826366495cc50e71268decf161b31f58debb4ff30616",
+  "sha256": "78fb5004e48c92eb7b5a0f6f4986e6db48a5ae0052887bbe4b95a258bd1aa678",
   "date": "2026-12-23",
   "notes": [
-    "Seis temas para la ventana de Fluira: Steampunk, Plastilina, Collage, Plano azul, Cuaderno y Papel recortado. Se eligen en «Aspecto», con una miniatura de cada uno, y se cambia al momento.",
-    "Cada tema viste todas las secciones: el menú, los botones, las gráficas, las listas y hasta el velocímetro del test de red. Lo que sale en tu escritorio sigue como lo tengas.",
-    "El widget de música ya no deja pasar el ratón a lo que tiene detrás: también con el fondo transparente se oculta pulsándolo en cualquier parte."
+    "El tema Steampunk ya se puede poner: al elegirlo, Fluira daba un error y se cerraba.",
+    "Si vienes de la 3.5: la ventana de Fluira tiene seis temas, en «Aspecto», y el widget de música se oculta pulsándolo en cualquier parte."
   ],
   "notes_en": [
-    "Six themes for Fluira’s window: Steampunk, Clay, Collage, Blueprint, Notebook and Cut paper. Pick one in “Appearance”, where each has its thumbnail, and it changes right away.",
-    "Each theme dresses every section: the menu, buttons, charts, lists and even the speedometer of the network test. What shows on your desktop stays the way you have it.",
-    "The music widget no longer lets the mouse through to what is behind it: even with a transparent background, clicking it anywhere hides it."
+    "The Steampunk theme works now: choosing it made Fluira show an error and close.",
+    "If you are coming from 3.5: Fluira’s window has six themes, under “Appearance”, and the music widget hides when you click it anywhere."
   ]
 }

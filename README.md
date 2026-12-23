@@ -14,7 +14,12 @@ del todo en **Aspecto**.
 
 ## Novedades
 
-### 3.6.0, la última
+### 3.6.1, la última
+
+- El tema Steampunk ya se puede poner: al elegirlo, Fluira daba un error y se cerraba.
+- Si vienes de la 3.5: la ventana de Fluira tiene seis temas, en «Aspecto», y el widget de música se oculta pulsándolo en cualquier parte.
+
+### 3.6.0
 
 ![Los seis temas de la ventana en la página Rendimiento, y el widget de música con el fondo transparente](imagenes/novedades.jpg)
 

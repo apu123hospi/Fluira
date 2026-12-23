@@ -14,7 +14,12 @@ Free, with nothing to install: unzip it and open `Fluira.exe`. It starts out in 
 
 ## What's new
 
-### 3.6.0, the latest
+### 3.6.1, the latest
+
+- The Steampunk theme works now: choosing it made Fluira show an error and close.
+- If you are coming from 3.5: Fluira’s window has six themes, under “Appearance”, and the music widget hides when you click it anywhere.
+
+### 3.6.0
 
 ![The six themes of the window on the Performance page, and the music widget with a transparent background](imagenes/novedades.en.jpg)
 
