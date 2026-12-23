@@ -1,13 +1,17 @@
 {
-  "version": "3.3.1",
-  "file": "versiones/Fluira-3.3.1.exe",
-  "size": 2022912,
-  "sha256": "8df53176f4ca71cbfda249022690b7436e314b6fc91cb57cc1e9b3d48a24b3b4",
-  "date": "2026-12-22",
+  "version": "3.4.0",
+  "file": "versiones/Fluira-3.4.0.exe",
+  "size": 2112512,
+  "sha256": "5cd3eac5b4422d4ecf486bcb378db1028bef6a5378ceaf9d81e08ee49c731d49",
+  "date": "2026-12-23",
   "notes": [
-    "La flecha de la barra enseña los iconos de los demás programas encima de tu barra, sin cambiarla por la de Windows.",
-    "Ancla cualquier aplicación: búscala en la lista, arrástrala hasta la barra o hazlo con el clic derecho si ya está abierta.",
-    "También se anclan las de la Tienda, y las que cambian de carpeta al actualizarse, como Discord, siguen funcionando.",
-    "Lo anclado se cambia de sitio con el clic derecho."
+    "Fluira, también en inglés: se elige en «Aspecto», arriba del todo, y al principio sale en el idioma de tu Windows.",
+    "En la barra de tareas eliges una a una las aplicaciones ancladas, y los juegos ya no se cuelan entre ellas.",
+    "El widget de música tiene un botón para ocultarlo unos segundos: vuelve solo. Y al cambiar de diseño se coloca bien al momento."
+  ],
+  "notes_en": [
+    "Fluira now speaks English: choose the language at the top of “Appearance”. It starts out in the language of your Windows.",
+    "On the taskbar you choose the pinned apps one by one, and games no longer slip in among them.",
+    "The music widget has a button to hide it for a few seconds: it comes back by itself. And when you change its preset, it settles in the right place straight away."
   ]
 }

@@ -1,0 +1,108 @@
+# Fluira
+
+[Español](README.md) · **English**
+
+A customizer for Windows 10 and 11 that lives next to the clock: your games, performance, memory, volume, cursors and much more, all in one
+place and just the way you like it.
+
+### [⬇ Download Fluira](https://github.com/lafrutita/Fluira/raw/main/Fluira.zip)
+
+Free, with nothing to install: unzip it and open `Fluira.exe`. It starts out in the language of your Windows, and you can change it at the top of
+**Appearance**.
+
+![The taskbar, music, crosshair and Discord pages, with sample data](captura.en.png)
+
+## What's new
+
+### 3.4.0, the latest
+
+- Fluira now speaks English: choose the language at the top of “Appearance”. It starts out in the language of your Windows.
+- On the taskbar you choose the pinned apps one by one, and games no longer slip in among them.
+- The music widget has a button to hide it for a few seconds: it comes back by itself. And when you change its preset, it settles in the right place straight away.
+
+## What it does
+
+- **Games and apps.** A launcher that finds your Steam, Epic and Riot games. Each one can have its own resolution and color: they're applied when
+  you open it and undone when you close it.
+- **Performance and overlay.** Live charts of your PC, plus FPS, temperatures and ping on top of the game.
+- **Memory.** Frees up RAM by hand, when it fills up or at the times you say.
+- **Taskbar.** One of its own in place of the Windows one, with 23 models. You choose what goes on it: any app, widgets, music, shortcuts and
+  other programs' icons.
+- **Discord.** A button or a shortcut to mute yourself, and an overlay your way on top of the game.
+- **Crosshair.** One in the center of the screen, different for each game if you like.
+- **Cursor and trail.** Design the Windows pointers, with animations, and what the mouse leaves behind as it moves.
+- **Volume.** Each program's volume separately, with mixes that change them all at once.
+- **Music and lyrics.** A widget with whatever is playing, which hides for a few seconds if it gets in the way, Spotify's volume and the lyrics in time with the song.
+- **Network.** A test that tells you whether the problem is yours or your provider's.
+- **Tips.** What you can improve on your PC. It doesn't change anything on its own.
+
+Almost everything comes with presets that you can change and save under your own name.
+
+## How it works
+
+1. **Download it.** Unzip it and open `Fluira.exe`. There's no installer: it's a single file, and you can keep it wherever you want.
+2. **Choose what you want to use.** The settings window opens first. The taskbar, overlay, crosshair, cursors and the rest are turned on separately.
+3. **It stays next to the clock.** It keeps running when you close the window. Left-click the icon for your connection and your games. Right-click
+   it for the menu, with **Start with Windows** and **Exit**. If you can't see the icon, click the `^` arrow and drag it onto the taskbar.
+4. **It updates from here.** Fluira looks for new versions in this repository. In **Updates** you choose whether it tells you, installs them on its
+   own or doesn't look. Before changing anything it checks that the download is complete and that the new version starts on your PC; if something
+   goes wrong, you keep the one you had. Your settings are kept.
+
+## Security
+
+### Why Windows warns you when you open it
+
+Because it isn't signed and few people have downloaded it yet. The warning means Windows doesn't know it, not that it has found a virus. To open it,
+click **More info → Run anyway**.
+
+If your antivirus gives you the name of a threat, don't open it and tell us in [Issues](https://github.com/lafrutita/Fluira/issues).
+
+### Check your download
+
+Open PowerShell in the folder where you unzipped it and type:
+
+```powershell
+Get-FileHash .\Fluira.exe
+```
+
+The result has to match the `sha256` in [version.json](version.json), ignoring upper and lower case.
+
+### What it doesn't do
+
+- It doesn't touch games or other programs: it neither reads nor changes their memory. The overlay and the crosshair are transparent windows on top.
+  Even so, check your game's rules before using the crosshair in competitive matches.
+- It doesn't record what you type.
+- It has no ads or usage statistics, and it doesn't ask you for an account.
+- It doesn't change Windows files or Explorer. If you turn off its taskbar or close Fluira, the Windows one comes back.
+
+### What it stores and what it changes
+
+- Your settings, games and history stay on your PC, in `%LOCALAPPDATA%\Fluira`.
+- If you connect Discord, which is optional, its permission is stored there, encrypted by Windows.
+- In Windows it only changes what you ask it to, such as starting with Windows, the cursors, the resolution, the color or the volume.
+
+### What it connects to
+
+| When | Who | What it sends |
+|---|---|---|
+| Looking for updates | GitHub, this repository | Nothing of yours |
+| Measuring ping | Cloudflare (`1.1.1.1`) | Nothing of yours |
+| Running a network test | Cloudflare or LibreSpeed servers | Filler data, to measure the speed |
+| If you turn on lyrics | [LRCLIB](https://lrclib.net) | The song's title, artist, album and length |
+| If you connect Discord | Discord | The permission you give it |
+
+As with any connection, those services see your IP address.
+
+### Administrator rights
+
+It doesn't need them to work. It only asks for them if you want to see FPS, each program's network usage or clear the Windows cache, and you can
+say no.
+
+### Removing it
+
+Turn off **Start with Windows** and the cursors if you use them, click **Exit** in the icon's menu, and delete `Fluira.exe` and the
+`%LOCALAPPDATA%\Fluira` folder.
+
+## Versions
+
+Every version published here is in the [versiones](versiones) folder. This repository only holds the compiled program.

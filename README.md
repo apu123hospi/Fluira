@@ -1,25 +1,34 @@
 # Fluira
 
+**Español** · [English](README.en.md)
+
 Configurador para Windows 10 y 11 que vive junto al reloj: tus juegos, el rendimiento, la memoria, el volumen, los cursores
 y mucho más, en un solo sitio y a tu gusto.
 
 ### [⬇ Descargar Fluira](https://github.com/lafrutita/Fluira/raw/main/Fluira.zip)
 
-Gratis y sin instalar nada: descomprime el zip y abre `Fluira.exe`.
+Gratis y sin instalar nada: descomprime el zip y abre `Fluira.exe`. En español y en inglés: sale en el idioma de tu Windows, y se cambia arriba
+del todo en **Aspecto**.
 
 ![El lanzador, el volumen, la memoria y la música, con datos de ejemplo](captura.png)
 
 ## Novedades
 
-### 3.3.1, la última
+### 3.4.0, la última
+
+- Fluira, también en inglés: se elige en «Aspecto», arriba del todo, y al principio sale en el idioma de tu Windows.
+- En la barra de tareas eliges una a una las aplicaciones ancladas, y los juegos ya no se cuelan entre ellas.
+- El widget de música tiene un botón para ocultarlo unos segundos: vuelve solo. Y al cambiar de diseño se coloca bien al momento.
+
+<details>
+<summary>Versiones anteriores</summary>
+
+### 3.3.1
 
 - La flecha de la barra enseña los iconos de los demás programas encima de tu barra, sin cambiarla por la de Windows.
 - Ancla cualquier aplicación: búscala en la lista, arrástrala hasta la barra o hazlo con el clic derecho si ya está abierta.
 - También se anclan las de la Tienda, y las que cambian de carpeta al actualizarse, como Discord, siguen funcionando.
 - Lo anclado se cambia de sitio con el clic derecho.
-
-<details>
-<summary>Versiones anteriores</summary>
 
 ### 3.3.0
 
@@ -52,7 +61,7 @@ Gratis y sin instalar nada: descomprime el zip y abre `Fluira.exe`.
 - **Crosshair.** Una mirilla en el centro de la pantalla, distinta para cada juego si quieres.
 - **Cursor y rastro.** Diseña los punteros de Windows, con animaciones, y lo que deja el ratón al moverse.
 - **Volumen.** El de cada programa por separado, con mezclas que los cambian todos de golpe.
-- **Música y letra.** Un widget con lo que esté sonando, el volumen de Spotify y la letra al ritmo de la canción.
+- **Música y letra.** Un widget con lo que esté sonando, que se oculta unos segundos si te estorba, el volumen de Spotify y la letra al ritmo de la canción.
 - **Red.** Un test que dice si el problema es tuyo o del operador.
 - **Consejos.** Qué puedes mejorar en tu equipo. No cambia nada por su cuenta.
 
