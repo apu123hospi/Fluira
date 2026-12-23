@@ -20,6 +20,14 @@ Free, with nothing to install: unzip it and open `Fluira.exe`. It starts out in 
 - On the taskbar you choose the pinned apps one by one, and games no longer slip in among them.
 - The music widget has a button to hide it for a few seconds: it comes back by itself. And when you change its preset, it settles in the right place straight away.
 
+## Languages
+
+**Available now:** Spanish and English.
+
+**Coming soon:** Arabic, Brazilian Portuguese, Catalan, Croatian, Czech, Dutch, Finnish, French, German, Hebrew, Hindi, Hungarian, Indonesian,
+Italian, Japanese, Korean, Polish, Russian, Simplified Chinese, Sinhala, Slovak, Tamil, Thai, Traditional Chinese, Turkish, Ukrainian and
+Vietnamese.
+
 ## What it does
 
 - **Games and apps.** A launcher that finds your Steam, Epic and Riot games. Each one can have its own resolution and color: they're applied when

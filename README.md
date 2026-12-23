@@ -49,6 +49,14 @@ del todo en **Aspecto**.
 
 </details>
 
+## Idiomas
+
+**Ya disponibles:** español e inglés.
+
+**Próximamente:** alemán, árabe, catalán, checo, chino simplificado, chino tradicional, cingalés, coreano, croata, eslovaco, finés, francés,
+hebreo, hindi, húngaro, indonesio, italiano, japonés, neerlandés, polaco, portugués de Brasil, ruso, tailandés, tamil, turco, ucraniano y
+vietnamita.
+
 ## Qué hace
 
 - **Juegos y apps.** Un lanzador que encuentra los juegos de Steam, Epic y Riot. Cada uno puede llevar su resolución y su color:
