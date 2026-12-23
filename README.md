@@ -1,3 +1,5 @@
+![Fluira: tu Windows, a tu gusto](imagenes/portada.png)
+
 # Fluira
 
 **Español** · [English](README.en.md)
@@ -10,11 +12,11 @@ y mucho más, en un solo sitio y a tu gusto.
 Gratis y sin instalar nada: descomprime el zip y abre `Fluira.exe`. En español y en inglés: sale en el idioma de tu Windows, y se cambia arriba
 del todo en **Aspecto**.
 
-![El lanzador, el volumen, la memoria y la música, con datos de ejemplo](captura.png)
-
 ## Novedades
 
 ### 3.5.0, la última
+
+![La flecha con sus ocho modelos, los iconos a la vista, la vista previa de una ventana y el subrayado](imagenes/novedades.png)
 
 - La flecha de la barra, rehecha: ocho modelos, cuatro formas y cinco animaciones, con los colores que quieras y siempre legible.
 - Saca de la flecha los iconos que quieras tener a la vista: arrástralos hasta la barra, o márcalos con la chincheta o en Fluira.
@@ -68,6 +70,8 @@ hebreo, hindi, húngaro, indonesio, italiano, japonés, neerlandés, polaco, por
 vietnamita.
 
 ## Qué hace
+
+![Las páginas de la barra de tareas, la música, el crosshair y Discord, con datos de ejemplo](imagenes/pantallas.png)
 
 - **Juegos y apps.** Un lanzador que encuentra los juegos de Steam, Epic y Riot. Cada uno puede llevar su resolución y su color:
   se ponen al abrirlo y se quitan al cerrarlo.

@@ -1,3 +1,5 @@
+![Fluira: your Windows, your way](imagenes/portada.en.png)
+
 # Fluira
 
 [Español](README.md) · **English**
@@ -10,11 +12,11 @@ place and just the way you like it.
 Free, with nothing to install: unzip it and open `Fluira.exe`. It starts out in the language of your Windows, and you can change it at the top of
 **Appearance**.
 
-![The taskbar, music, crosshair and Discord pages, with sample data](captura.en.png)
-
 ## What's new
 
 ### 3.5.0, the latest
+
+![The arrow with its eight presets, icons in sight, the preview of a window and the underline](imagenes/novedades.en.png)
 
 - The taskbar arrow, rebuilt: eight presets, four layouts and five animations, in any colors you like and always readable.
 - Take the icons you want in sight out of the arrow: drag them onto the taskbar, or select them with the pin or in Fluira.
@@ -33,6 +35,8 @@ Italian, Japanese, Korean, Polish, Russian, Simplified Chinese, Sinhala, Slovak,
 Vietnamese.
 
 ## What it does
+
+![The taskbar, music, crosshair and Discord pages, with sample data](imagenes/pantallas.en.png)
 
 - **Games and apps.** A launcher that finds your Steam, Epic and Riot games. Each one can have its own resolution and color: they're applied when
   you open it and undone when you close it.
