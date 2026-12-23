@@ -14,9 +14,18 @@ del todo en **Aspecto**.
 
 ## Novedades
 
-### 3.5.0, la última
+### 3.6.0, la última
 
-![La flecha con sus ocho modelos, los iconos a la vista, la vista previa de una ventana y el subrayado](imagenes/novedades.png)
+![Los seis temas de la ventana en la página Rendimiento, y el widget de música con el fondo transparente](imagenes/novedades.jpg)
+
+- Seis temas para la ventana de Fluira: Steampunk, Plastilina, Collage, Plano azul, Cuaderno y Papel recortado. Se eligen en «Aspecto», con una miniatura de cada uno, y se cambia al momento.
+- Cada tema viste todas las secciones: el menú, los botones, las gráficas, las listas y hasta el velocímetro del test de red. Lo que sale en tu escritorio sigue como lo tengas.
+- El widget de música ya no deja pasar el ratón a lo que tiene detrás: también con el fondo transparente se oculta pulsándolo en cualquier parte.
+
+<details>
+<summary>Versiones anteriores</summary>
+
+### 3.5.0
 
 - La flecha de la barra, rehecha: ocho modelos, cuatro formas y cinco animaciones, con los colores que quieras y siempre legible.
 - Saca de la flecha los iconos que quieras tener a la vista: arrástralos hasta la barra, o márcalos con la chincheta o en Fluira.
@@ -25,9 +34,6 @@ del todo en **Aspecto**.
 - Los botones de Fluira en la barra llevan ya su logo, en blanco, y el de sus ajustes se reconoce a la primera.
 - El widget de música se oculta unos segundos pulsándolo en cualquier parte.
 - Desde esta versión, cuando sale una nueva la anterior deja de poder usarse: Fluira te lo dice y se actualiza con un botón, sin tocar tus ajustes.
-
-<details>
-<summary>Versiones anteriores</summary>
 
 ### 3.4.0
 
@@ -86,6 +92,8 @@ vietnamita.
 - **Música y letra.** Un widget con lo que esté sonando, que se oculta unos segundos si te estorba, el volumen de Spotify y la letra al ritmo de la canción.
 - **Red.** Un test que dice si el problema es tuyo o del operador.
 - **Consejos.** Qué puedes mejorar en tu equipo. No cambia nada por su cuenta.
+- **Aspecto.** Siete temas para la ventana: el original, claro, oscuro o de cristal, y seis hechos a mano, como si fuera de latón, de plastilina o
+  de papel.
 
 Casi todo trae diseños hechos que puedes cambiar y guardar con tu nombre.
 
@@ -159,3 +167,6 @@ Apaga **Iniciar con Windows** y los cursores si los usas, pulsa **Salir** en el 
 ## Versiones
 
 Aquí solo está la última: las anteriores ya no se ofrecen. Este repositorio solo tiene el programa ya compilado.
+
+Las letras que llevan dentro los temas son libres, con licencia [SIL Open Font 1.1](https://openfontlicense.org): Archivo, Kalam, Vollkorn y una
+basada en Share Tech Mono.

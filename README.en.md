@@ -14,9 +14,18 @@ Free, with nothing to install: unzip it and open `Fluira.exe`. It starts out in 
 
 ## What's new
 
-### 3.5.0, the latest
+### 3.6.0, the latest
 
-![The arrow with its eight presets, icons in sight, the preview of a window and the underline](imagenes/novedades.en.png)
+![The six themes of the window on the Performance page, and the music widget with a transparent background](imagenes/novedades.en.jpg)
+
+- Six themes for Fluira’s window: Steampunk, Clay, Collage, Blueprint, Notebook and Cut paper. Pick one in “Appearance”, where each has its thumbnail, and it changes right away.
+- Each theme dresses every section: the menu, buttons, charts, lists and even the speedometer of the network test. What shows on your desktop stays the way you have it.
+- The music widget no longer lets the mouse through to what is behind it: even with a transparent background, clicking it anywhere hides it.
+
+<details>
+<summary>Earlier versions</summary>
+
+### 3.5.0
 
 - The taskbar arrow, rebuilt: eight presets, four layouts and five animations, in any colors you like and always readable.
 - Take the icons you want in sight out of the arrow: drag them onto the taskbar, or select them with the pin or in Fluira.
@@ -25,6 +34,14 @@ Free, with nothing to install: unzip it and open `Fluira.exe`. It starts out in 
 - Fluira’s buttons on the taskbar now carry its logo, in white, and you can tell its settings at a glance.
 - The music widget hides for a few seconds when you click it anywhere.
 - From this version on, when a new one comes out the previous one can no longer be used: Fluira tells you and updates with one button, without touching your settings.
+
+### 3.4.0
+
+- Fluira now speaks English: choose the language at the top of “Appearance”. It starts out in the language of your Windows.
+- On the taskbar you choose the pinned apps one by one, and games no longer slip in among them.
+- The music widget has a button to hide it for a few seconds: it comes back by itself. And when you change its preset, it settles in the right place straight away.
+
+</details>
 
 ## Languages
 
@@ -51,6 +68,8 @@ Vietnamese.
 - **Music and lyrics.** A widget with whatever is playing, which hides for a few seconds if it gets in the way, Spotify's volume and the lyrics in time with the song.
 - **Network.** A test that tells you whether the problem is yours or your provider's.
 - **Tips.** What you can improve on your PC. It doesn't change anything on its own.
+- **Appearance.** Seven themes for the window: the original one, light, dark or glass, and six handmade ones, as if it were made of brass, clay or
+  paper.
 
 Almost everything comes with presets that you can change and save under your own name.
 
@@ -123,3 +142,6 @@ Turn off **Start with Windows** and the cursors if you use them, click **Exit** 
 ## Versions
 
 Only the latest one is here: earlier ones are no longer offered. This repository only holds the compiled program.
+
+The fonts inside the themes are free, under the [SIL Open Font License 1.1](https://openfontlicense.org): Archivo, Kalam, Vollkorn and one based on
+Share Tech Mono.

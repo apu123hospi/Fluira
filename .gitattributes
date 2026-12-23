@@ -2,4 +2,5 @@
 *.exe binary
 *.zip binary
 *.png binary
+*.jpg binary
 version.json -text
