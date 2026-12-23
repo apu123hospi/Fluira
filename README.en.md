@@ -4,8 +4,9 @@
 
 [Español](README.md) · **English**
 
-**Make Windows 10 and 11 your own, without touching its files.** A dynamic island, your videos as wallpaper, a Mac-style clock, your own
-taskbar, cursors, music with lyrics, an overlay for your games and much more. All in one app that lives next to the clock.
+**Make Windows 10 and 11 your own, without touching its files.** A dynamic island, pets that live on your desktop, your videos as
+wallpaper, a Mac-style clock, your own taskbar, cursors, music with lyrics, an overlay for your games and much more. All in one app
+that lives next to the clock.
 
 ### [⬇ Download Fluira](https://github.com/apu123hospi/Fluira/raw/main/Fluira.zip)
 
@@ -28,6 +29,17 @@ You turn on each thing separately, and see it before you apply it. Almost everyt
 - **14 presets and seven shapes**, liquid glass included, which really bends what is behind it.
 
 ![The 14 island presets at rest](imagenes/islas.en.jpg)
+
+### Pets on your desktop
+
+![Eleven pets on a desktop, on the ground and on top of two windows](imagenes/mascotas.en.jpg)
+
+- **They live their own lives:** they wander around, climb onto your windows, dance when music is playing and fall asleep when you're away for a while.
+- **Pick them up, throw them, stroke them and feed them,** or play ball with them. Right-click for their menu.
+- **Up to six at once, from 16 animals and 24 presets.** Each one with its own colors, clothes, size, name and personality.
+- **You decide how much they use.** With a full-screen game or video they hide and stop.
+
+![The 24 pet presets](imagenes/modelos.en.jpg)
 
 ### Your videos as wallpaper
 
@@ -99,7 +111,18 @@ The pictures are from the app, with sample data. The lettering may look slightly
 
 ## What's new
 
-### 3.7.0, the latest
+### 3.8.0, the latest
+
+- Pets for your desktop: cat, dog, fox, bunny, hamster, capybara, panda, turtle, axolotl, dragon, penguin, duck, frog, jelly, ghost and robot. Up to six at once.
+- You can pick them up, throw them, stroke them and feed them; they play ball, climb onto your windows and dance to your music. Right-click for their menu.
+- Each one your way: model, colors, clothes, size, name and personality, with one to try on their page that does the same as on the desktop.
+- You choose how much they use. Sitting still they are hardly drawn, and with a full-screen game or video they hide and stop.
+- Clock: Ctrl and the wheel change its size also while you are in another program.
+
+<details>
+<summary>Earlier versions</summary>
+
+### 3.7.0
 
 - The volume no longer shows up twice: with Fluira’s notice on you only see that one, and with it off, only the one from Windows.
 - Island: music, calendar, timer, clipboard, files at hand, water, volume, quick settings, performance, the weather and your notifications, on the edge of the screen. Fourteen presets, with a preview.
@@ -107,9 +130,6 @@ The pictures are from the app, with sample data. The lettering may look slightly
 - A clock on the desktop, Mac style: sixteen presets and animations to choose from. Set it up in Fluira or right on the clock.
 - Liquid glass for the island and the clock: it really bends what is behind them.
 - Fluira takes up less memory, and in “Memory use” you choose how much it keeps in exchange for opening sooner. No feature is lost.
-
-<details>
-<summary>Earlier versions</summary>
 
 ### 3.6.1
 
@@ -153,8 +173,8 @@ Vietnamese.
 ## How it works
 
 1. **Download it.** Unzip it and open `Fluira.exe`. There's no installer: it's a single file, and you can keep it wherever you want.
-2. **Choose what you want to use.** The settings window opens first. The island, wallpaper, taskbar, overlay, cursors and the rest are turned on separately,
-   and each has its own page with a preview.
+2. **Choose what you want to use.** The settings window opens first. The island, pets, wallpaper, taskbar, overlay, cursors and the rest
+   are turned on separately, and each has its own page with a preview.
 3. **It stays next to the clock.** It keeps running when you close the window. Left-click the icon for your connection and your games. Right-click
    it for the menu, with **Start with Windows** and **Exit**. If you can't see the icon, click the `^` arrow and drag it onto the taskbar.
 4. **It updates from here.** Fluira looks for new versions in this repository. In **Updates** you choose whether it tells you, installs them on its
@@ -190,13 +210,15 @@ The result has to match the `sha256` in [version.json](version.json), ignoring u
 - It doesn't record what you type. If you put the clipboard on the island, what you copy stays in memory while Fluira is open: it isn't saved to disk, never
   leaves your PC, and skips anything from password managers.
 - It doesn't store your notifications or send them anywhere. It only reads them if you put that part on the island and allow it in Windows.
+- The pets don't watch what you do. To climb onto your windows they only see where each one is, not what's inside, and to fall asleep, how long it's been
+  since you touched the mouse or keyboard.
 - It has no ads or usage statistics, and it doesn't ask you for an account.
 - It doesn't change Windows files or Explorer. If you turn off its taskbar or close Fluira, the Windows one comes back.
 
 ### What it stores and what it changes
 
-- Your settings, games, history and calendar notes stay on your PC, in `%LOCALAPPDATA%\Fluira`. For your videos and the files you leave on the island it
-  only remembers where they are: it doesn't copy or move them.
+- Your settings, games, pets, history and calendar notes stay on your PC, in `%LOCALAPPDATA%\Fluira`. For your videos and the files you
+  leave on the island it only remembers where they are: it doesn't copy or move them.
 - If you connect Discord, which is optional, its permission is stored there, encrypted by Windows.
 - In Windows it only changes what you ask it to, such as starting with Windows, the cursors, the resolution, the color or the volume.
 

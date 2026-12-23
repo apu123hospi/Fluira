@@ -1,24 +1,22 @@
 {
-  "version": "3.7.0",
-  "minimum": "3.7.0",
-  "file": "versiones/Fluira-3.7.0.exe",
-  "size": 4823552,
-  "sha256": "3a948cfd22cc198c875d227b5f4383ddcd09f7e3cc4343bcd04adc63184dfcaf",
+  "version": "3.8.0",
+  "minimum": "3.8.0",
+  "file": "versiones/Fluira-3.8.0.exe",
+  "size": 5121536,
+  "sha256": "bf726220fada63f7aebb28bd677a7fc304a9867a95b9d75a5ca9a90670b57ab6",
   "date": "2026-12-23",
   "notes": [
-    "El volumen ya no sale dos veces: con el aviso de Fluira encendido solo se ve el suyo, y apagado, solo el de Windows.",
-    "Isla: música, calendario, temporizador, portapapeles, archivos a mano, agua, volumen, ajustes rápidos, rendimiento, el tiempo y tus notificaciones, en el borde de la pantalla. Catorce modelos, con vista previa.",
-    "Fondo animado: pon tus vídeos detrás de los iconos, con su velocidad, giro y sonido, y elige cuánto pueden gastar. Mientras juegas se cierra solo.",
-    "Reloj en el escritorio, al estilo del Mac: dieciséis diseños y animaciones para elegir. Se ajusta desde Fluira o tocándolo.",
-    "Cristal líquido para la isla y el reloj: curva de verdad lo que tienen detrás.",
-    "Fluira ocupa menos memoria, y en «Consumo» eliges cuánta se queda a cambio de abrirse antes. No se pierde ninguna función."
+    "Mascotas para el escritorio: gato, perro, zorro, conejo, hámster, capibara, panda, tortuga, ajolote, dragón, pingüino, pato, rana, gelatina, fantasma y robot. Hasta seis a la vez.",
+    "Se dejan coger, lanzar, acariciar y dar de comer, juegan a la pelota, se suben a tus ventanas y bailan con tu música. Con el botón derecho sale su menú.",
+    "Cada una a tu gusto: modelo, colores, ropa, tamaño, nombre y carácter, con una de prueba en su página que hace lo mismo que en el escritorio.",
+    "Eliges cuánto gastan. Quietas casi no se dibujan, y con un juego o un vídeo a pantalla completa se esconden y se paran.",
+    "Reloj: Ctrl y la rueda cambian su tamaño también cuando estás en otro programa."
   ],
   "notes_en": [
-    "The volume no longer shows up twice: with Fluira’s notice on you only see that one, and with it off, only the one from Windows.",
-    "Island: music, calendar, timer, clipboard, files at hand, water, volume, quick settings, performance, the weather and your notifications, on the edge of the screen. Fourteen presets, with a preview.",
-    "Live wallpaper: put your videos behind the icons, with their own speed, rotation and sound, and choose how much they may use. It closes by itself while you play.",
-    "A clock on the desktop, Mac style: sixteen presets and animations to choose from. Set it up in Fluira or right on the clock.",
-    "Liquid glass for the island and the clock: it really bends what is behind them.",
-    "Fluira takes up less memory, and in “Memory use” you choose how much it keeps in exchange for opening sooner. No feature is lost."
+    "Pets for your desktop: cat, dog, fox, bunny, hamster, capybara, panda, turtle, axolotl, dragon, penguin, duck, frog, jelly, ghost and robot. Up to six at once.",
+    "You can pick them up, throw them, stroke them and feed them; they play ball, climb onto your windows and dance to your music. Right-click for their menu.",
+    "Each one your way: model, colors, clothes, size, name and personality, with one to try on their page that does the same as on the desktop.",
+    "You choose how much they use. Sitting still they are hardly drawn, and with a full-screen game or video they hide and stop.",
+    "Clock: Ctrl and the wheel change its size also while you are in another program."
   ]
 }

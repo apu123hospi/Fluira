@@ -4,8 +4,9 @@
 
 **Español** · [English](README.en.md)
 
-**Cambia Windows 10 y 11 a tu gusto, sin tocar sus archivos.** Una isla dinámica, tus vídeos de fondo de escritorio, un reloj al estilo del
-Mac, tu propia barra de tareas, cursores, música con letra, overlay para los juegos y mucho más. Todo en una aplicación que vive junto al reloj.
+**Cambia Windows 10 y 11 a tu gusto, sin tocar sus archivos.** Una isla dinámica, mascotas que viven en tu escritorio, tus vídeos de fondo, un
+reloj al estilo del Mac, tu propia barra de tareas, cursores, música con letra, overlay para los juegos y mucho más. Todo en una aplicación
+que vive junto al reloj.
 
 ### [⬇ Descargar Fluira](https://github.com/apu123hospi/Fluira/raw/main/Fluira.zip)
 
@@ -29,6 +30,17 @@ Cada cosa se enciende por separado y se ve antes de ponerla. Casi todo trae dise
 - **14 modelos y siete formas**, también de cristal líquido, que curva de verdad lo que tiene detrás.
 
 ![Los 14 modelos de isla en reposo](imagenes/islas.jpg)
+
+### Mascotas en el escritorio
+
+![Once mascotas en un escritorio, en el suelo y encima de dos ventanas](imagenes/mascotas.jpg)
+
+- **Viven a su aire:** pasean, se suben a tus ventanas, bailan si suena música y se duermen si te vas un rato.
+- **Se dejan coger, lanzar, acariciar y dar de comer,** y juegan a la pelota. Con el botón derecho sale su menú.
+- **Hasta seis a la vez, entre 16 animales y 24 diseños.** Cada una con sus colores, su ropa, su tamaño, su nombre y su carácter.
+- **Tú decides cuánto gastan.** Con un juego o un vídeo a pantalla completa se esconden y se paran.
+
+![Los 24 diseños de mascota](imagenes/modelos.jpg)
 
 ### Tus vídeos, de fondo
 
@@ -100,7 +112,18 @@ Las fotos son de la aplicación, con datos de ejemplo. En tu equipo la letra pue
 
 ## Novedades
 
-### 3.7.0, la última
+### 3.8.0, la última
+
+- Mascotas para el escritorio: gato, perro, zorro, conejo, hámster, capibara, panda, tortuga, ajolote, dragón, pingüino, pato, rana, gelatina, fantasma y robot. Hasta seis a la vez.
+- Se dejan coger, lanzar, acariciar y dar de comer, juegan a la pelota, se suben a tus ventanas y bailan con tu música. Con el botón derecho sale su menú.
+- Cada una a tu gusto: modelo, colores, ropa, tamaño, nombre y carácter, con una de prueba en su página que hace lo mismo que en el escritorio.
+- Eliges cuánto gastan. Quietas casi no se dibujan, y con un juego o un vídeo a pantalla completa se esconden y se paran.
+- Reloj: Ctrl y la rueda cambian su tamaño también cuando estás en otro programa.
+
+<details>
+<summary>Versiones anteriores</summary>
+
+### 3.7.0
 
 - El volumen ya no sale dos veces: con el aviso de Fluira encendido solo se ve el suyo, y apagado, solo el de Windows.
 - Isla: música, calendario, temporizador, portapapeles, archivos a mano, agua, volumen, ajustes rápidos, rendimiento, el tiempo y tus notificaciones, en el borde de la pantalla. Catorce modelos, con vista previa.
@@ -108,9 +131,6 @@ Las fotos son de la aplicación, con datos de ejemplo. En tu equipo la letra pue
 - Reloj en el escritorio, al estilo del Mac: dieciséis diseños y animaciones para elegir. Se ajusta desde Fluira o tocándolo.
 - Cristal líquido para la isla y el reloj: curva de verdad lo que tienen detrás.
 - Fluira ocupa menos memoria, y en «Consumo» eliges cuánta se queda a cambio de abrirse antes. No se pierde ninguna función.
-
-<details>
-<summary>Versiones anteriores</summary>
 
 ### 3.6.1
 
@@ -178,8 +198,8 @@ vietnamita.
 ## Cómo funciona
 
 1. **Descárgala.** Descomprime el zip y abre `Fluira.exe`. No se instala: es un solo archivo, y puedes guardarlo donde quieras.
-2. **Elige lo que quieras usar.** Al abrirla aparece el configurador. La isla, el fondo, la barra de tareas, el overlay, los cursores y lo demás
-   se encienden por separado, y cada cosa tiene su página con una vista previa.
+2. **Elige lo que quieras usar.** Al abrirla aparece el configurador. La isla, las mascotas, el fondo, la barra de tareas, el overlay,
+   los cursores y lo demás se encienden por separado, y cada cosa tiene su página con una vista previa.
 3. **Se queda junto al reloj.** Al cerrar la ventana sigue en marcha. Clic izquierdo en el icono: tu conexión y tus juegos. Clic derecho:
    el menú, con **Iniciar con Windows** y **Salir**. Si no ves el icono, pulsa la flecha `^` y arrástralo a la barra.
 4. **Se actualiza desde aquí.** Fluira busca las versiones nuevas en este repositorio. En **Actualizaciones** eliges si te avisa, si se
@@ -215,13 +235,15 @@ El resultado tiene que ser igual que el `sha256` de [version.json](version.json)
 - No registra lo que escribes. Si pones el portapapeles en la isla, lo que copias se queda en la memoria mientras Fluira está abierta: no se guarda en el
   disco ni sale de tu equipo, y se salta lo de los gestores de contraseñas.
 - No guarda tus notificaciones ni las manda a ningún sitio. Solo las lee si pones esa parte en la isla y le das permiso a Windows.
+- Las mascotas no miran lo que haces. Para subirse a tus ventanas solo ven dónde está cada una, no lo que hay dentro, y para dormirse, cuánto hace que
+  no tocas el ratón ni el teclado.
 - No tiene publicidad ni estadísticas de uso, y no te pide ninguna cuenta.
 - No cambia los archivos de Windows ni el Explorador. Si apagas su barra de tareas o cierras Fluira, vuelve la de Windows.
 
 ### Qué guarda y qué cambia
 
-- Tus ajustes, tus juegos, el historial y las notas del calendario se quedan en tu equipo, en `%LOCALAPPDATA%\Fluira`. De tus vídeos y de los archivos
-  que dejas en la isla solo recuerda dónde están: no los copia ni los mueve.
+- Tus ajustes, tus juegos, tus mascotas, el historial y las notas del calendario se quedan en tu equipo, en `%LOCALAPPDATA%\Fluira`.
+  De tus vídeos y de los archivos que dejas en la isla solo recuerda dónde están: no los copia ni los mueve.
 - Si conectas Discord, que es opcional, su permiso se guarda ahí cifrado por Windows.
 - En Windows solo cambia lo que tú le pides, como el inicio automático, los cursores, la resolución, el color o el volumen.
 
