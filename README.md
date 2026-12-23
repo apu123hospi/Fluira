@@ -9,6 +9,37 @@ Gratis y sin instalar nada: descomprime el zip y abre `Fluira.exe`.
 
 ![El lanzador, el volumen, la memoria y la música, con datos de ejemplo](captura.png)
 
+## Novedades
+
+### 3.3.1, la última
+
+- La flecha de la barra enseña los iconos de los demás programas encima de tu barra, sin cambiarla por la de Windows.
+- Ancla cualquier aplicación: búscala en la lista, arrástrala hasta la barra o hazlo con el clic derecho si ya está abierta.
+- También se anclan las de la Tienda, y las que cambian de carpeta al actualizarse, como Discord, siguen funcionando.
+- Lo anclado se cambia de sitio con el clic derecho.
+
+<details>
+<summary>Versiones anteriores</summary>
+
+### 3.3.0
+
+- Tu propia barra de tareas, con 23 modelos: eliges qué lleva y dónde, con widgets, tus juegos y los atajos de Fluira.
+- Discord: un botón para silenciarte desde la barra, un overlay a tu gusto y un atajo que abre el menú del juego para poder pulsarlo.
+- Música: la letra de cinco formas, la barra de la canción se arrastra y puedes cambiar el volumen de Spotify.
+- Cursores animados y 21 rastros para el ratón.
+- Elige qué llevan el widget de música y la ventanita junto al reloj, que ahora también tiene música.
+- Ponle el logo que quieras a cada juego y aplicación.
+
+### 3.2.0
+
+- Fluira se actualiza sola o te avisa: ya no hay que descargar nada a mano.
+- Limpiezas de memoria programadas: cada cierto tiempo o a la hora que digas, con ideas listas para usar.
+- El widget de música se arrastra suave, se pega a los bordes y se desliza al soltarlo.
+- En Volumen eliges en qué altavoces o auriculares se hacen los cambios, o en todos a la vez.
+- Aparecen más juegos de Epic, también los que usan otro lanzador.
+
+</details>
+
 ## Qué hace
 
 - **Juegos y apps.** Un lanzador que encuentra los juegos de Steam, Epic y Riot. Cada uno puede llevar su resolución y su color:
@@ -27,13 +58,72 @@ Gratis y sin instalar nada: descomprime el zip y abre `Fluira.exe`.
 
 Casi todo trae diseños hechos que puedes cambiar y guardar con tu nombre.
 
-## Al abrirla por primera vez
+## Cómo funciona
 
-- **Windows puede avisar de que no la conoce**, porque no está firmada. Pulsa **Más información → Ejecutar de todas formas**.
-- **Al cerrar la ventana sigue en marcha junto al reloj.** Si no ves el icono, pulsa la flecha `^` y arrástralo a la barra.
-- **Para que se abra al encender el equipo**, haz clic derecho en el icono y marca **Iniciar con Windows**.
+1. **Descárgala.** Descomprime el zip y abre `Fluira.exe`. No se instala: es un solo archivo, y puedes guardarlo donde quieras.
+2. **Elige lo que quieras usar.** Al abrirla aparece el configurador. La barra de tareas, el overlay, el crosshair, los cursores y lo demás
+   se encienden por separado.
+3. **Se queda junto al reloj.** Al cerrar la ventana sigue en marcha. Clic izquierdo en el icono: tu conexión y tus juegos. Clic derecho:
+   el menú, con **Iniciar con Windows** y **Salir**. Si no ves el icono, pulsa la flecha `^` y arrástralo a la barra.
+4. **Se actualiza desde aquí.** Fluira busca las versiones nuevas en este repositorio. En **Actualizaciones** eliges si te avisa, si se
+   instala sola o si no busca. Antes de cambiar nada comprueba que la descarga ha llegado entera y que la versión nueva arranca en tu
+   equipo; si algo falla, te quedas con la que tenías. Tus ajustes se conservan.
 
-## Actualizaciones
+## Seguridad
 
-Fluira busca las versiones nuevas en este repositorio. En **Actualizaciones** eliges si te avisa, si se instala sola o si no
-busca. Tus ajustes se conservan. Las versiones anteriores están en la carpeta [versiones](versiones).
+### Por qué avisa Windows al abrirla
+
+Porque no está firmada y todavía la ha descargado poca gente. Ese aviso dice que Windows no la conoce, no que haya encontrado un virus. Para
+abrirla, pulsa **Más información → Ejecutar de todas formas**.
+
+Si tu antivirus te da el nombre de una amenaza, no la abras y cuéntalo en [Issues](https://github.com/lafrutita/Fluira/issues).
+
+### Comprueba tu descarga
+
+Abre PowerShell en la carpeta donde la has descomprimido y escribe:
+
+```powershell
+Get-FileHash .\Fluira.exe
+```
+
+El resultado tiene que ser igual que el `sha256` de [version.json](version.json), sin contar mayúsculas y minúsculas.
+
+### Qué no hace
+
+- No se mete en los juegos ni en otros programas: no lee ni cambia su memoria. El overlay y el crosshair son ventanas transparentes
+  por encima. Aun así, mira las normas de tu juego antes de usar el crosshair en partidas competitivas.
+- No registra lo que escribes.
+- No tiene publicidad ni estadísticas de uso, y no te pide ninguna cuenta.
+- No cambia los archivos de Windows ni el Explorador. Si apagas su barra de tareas o cierras Fluira, vuelve la de Windows.
+
+### Qué guarda y qué cambia
+
+- Tus ajustes, tus juegos y el historial se quedan en tu equipo, en `%LOCALAPPDATA%\Fluira`.
+- Si conectas Discord, que es opcional, su permiso se guarda ahí cifrado por Windows.
+- En Windows solo cambia lo que tú le pides, como el inicio automático, los cursores, la resolución, el color o el volumen.
+
+### A qué se conecta
+
+| Cuándo | Con quién | Qué manda |
+|---|---|---|
+| Al buscar actualizaciones | GitHub, este repositorio | Nada tuyo |
+| Al medir el ping | Cloudflare (`1.1.1.1`) | Nada tuyo |
+| Al hacer un test de red | Cloudflare o servidores de LibreSpeed | Datos de relleno, para medir la velocidad |
+| Si enciendes la letra | [LRCLIB](https://lrclib.net) | El título, el artista, el álbum y la duración de la canción |
+| Si conectas Discord | Discord | El permiso que le das |
+
+Como en cualquier conexión, esos servicios ven tu dirección IP.
+
+### Permisos de administrador
+
+No los necesita para funcionar. Solo te los pide si quieres ver los FPS, el consumo de red de cada programa o vaciar la caché de Windows, y
+puedes decir que no.
+
+### Quitarla
+
+Apaga **Iniciar con Windows** y los cursores si los usas, pulsa **Salir** en el menú del icono y borra `Fluira.exe` y la carpeta
+`%LOCALAPPDATA%\Fluira`.
+
+## Versiones
+
+Todas las que se han publicado aquí están en la carpeta [versiones](versiones). Este repositorio solo tiene el programa ya compilado.
