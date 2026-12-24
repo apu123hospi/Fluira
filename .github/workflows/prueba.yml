@@ -13,10 +13,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { parte: orden, en: windows-2025 }
-          - { parte: orden, en: windows-2022 }
-          - { parte: iconos, en: windows-2025 }
-          - { parte: iconos, en: windows-2022 }
+          - { parte: olas, en: windows-2025 }
+          - { parte: olas, en: windows-2022 }
     name: ${{ matrix.parte }}-${{ matrix.en }}
     runs-on: ${{ matrix.en }}
     timeout-minutes: ${{ matrix.tope || 14 }}

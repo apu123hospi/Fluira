@@ -37,6 +37,26 @@ function Hilos {
     }
 }
 
+# Una tarjeta de sonido de mentira: estas máquinas no llevan ninguna.
+function Altavoces {
+    Set-Service AudioEndpointBuilder -StartupType Manual; Set-Service Audiosrv -StartupType Manual
+    Start-Service AudioEndpointBuilder, Audiosrv -ErrorAction Continue
+    try {
+        Invoke-WebRequest https://download.vb-audio.com/Download_CABLE/VBCABLE_Driver_Pack45.zip -OutFile "$aqui\cable.zip" -ErrorAction Stop
+        Expand-Archive "$aqui\cable.zip" "$aqui\cable" -Force
+        $firmas = Get-ChildItem "$aqui\cable" -Filter *.cat | ForEach-Object { (Get-AuthenticodeSignature $_.FullName).SignerCertificate } | Where-Object { $_ } | Sort-Object Thumbprint -Unique
+        foreach ($firma in $firmas) { Export-Certificate -Cert $firma -FilePath "$aqui\cable.cer" | Out-Null; Import-Certificate "$aqui\cable.cer" -CertStoreLocation Cert:\LocalMachine\TrustedPublisher | Out-Null; "firma: $($firma.Subject)" }
+        $instala = Start-Process "$aqui\cable\VBCABLE_Setup_x64.exe" -ArgumentList '-i', '-h' -WorkingDirectory "$aqui\cable" -PassThru
+        if (-not $instala.WaitForExit(60000)) { $instala.Kill(); 'el instalador del sonido no acaba' }
+    } catch { "sin tarjeta de sonido: $_" }
+    Start-Sleep 4
+    Restart-Service AudioEndpointBuilder -Force -ErrorAction Continue
+    Start-Service Audiosrv -ErrorAction Continue
+    Start-Sleep 3
+    Get-CimInstance Win32_SoundDevice | Format-Table Name, Status | Out-Host
+    Get-PnpDevice -Class AudioEndpoint -ErrorAction SilentlyContinue | Format-Table FriendlyName, Status | Out-Host
+}
+
 function Sucesos {
     Get-WinEvent -FilterHashtable @{ LogName = 'Application'; StartTime = (Get-Date).AddMinutes(-12); Level = 1, 2 } -ErrorAction SilentlyContinue | Select-Object -First 12 | ForEach-Object { "{0:HH:mm:ss} {1} {2}: {3}" -f $_.TimeCreated, $_.ProviderName, $_.Id, ($_.Message -replace '\s+', ' ').Substring(0, [Math]::Min(420, ($_.Message -replace '\s+', ' ').Length)) }
 }
@@ -219,8 +239,9 @@ switch ($Parte) {
         if (-not $prueba.WaitForExit(490000)) { 'LA PRUEBA NO ACABA'; $prueba.Kill() }
         Get-Content "$salida\prueba.txt" | Out-Host
     }
-    { $_ -in 'botones', 'redes', 'nuevas', 'rondas', 'colgado', 'fondos', 'cristal', 'lupa', 'iconos', 'orden' } {
+    { $_ -in 'botones', 'redes', 'nuevas', 'rondas', 'colgado', 'fondos', 'cristal', 'lupa', 'iconos', 'orden', 'olas' } {
         Efectos
+        if ($Parte -eq 'olas') { Altavoces }
         & $sonda oscuro 1
         Start-Sleep 2
         $prueba = Start-Process $sonda -ArgumentList $Parte, "$salida\fotos" -RedirectStandardOutput "$salida\prueba.txt" -NoNewWindow -PassThru
