@@ -1,0 +1,24 @@
+name: Prueba en Windows
+on:
+  push:
+    branches: [prueba-windows]
+permissions:
+  contents: read
+concurrency:
+  group: completa
+  cancel-in-progress: true
+jobs:
+  prueba:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { parte: fondos, en: windows-2025 }
+          - { parte: fondos, en: windows-2022 }
+    name: ${{ matrix.parte }}-${{ matrix.en }}
+    runs-on: ${{ matrix.en }}
+    timeout-minutes: ${{ matrix.tope || 14 }}
+    steps:
+      - uses: actions/checkout@v4
+      - shell: pwsh
+        run: ./prueba.ps1 ${{ matrix.parte }}
