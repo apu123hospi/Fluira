@@ -4,9 +4,9 @@
 
 **Español** · [English](README.en.md)
 
-**Cambia Windows 10 y 11 a tu gusto, sin tocar sus archivos.** Una isla dinámica, una barra de tareas de cristal, mascotas y nieve en
-el escritorio, tus vídeos de fondo, un reloj al estilo del Mac, cursores, música con letra, overlay para los juegos y mucho más. Todo en una
-aplicación que vive junto al reloj.
+**Cambia Windows 10 y 11 a tu gusto, sin tocar sus archivos.** Una isla dinámica, una barra de tareas de cristal, otro aspecto para el Explorador,
+Inicio, el buscador y las notificaciones, mascotas y nieve en el escritorio, tus vídeos de fondo, un reloj al estilo del Mac, cursores, música con
+letra, overlay para los juegos y mucho más. Todo en una aplicación que vive junto al reloj.
 
 ### [⬇ Descargar Fluira](https://github.com/apu123hospi/Fluira/raw/main/Fluira.zip)
 
@@ -41,6 +41,20 @@ Cada cosa se enciende por separado y se ve antes de ponerla. Casi todo trae dise
 - **El botón de Inicio, como quieras:** con siete dibujos, o con una imagen tuya. Y el buscador, con una lupa o con su cuadro.
 - **Los iconos de los demás programas**, dentro de la flecha o a la vista. Al pasar por una aplicación ves cómo está su ventana.
 
+### El aspecto de Windows
+
+![El Explorador, el buscador, Inicio y las notificaciones de un Windows de verdad, y los 13 modelos](imagenes/windows.jpg)
+
+- **El Explorador de archivos, el buscador, el menú Inicio y las notificaciones,** de cristal o del color que quieras. Con 13 modelos, el mismo para todo
+  o uno para cada parte.
+- **Cada cosa a tu gusto:** el fondo, las letras, el borde, las esquinas y los cuadros. El botón de Inicio también cambia de dibujo.
+- **Las notificaciones,** en otro sitio de la pantalla, o solo en la isla.
+- **Al apagarlo todo vuelve a ser como era.** No cambia ningún archivo de Windows. Y si esa parte de Windows fallara, Fluira lo quita sola.
+- **Está en pruebas,** y pensado para Windows 11 en modo oscuro: en claro, del Explorador solo cambia la parte de arriba. En Windows 10 cambian Inicio, el
+  buscador y las notificaciones. Si en tu Windows algo no se puede cambiar, su página te lo dice.
+
+Las cuatro fotos grandes son de un Windows de verdad.
+
 ### Mascotas en el escritorio
 
 ![Once mascotas, dibujadas y de píxeles, en un escritorio, en el suelo y encima de dos ventanas](imagenes/mascotas.jpg)
@@ -54,10 +68,12 @@ Cada cosa se enciende por separado y se ve antes de ponerla. Casi todo trae dise
 
 ### Nieve
 
-![Un escritorio nevado, y seis de los modelos de nieve](imagenes/nieve.jpg)
+![Un escritorio nevado, con una bola en la barra y otra estampada contra el borde, y seis de los modelos de nieve](imagenes/nieve.jpg)
 
 - **Cae por el escritorio y se amontona** en la barra de tareas, el reloj, la música y la isla.
-- **Con el ratón la apartas o la tiras abajo.** Los clics siguen llegando a lo que hay debajo.
+- **Haz bolas y lánzalas:** pasa el ratón de lado por la nieve para apiñarla, agarra la bola y tírala contra un borde del escritorio. Se estampa, gotea y
+  se derrite.
+- **O tírala abajo con un clic.** Salvo en las bolas, los clics siguen llegando a lo que hay debajo.
 - **11 modelos,** de los copos de cristal a la ceniza, con su cantidad, su tamaño, su viento y su altura.
 - **Puede subir un poco el consumo del equipo.** Se para sola con un juego, con una ventana maximizada o cuando no estás.
 
@@ -123,13 +139,20 @@ Las fotos son de la aplicación, con datos de ejemplo. En tu equipo la letra pue
 
 ## Novedades
 
-### 3.9.1, la última
+### 3.9.2, la última
+
+- «Aspecto de Windows» vuelve, y ahora sí funciona: el Explorador de archivos, el buscador, el menú Inicio con su botón y las notificaciones. Está rehecho, y probado en equipos con Windows de verdad. Viene apagado, con tus diseños como los dejaste.
+- Si esa parte de Windows llegara a fallar o a dejar de responder, Fluira lo quita a la primera, y no lo vuelve a poner sin que tú lo digas.
+- Nieve: apíñala con el ratón para hacer bolas, agárralas y lánzalas contra los bordes del escritorio. Se estampan, gotean y se derriten. El tamaño, la fuerza y lo que tardan, a tu gusto.
+- Con la barra de Fluira puesta, si el Explorador se reiniciaba, podía cerrarse una y otra vez, y la barra quedaba más arriba de su sitio. Ya no.
+
+### 3.9.1
 
 - «Aspecto de Windows» se retira mientras se arregla: en algunos equipos, al encenderlo, Windows dejaba de responder. Si lo tenías puesto, ya no toca nada, y tu diseño se guarda para cuando vuelva.
 
 ### 3.9.0
 
-- Aspecto de Windows: el Explorador de archivos, el buscador, el menú Inicio con su botón y las notificaciones, a tu gusto. Trece modelos, de cristal o de color, o el tuyo. No cambia ningún archivo de Windows y, al apagarlo, todo vuelve a ser como era. Está en pruebas. **Retirado en la 3.9.1.**
+- Aspecto de Windows: el Explorador de archivos, el buscador, el menú Inicio con su botón y las notificaciones, a tu gusto. Trece modelos, de cristal o de color, o el tuyo. No cambia ningún archivo de Windows y, al apagarlo, todo vuelve a ser como era. Está en pruebas. **Retirado en la 3.9.1, y de vuelta en la 3.9.2.**
 - Barra de tareas: un modelo de cristal de verdad, que curva lo que tiene detrás, y siete dibujos para el botón de Inicio, o una imagen tuya.
 - La barra ya no desaparece al hacer una captura, los iconos se ordenan arrastrándolos y las aplicaciones abiertas pueden ir siempre a la derecha. Si una no se cierra con la cruz de su vista previa, Fluira te dice por qué.
 - Nieve en el escritorio, con once modelos. Se amontona en la barra, el reloj, la música y la isla, y la tiras abajo con el ratón. Puede subir un poco el consumo.
@@ -235,8 +258,8 @@ vietnamita.
 ## Cómo funciona
 
 1. **Descárgala.** Descomprime el zip y abre `Fluira.exe`. No se instala: es un solo archivo, y puedes guardarlo donde quieras.
-2. **Elige lo que quieras usar.** Al abrirla aparece el configurador. La isla, la barra de tareas, las mascotas, la nieve, el fondo,
-   el overlay, los cursores y lo demás se encienden por separado, y cada cosa tiene su página con una vista previa.
+2. **Elige lo que quieras usar.** Al abrirla aparece el configurador. La isla, la barra de tareas, el aspecto de Windows, las mascotas, la nieve,
+   el fondo, el overlay, los cursores y lo demás se encienden por separado, y cada cosa tiene su página con una vista previa.
 3. **Se queda junto al reloj.** Al cerrar la ventana sigue en marcha. Clic izquierdo en el icono: tu conexión y tus juegos. Clic derecho:
    el menú, con **Iniciar con Windows** y **Salir**. Si no ves el icono, pulsa la flecha `^` y arrástralo a la barra.
 4. **Se actualiza desde aquí.** Fluira busca las versiones nuevas en este repositorio. En **Actualizaciones** eliges si te avisa, si se
@@ -244,7 +267,7 @@ vietnamita.
    con un botón, nunca en medio de una partida. Antes de cambiar nada comprueba que la descarga ha llegado entera y que la versión nueva
    arranca en tu equipo. Tus ajustes se conservan.
 
-![Las páginas de la barra de tareas, la isla, la nieve y las mascotas, con datos de ejemplo](imagenes/pantallas.jpg)
+![Las páginas de la barra de tareas, el aspecto de Windows, la nieve y las mascotas, con datos de ejemplo](imagenes/pantallas.jpg)
 
 ## Seguridad
 
@@ -267,8 +290,11 @@ El resultado tiene que ser igual que el `sha256` de [version.json](version.json)
 
 ### Qué no hace
 
-- No se mete en los juegos ni en otros programas: no lee ni cambia su memoria. El overlay y el crosshair son ventanas transparentes por encima. Aun así, mira las normas
+- No se mete en los juegos: no lee ni cambia su memoria. El overlay y el crosshair son ventanas transparentes por encima. Aun así, mira las normas
   de tu juego antes de usar el crosshair en partidas competitivas.
+- No entra en otros programas, salvo que enciendas **Aspecto de Windows**. Para cambiarlos, carga una pieza pequeña de Fluira en el Explorador, el
+  buscador, Inicio y las notificaciones, y en ningún otro. Solo cambia colores, bordes y formas: no lee lo que hay escrito ni guarda nada. Algún
+  antivirus puede avisar de eso. Al apagarlo, o al cerrar Fluira, todo queda como estaba.
 - No registra lo que escribes. Si pones el portapapeles en la isla, lo que copias se queda en la memoria mientras Fluira está abierta: no se guarda en el
   disco ni sale de tu equipo, y se salta lo de los gestores de contraseñas.
 - No guarda tus notificaciones ni las manda a ningún sitio. Solo las lee si pones esa parte en la isla y le das permiso a Windows.
@@ -276,8 +302,8 @@ El resultado tiene que ser igual que el `sha256` de [version.json](version.json)
   no tocas el ratón ni el teclado.
 - No mira tu pantalla, con dos excepciones que se quedan en tu equipo: el cristal, para curvar lo que tiene detrás, y el fondo animado, que la mira un
   instante reducida a 48 × 27 cuadros para saber si el vídeo se ve. Nada de eso se guarda ni se manda.
-- No manda informes. Si el fondo animado no te funciona, en su página puedes copiar uno: lo ves tú, y no lleva tu nombre, tus archivos ni el título de tus
-  ventanas.
+- No manda informes. Si algo no te funciona, en las páginas del fondo animado y del aspecto de Windows puedes copiar uno: lo ves tú, y no lleva
+  tu nombre, tus archivos ni el título de tus ventanas.
 - No tiene publicidad ni estadísticas de uso, y no te pide ninguna cuenta.
 - No cambia ningún archivo de Windows. Si apagas su barra de tareas o cierras Fluira, vuelve la de Windows.
 

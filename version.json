@@ -1,16 +1,22 @@
 {
-  "version": "3.9.1",
-  "minimum": "3.9.1",
-  "file": "versiones/Fluira-3.9.1.exe",
-  "size": 5614080,
-  "sha256": "59817cc1fc1c1394ec7aeb23dd6eb08dd8d46396482d699c80ec3ef5ac56700e",
+  "version": "3.9.2",
+  "minimum": "3.9.2",
+  "file": "versiones/Fluira-3.9.2.exe",
+  "size": 5691392,
+  "sha256": "53e66431c1b3f07167b6db7accc4400302e44e4d4a8ce569fc0bd98537f0c93b",
   "date": "2026-12-24",
   "notes": [
-    "«Aspecto de Windows» se retira mientras se arregla: en algunos equipos, al encenderlo, Windows dejaba de responder. Si lo tenías puesto, ya no toca nada, y tu diseño se guarda para cuando vuelva.",
+    "«Aspecto de Windows» vuelve, y ahora sí funciona: el Explorador de archivos, el buscador, el menú Inicio con su botón y las notificaciones. Está rehecho, y probado en equipos con Windows de verdad. Viene apagado, con tus diseños como los dejaste.",
+    "Si esa parte de Windows llegara a fallar o a dejar de responder, Fluira lo quita a la primera, y no lo vuelve a poner sin que tú lo digas.",
+    "Nieve: apíñala con el ratón para hacer bolas, agárralas y lánzalas contra los bordes del escritorio. Se estampan, gotean y se derriten. El tamaño, la fuerza y lo que tardan, a tu gusto.",
+    "Con la barra de Fluira puesta, si el Explorador se reiniciaba, podía cerrarse una y otra vez, y la barra quedaba más arriba de su sitio. Ya no.",
     "Si vienes de la 3.8: tienes una barra de tareas de cristal, nieve en el escritorio, veinte mascotas de píxeles, una isla más suave y bastante menos consumo."
   ],
   "notes_en": [
-    "Windows' look is gone while it's being fixed: on some computers, Windows stopped responding when you turned it on. If you had it on, it no longer changes anything, and your design is kept for when it returns.",
+    "Windows' look is back, and now it does work: File Explorer, Search, the Start menu with its button and the notifications. It has been rebuilt, and tested on PCs running real Windows. It comes turned off, with your designs as you left them.",
+    "If that part of Windows ever crashes or stops responding, Fluira removes it straight away, and won't put it back unless you say so.",
+    "Snow: pack it with the mouse to make snowballs, grab them and throw them at the edges of your desktop. They splat, drip and melt. How big they are, how hard they fly and how long they last is up to you.",
+    "With Fluira's taskbar on, if Explorer restarted, it could keep closing over and over, and the taskbar ended up too high. Not anymore.",
     "If you come from 3.8: you have a glass taskbar, snow on your desktop, twenty pixel pets, a smoother island and much lower usage."
   ]
 }

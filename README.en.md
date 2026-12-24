@@ -4,9 +4,9 @@
 
 [Español](README.md) · **English**
 
-**Make Windows 10 and 11 your own, without touching its files.** A dynamic island, a glass taskbar, pets and snow on your
-desktop, your videos as wallpaper, a Mac-style clock, cursors, music with lyrics, an overlay for your games and much more. All in one app that
-lives next to the clock.
+**Make Windows 10 and 11 your own, without touching its files.** A dynamic island, a glass taskbar, a new look for File Explorer, Start, Search and
+notifications, pets and snow on your desktop, your videos as wallpaper, a Mac-style clock, cursors, music with lyrics, an overlay for your games
+and much more. All in one app that lives next to the clock.
 
 ### [⬇ Download Fluira](https://github.com/apu123hospi/Fluira/raw/main/Fluira.zip)
 
@@ -40,6 +40,21 @@ You turn on each thing separately, and see it before you apply it. Almost everyt
 - **The Start button, your way:** with seven drawings, or a picture of yours. And Search, as a magnifying glass or with its box.
 - **Other programs' icons**, inside the arrow or in sight. Rest the mouse on an app to see its window.
 
+### Windows' look
+
+![File Explorer, Search, Start and the notifications of a real Windows, and the 13 presets](imagenes/windows.en.jpg)
+
+- **File Explorer, Search, the Start menu and the notifications,** in glass or in any color you like. With 13 presets, the same for everything or one for
+  each part.
+- **Every detail your way:** the background, the lettering, the border, the corners and the boxes. The Start button can get another drawing too.
+- **Notifications** somewhere else on the screen, or only on the island.
+- **Turn it off and everything goes back to how it was.** It doesn't change any Windows file. And if that part of Windows ever fails, Fluira removes it by
+  itself.
+- **This is experimental,** and made for Windows 11 in dark mode: in light mode, only the top of File Explorer changes. On Windows 10, Start, Search and the
+  notifications change. If something can't be changed on your Windows, its page tells you.
+
+The four big pictures are from a real Windows.
+
 ### Pets on your desktop
 
 ![Eleven pets, drawn and in pixels, on a desktop, on the ground and on top of two windows](imagenes/mascotas.en.jpg)
@@ -53,10 +68,12 @@ You turn on each thing separately, and see it before you apply it. Almost everyt
 
 ### Snow
 
-![A snowy desktop, and six of the snow presets](imagenes/nieve.en.jpg)
+![A snowy desktop, with a snowball on the taskbar and another splattered on the edge, and six of the snow presets](imagenes/nieve.en.jpg)
 
 - **It falls over your desktop and piles up** on the taskbar, the clock, the music and the island.
-- **Brush it aside or knock it down with the mouse.** Your clicks still reach what is underneath.
+- **Make snowballs and throw them:** move the mouse sideways through the snow to pack it, grab the ball and throw it at an edge of your desktop. It
+  splats, drips and melts.
+- **Or knock it down with a click.** Except on the snowballs, your clicks still reach what is underneath.
 - **11 presets,** from crystal flakes to ash, each with its own amount, size, wind and height.
 - **It may use a bit more of your PC.** It stops by itself with a game, with a maximized window or when you're away.
 
@@ -122,13 +139,20 @@ The pictures are from the app, with sample data. The lettering may look slightly
 
 ## What's new
 
-### 3.9.1, the latest
+### 3.9.2, the latest
+
+- Windows' look is back, and now it does work: File Explorer, Search, the Start menu with its button and the notifications. It has been rebuilt, and tested on PCs running real Windows. It comes turned off, with your designs as you left them.
+- If that part of Windows ever crashes or stops responding, Fluira removes it straight away, and won't put it back unless you say so.
+- Snow: pack it with the mouse to make snowballs, grab them and throw them at the edges of your desktop. They splat, drip and melt. How big they are, how hard they fly and how long they last is up to you.
+- With Fluira's taskbar on, if Explorer restarted, it could keep closing over and over, and the taskbar ended up too high. Not anymore.
+
+### 3.9.1
 
 - Windows' look is gone while it's being fixed: on some computers, Windows stopped responding when you turned it on. If you had it on, it no longer changes anything, and your design is kept for when it returns.
 
 ### 3.9.0
 
-- Windows' look: File Explorer, Search, the Start menu with its button and the notifications, your way. Thirteen presets, in glass or in color, or your own. It doesn't change any Windows file, and everything goes back when you turn it off. This is experimental. **Removed in 3.9.1.**
+- Windows' look: File Explorer, Search, the Start menu with its button and the notifications, your way. Thirteen presets, in glass or in color, or your own. It doesn't change any Windows file, and everything goes back when you turn it off. This is experimental. **Removed in 3.9.1, and back in 3.9.2.**
 - Taskbar: a real glass preset that bends what is behind it, and seven drawings for the Start button, or a picture of yours.
 - The taskbar no longer disappears when you take a screenshot, icons can be reordered by dragging them, and open apps can always go on the right. If one doesn't close with the cross on its preview, Fluira tells you why.
 - Snow on your desktop, with eleven presets. It piles up on the taskbar, the clock, the music and the island, and you knock it down with the mouse. It may use a bit more of your PC.
@@ -210,7 +234,7 @@ Vietnamese.
 ## How it works
 
 1. **Download it.** Unzip it and open `Fluira.exe`. There's no installer: it's a single file, and you can keep it wherever you want.
-2. **Choose what you want to use.** The settings window opens first. The island, taskbar, pets, snow, wallpaper, overlay, cursors
+2. **Choose what you want to use.** The settings window opens first. The island, taskbar, Windows' look, pets, snow, wallpaper, overlay, cursors
    and the rest are turned on separately, and each has its own page with a preview.
 3. **It stays next to the clock.** It keeps running when you close the window. Left-click the icon for your connection and your games. Right-click
    it for the menu, with **Start with Windows** and **Exit**. If you can't see the icon, click the `^` arrow and drag it onto the taskbar.
@@ -219,7 +243,7 @@ Vietnamese.
    button, never in the middle of a game. Before changing anything it checks that the download is complete and that the new version starts on
    your PC. Your settings are kept.
 
-![The taskbar, island, snow and pets pages, with sample data](imagenes/pantallas.en.jpg)
+![The taskbar, Windows' look, snow and pets pages, with sample data](imagenes/pantallas.en.jpg)
 
 ## Security
 
@@ -242,8 +266,11 @@ The result has to match the `sha256` in [version.json](version.json), ignoring u
 
 ### What it doesn't do
 
-- It doesn't touch your games or other programs: it neither reads nor changes their memory. The overlay and the crosshair are transparent windows on top. Even so, check
+- It doesn't touch your games: it neither reads nor changes their memory. The overlay and the crosshair are transparent windows on top. Even so, check
   your game's rules before using the crosshair in competitive matches.
+- It doesn't go into other programs, unless you turn on **Windows' look**. To change them, it loads a small piece of Fluira into File Explorer, Search,
+  Start and the notifications, and nothing else. It only changes colors, borders and shapes: it doesn't read what is written there or store anything.
+  Some antivirus programs may warn you about that. When you turn it off, or close Fluira, everything goes back to how it was.
 - It doesn't record what you type. If you put the clipboard on the island, what you copy stays in memory while Fluira is open: it isn't saved to disk, never
   leaves your PC, and skips anything from password managers.
 - It doesn't store your notifications or send them anywhere. It only reads them if you put that part on the island and allow it in Windows.
@@ -251,8 +278,8 @@ The result has to match the `sha256` in [version.json](version.json), ignoring u
   since you touched the mouse or keyboard.
 - It doesn't look at your screen, with two exceptions that stay on your PC: glass, to bend what is behind it, and the live wallpaper, which looks at the
   screen for an instant, reduced to 48 × 27 squares, to know whether the video can be seen. None of that is stored or sent.
-- It doesn't send reports. If the live wallpaper doesn't work for you, you can copy one on its page: you see it, and it doesn't include your name, your files or your
-  windows' titles.
+- It doesn't send reports. If something doesn't work for you, on the live wallpaper and Windows' look pages you can copy one: you see it, and it doesn't
+  include your name, your files or your windows' titles.
 - It has no ads or usage statistics, and it doesn't ask you for an account.
 - It doesn't change any Windows file. If you turn off its taskbar or close Fluira, the Windows one comes back.
 
