@@ -1,18 +1,28 @@
 {
-  "version": "3.8.2",
-  "minimum": "3.8.2",
-  "file": "versiones/Fluira-3.8.2.exe",
-  "size": 5125120,
-  "sha256": "c6018c9f39eaad782d548ff6bcc423bd9baaedba7fe8c7e81ad8fcbc789224f1",
+  "version": "3.9.0",
+  "minimum": "3.9.0",
+  "file": "versiones/Fluira-3.9.0.exe",
+  "size": 5613568,
+  "sha256": "26fcebd4ec52681dcd8ac848f8f5afa5137feb09638f02a9d784b1f531921af6",
   "date": "2026-12-24",
   "notes": [
-    "Fluira ya no se cierra con un error al tocar las mascotas o cambiar algo en su página. Pasaba con la hora de España y la de otros países.",
-    "Si tu equipo no da algún dato, como los de la gráfica o el ping, Fluira sigue sin él en vez de cerrarse.",
-    "Si vienes de la 3.7: tienes mascotas para el escritorio, dieciséis animales que pasean, se suben a tus ventanas y se dejan coger. Se encienden en «Mascotas»."
+    "Aspecto de Windows: el Explorador de archivos, el buscador, el menú Inicio con su botón y las notificaciones, a tu gusto. Trece modelos, de cristal o de color, o el tuyo. No cambia ningún archivo de Windows y, al apagarlo, todo vuelve a ser como era. Está en pruebas.",
+    "Barra de tareas: un modelo de cristal de verdad, que curva lo que tiene detrás, y siete dibujos para el botón de Inicio, o una imagen tuya.",
+    "La barra ya no desaparece al hacer una captura, los iconos se ordenan arrastrándolos y las aplicaciones abiertas pueden ir siempre a la derecha. Si una no se cierra con la cruz de su vista previa, Fluira te dice por qué.",
+    "Nieve en el escritorio, con once modelos. Se amontona en la barra, el reloj, la música y la isla, y la tiras abajo con el ratón. Puede subir un poco el consumo.",
+    "Mascotas de píxeles: veinte modelos nuevos, también con los píxeles grandes. Y todas se mueven más suaves.",
+    "Isla: el cristal líquido ya no va a tirones. Cada notificación sale en grande una sola vez, luego queda la campana con su número unos segundos, y al abrir la isla ahí las tienes.",
+    "Fondo animado: preparado para los Windows 11 más nuevos, que montan el escritorio de otra manera. Además comprueba que el vídeo se ve y, si no, prueba otros modos y te lo dice.",
+    "Fluira gasta bastante menos: con todo encendido, casi la mitad de procesador en nuestras pruebas. Y las páginas se abren antes."
   ],
   "notes_en": [
-    "Fluira no longer closes with an error when you touch the pets or change something on their page. It happened in the time zones of Spain and other countries.",
-    "If your computer does not report something, such as the graphics card data or the ping, Fluira carries on without it instead of closing.",
-    "If you are coming from 3.7: there are pets for your desktop, sixteen animals that wander around, climb onto your windows and let you pick them up. Turn them on in “Pets”."
+    "Windows' look: File Explorer, Search, the Start menu with its button and the notifications, your way. Thirteen presets, in glass or in color, or your own. It doesn't change any Windows file, and everything goes back when you turn it off. This is experimental.",
+    "Taskbar: a real glass preset that bends what is behind it, and seven drawings for the Start button, or a picture of yours.",
+    "The taskbar no longer disappears when you take a screenshot, icons can be reordered by dragging them, and open apps can always go on the right. If one doesn't close with the cross on its preview, Fluira tells you why.",
+    "Snow on your desktop, with eleven presets. It piles up on the taskbar, the clock, the music and the island, and you knock it down with the mouse. It may use a bit more of your PC.",
+    "Pixel pets: twenty new presets, some with big pixels. And they all move more smoothly.",
+    "Island: liquid glass no longer stutters. Each notification shows up big only once, then the bell stays with its number for a few seconds, and they are all there when you open the island.",
+    "Live wallpaper: ready for the newest Windows 11, which builds the desktop differently. It also checks that the video can be seen and, if not, tries other ways and tells you.",
+    "Fluira uses quite a bit less: with everything on, almost half the processor in our tests. And the pages open sooner."
   ]
 }
