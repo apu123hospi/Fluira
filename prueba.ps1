@@ -239,7 +239,7 @@ switch ($Parte) {
         if (-not $prueba.WaitForExit(490000)) { 'LA PRUEBA NO ACABA'; $prueba.Kill() }
         Get-Content "$salida\prueba.txt" | Out-Host
     }
-    { $_ -in 'botones', 'redes', 'nuevas', 'rondas', 'colgado', 'fondos', 'cristal', 'lupa', 'iconos', 'orden', 'olas' } {
+    { $_ -in 'botones', 'redes', 'nuevas', 'rondas', 'colgado', 'fondos', 'cristal', 'lupa', 'iconos', 'orden', 'olas', 'coste' } {
         Efectos
         if ($Parte -eq 'olas') { Altavoces }
         & $sonda oscuro 1
