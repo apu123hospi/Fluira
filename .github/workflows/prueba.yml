@@ -13,8 +13,12 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { parte: fondos, en: windows-2025 }
-          - { parte: fondos, en: windows-2022 }
+          - { parte: cristal, en: windows-2025 }
+          - { parte: cristal, en: windows-2022 }
+          - { parte: lupa, en: windows-2025 }
+          - { parte: lupa, en: windows-2022 }
+          - { parte: iconos, en: windows-2025 }
+          - { parte: iconos, en: windows-2022 }
     name: ${{ matrix.parte }}-${{ matrix.en }}
     runs-on: ${{ matrix.en }}
     timeout-minutes: ${{ matrix.tope || 14 }}
