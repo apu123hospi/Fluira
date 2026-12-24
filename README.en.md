@@ -111,13 +111,19 @@ The pictures are from the app, with sample data. The lettering may look slightly
 
 ## What's new
 
-### 3.8.1, the latest
+### 3.8.2, the latest
 
-- Updating no longer gets stuck: if another version has come out in the meantime, Fluira installs the latest one straight away.
+- Fluira no longer closes with an error when you touch the pets or change something on their page. It happened in the time zones of Spain and other countries.
+- If your computer does not report something, such as the graphics card data or the ping, Fluira carries on without it instead of closing.
 - If you are coming from 3.7: there are pets for your desktop, sixteen animals that wander around, climb onto your windows and let you pick them up. Turn them on in “Pets”.
 
 <details>
 <summary>Earlier versions</summary>
+
+### 3.8.1
+
+- Updating no longer gets stuck: if another version has come out in the meantime, Fluira installs the latest one straight away.
+- If you are coming from 3.7: there are pets for your desktop, sixteen animals that wander around, climb onto your windows and let you pick them up. Turn them on in “Pets”.
 
 ### 3.8.0
 

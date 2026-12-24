@@ -1,16 +1,18 @@
 {
-  "version": "3.8.1",
-  "minimum": "3.8.1",
-  "file": "versiones/Fluira-3.8.1.exe",
-  "size": 5124608,
-  "sha256": "cfaf43536318aae93f9aa7b303ee06515eba75c176fba531f626810628b9134e",
-  "date": "2026-12-23",
+  "version": "3.8.2",
+  "minimum": "3.8.2",
+  "file": "versiones/Fluira-3.8.2.exe",
+  "size": 5125120,
+  "sha256": "c6018c9f39eaad782d548ff6bcc423bd9baaedba7fe8c7e81ad8fcbc789224f1",
+  "date": "2026-12-24",
   "notes": [
-    "Actualizar ya no se atasca: si entretanto ha salido otra versión, Fluira pone directamente la última.",
+    "Fluira ya no se cierra con un error al tocar las mascotas o cambiar algo en su página. Pasaba con la hora de España y la de otros países.",
+    "Si tu equipo no da algún dato, como los de la gráfica o el ping, Fluira sigue sin él en vez de cerrarse.",
     "Si vienes de la 3.7: tienes mascotas para el escritorio, dieciséis animales que pasean, se suben a tus ventanas y se dejan coger. Se encienden en «Mascotas»."
   ],
   "notes_en": [
-    "Updating no longer gets stuck: if another version has come out in the meantime, Fluira installs the latest one straight away.",
+    "Fluira no longer closes with an error when you touch the pets or change something on their page. It happened in the time zones of Spain and other countries.",
+    "If your computer does not report something, such as the graphics card data or the ping, Fluira carries on without it instead of closing.",
     "If you are coming from 3.7: there are pets for your desktop, sixteen animals that wander around, climb onto your windows and let you pick them up. Turn them on in “Pets”."
   ]
 }

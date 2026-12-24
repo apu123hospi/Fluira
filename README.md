@@ -112,13 +112,19 @@ Las fotos son de la aplicación, con datos de ejemplo. En tu equipo la letra pue
 
 ## Novedades
 
-### 3.8.1, la última
+### 3.8.2, la última
 
-- Actualizar ya no se atasca: si entretanto ha salido otra versión, Fluira pone directamente la última.
+- Fluira ya no se cierra con un error al tocar las mascotas o cambiar algo en su página. Pasaba con la hora de España y la de otros países.
+- Si tu equipo no da algún dato, como los de la gráfica o el ping, Fluira sigue sin él en vez de cerrarse.
 - Si vienes de la 3.7: tienes mascotas para el escritorio, dieciséis animales que pasean, se suben a tus ventanas y se dejan coger. Se encienden en «Mascotas».
 
 <details>
 <summary>Versiones anteriores</summary>
+
+### 3.8.1
+
+- Actualizar ya no se atasca: si entretanto ha salido otra versión, Fluira pone directamente la última.
+- Si vienes de la 3.7: tienes mascotas para el escritorio, dieciséis animales que pasean, se suben a tus ventanas y se dejan coger. Se encienden en «Mascotas».
 
 ### 3.8.0
 
