@@ -13,8 +13,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { parte: olas, en: windows-2025 }
-          - { parte: olas, en: windows-2022 }
+          - { parte: discord, en: windows-2025 }
+          - { parte: discord, en: windows-2022 }
+          - { parte: coste, en: windows-2025 }
     name: ${{ matrix.parte }}-${{ matrix.en }}
     runs-on: ${{ matrix.en }}
     timeout-minutes: ${{ matrix.tope || 14 }}
