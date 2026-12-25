@@ -12,13 +12,22 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        include:
-          - { parte: tienda-logos, en: windows-2025 }
-          - { parte: tienda-logos, en: windows-2022 }
-    name: ${{ matrix.parte }}-${{ matrix.en }}
-    runs-on: ${{ matrix.en }}
-    timeout-minutes: ${{ matrix.tope || 14 }}
+        idioma: [Spanish, English]
+    name: fotos-${{ matrix.idioma }}
+    runs-on: windows-2025
+    timeout-minutes: 14
     steps:
       - uses: actions/checkout@v4
       - shell: pwsh
-        run: ./prueba.ps1 ${{ matrix.parte }}
+        run: |
+          $env:IDIOMA = '${{ matrix.idioma }}'; $env:FOTOS = "$pwd\fondos"; $env:SCREENSHOTS = "$pwd\salida"; mkdir salida | Out-Null
+          (Get-Command ffmpeg -ErrorAction SilentlyContinue).Source; (Get-ChildItem C:\Windows\Fonts\Seg*).Name -join ' '
+          cd pruebas
+          & .\xunit.console.exe Fluira.Tests.dll -parallel none -nologo -class Fluira.Tests.StoreShots
+          (Get-ChildItem ..\salida).Count
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fotos-${{ matrix.idioma }}
+          path: salida
+          compression-level: 0
