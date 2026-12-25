@@ -21,6 +21,7 @@ Cada cosa, solo si enciendes la función que la necesita:
 - **Música.** El título, el artista, la carátula y por dónde va la canción, para enseñarlos.
 - **Sonido.** Con las olas al ritmo de la música, lo fuerte que suenan los graves, los medios y los agudos por tus altavoces. No graba nada y no usa el micrófono.
 - **Pantalla.** El cristal mira lo que tiene detrás para curvarlo, y el fondo animado comprueba un instante que el vídeo se ve.
+- **Mando.** Con el mando en pantalla, lo que pulsas en él, para dibujarlo. Si lo envías a OBS, lo enseña en una página que solo se abre desde tu equipo.
 - **Ventanas.** Su sitio, su título y su icono, para la barra de tareas y para que las mascotas se suban a ellas. No lo que hay dentro.
 - **Portapapeles.** Si lo pones en la isla, lo que copias, mientras Fluira está abierta. Se salta lo de los gestores de contraseñas.
 - **Notificaciones.** Si las pones en la isla y le das permiso a Windows.
@@ -71,6 +72,7 @@ Each one, only if you turn on the feature that needs it:
 - **Music.** The title, artist, cover and position of the song, to show them.
 - **Sound.** With the waves that move to the music, how loud the low, middle and high tones are on your speakers. It records nothing and does not use the microphone.
 - **Screen.** The glass looks at what is behind it so it can bend it, and the live wallpaper checks for an instant that the video can be seen.
+- **Controller.** With the on-screen controller, what you press on it, to draw it. If you send it to OBS, it shows it on a page that only opens from your own PC.
 - **Windows.** Their place, title and icon, for the taskbar and so that pets can climb them. Not what is inside.
 - **Clipboard.** If you put it in the island, what you copy while Fluira is open. It skips what comes from password managers.
 - **Notifications.** If you put them in the island and give Windows permission.

@@ -105,6 +105,12 @@ The four big pictures are from a real Windows.
 - **Discord.** A button or a shortcut to mute yourself, and an overlay your way that shows who is talking, where you can go live with your game and turn
   on your camera.
 
+![The on-screen controller, with six of its designs and how to send it to OBS](imagenes/mando.en.jpg)
+
+- **Your controller, on screen.** A drawn PlayStation or Xbox one that moves its buttons, sticks and triggers along with yours. Ten designs, or your
+  own. It works with Xbox and compatible controllers, and with PlayStation 4 and 5 ones.
+- **On your streams.** Send it to OBS with its transparency, without having to see it yourself.
+
 ### Your music
 
 ![The music widget and the lyrics, with several of their presets, and the taskbar with waves](imagenes/musica.en.jpg)
@@ -142,7 +148,15 @@ The pictures are from the app, with sample data. The lettering may look slightly
 
 ## What's new
 
-### 3.10.0, the latest
+### 3.11.0, the latest
+
+- Your controller on screen: a drawn PlayStation or Xbox one that moves its buttons, sticks and triggers along with yours. There are ten designs, or make your own. It's in "Overlay", and Ctrl + Alt + P shows or hides it.
+- You can send the controller to OBS for your streams, with transparency and without having to see it yourself.
+- Discord: going live and turning on the camera first use the permission you gave when connecting it, instead of asking for more than they need. If Discord doesn't allow it, Fluira tells you why and brings it to the front.
+- Long notices can be read in full and stay for as long as it takes to read them.
+- On Windows 10, the icons of Microsoft Store apps look clean on the taskbar and in the launcher, without the colored box Windows puts behind them.
+
+### 3.10.0
 
 - Taskbar: waves that move to the music, all along the taskbar and behind the song's lyrics. Choose sea or lines, the height and the color. When nothing is playing, they go away.
 - The icons on the right have their own size, without changing the ones in the center. And the ones missing next to the clock now show up, such as Discord's.
@@ -284,6 +298,8 @@ The result has to match the `sha256` in [version.json](version.json), ignoring u
 - It doesn't go into other programs, unless you turn on **Windows' look**. To change them, it loads a small piece of Fluira into File Explorer, Search,
   Start and the notifications, and nothing else. It only changes colors, borders and shapes: it doesn't read what is written there or store anything.
   Some antivirus programs may warn you about that. When you turn it off, or close Fluira, everything goes back to how it was.
+- From your controller it only reads what you press, to draw it, and only if you turn that part on. If you send it to OBS, it shows it on a page that opens
+  from your own PC and nowhere else. It doesn't store it.
 - It doesn't record what you type. If you put the clipboard on the island, what you copy stays in memory while Fluira is open: it isn't saved to disk, never
   leaves your PC, and skips anything from password managers.
 - It doesn't store your notifications or send them anywhere. It only reads them if you put that part on the island and allow it in Windows.

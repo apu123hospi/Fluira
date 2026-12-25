@@ -105,6 +105,12 @@ Las cuatro fotos grandes son de un Windows de verdad.
 - **Discord.** Un botón o un atajo para silenciarte, y un overlay a tu gusto con quién está hablando, desde el que transmites el juego y enciendes la
   cámara.
 
+![El mando en pantalla, con seis de sus diseños y cómo se envía a OBS](imagenes/mando.jpg)
+
+- **Tu mando, en pantalla.** Uno de PlayStation o de Xbox, dibujado, que mueve los botones, las palancas y los gatillos a la vez que el tuyo. Diez
+  diseños, o el tuyo. Vale para los mandos de Xbox y compatibles, y para los de PlayStation 4 y 5.
+- **En tus directos.** Se envía a OBS con su transparencia, y no hace falta que lo veas tú.
+
 ### Tu música
 
 ![El widget de música y la letra, con varios de sus diseños, y la barra con olas](imagenes/musica.jpg)
@@ -142,7 +148,15 @@ Las fotos son de la aplicación, con datos de ejemplo. En tu equipo la letra pue
 
 ## Novedades
 
-### 3.10.0, la última
+### 3.11.0, la última
+
+- Tu mando en pantalla: uno de PlayStation o de Xbox, dibujado, que mueve los botones, las palancas y los gatillos a la vez que el tuyo. Hay diez diseños, o hazte el tuyo. Está en «Overlay», y sale o se esconde con Ctrl + Alt + P.
+- El mando se puede enviar a OBS para tus directos, con transparencia y sin tener que verlo tú.
+- Discord: transmitir y encender la cámara usan primero el permiso que diste al conectarlo, sin pedir otro de más. Si Discord no lo deja, Fluira te dice por qué y te lo pone delante.
+- Los avisos largos se leen enteros y se quedan el tiempo de leerlos.
+- En Windows 10, los iconos de las aplicaciones de Microsoft Store salen limpios en la barra y en el lanzador, sin el cuadro de color que les pone Windows.
+
+### 3.10.0
 
 - Barra de tareas: olas que se mueven al ritmo de la música, en toda la barra y detrás de la letra de la canción. Eliges mar o líneas, la altura y el color. Cuando no suena nada, se van.
 - Los iconos de la derecha tienen su propio tamaño, sin tocar los del centro. Y ya salen los que faltaban junto al reloj, como el de Discord.
@@ -308,6 +322,8 @@ El resultado tiene que ser igual que el `sha256` de [version.json](version.json)
 - No entra en otros programas, salvo que enciendas **Aspecto de Windows**. Para cambiarlos, carga una pieza pequeña de Fluira en el Explorador, el
   buscador, Inicio y las notificaciones, y en ningún otro. Solo cambia colores, bordes y formas: no lee lo que hay escrito ni guarda nada. Algún
   antivirus puede avisar de eso. Al apagarlo, o al cerrar Fluira, todo queda como estaba.
+- Del mando solo lee lo que pulsas, para dibujarlo, y solo si enciendes esa parte. Si lo envías a OBS, lo enseña en una página que se abre desde tu
+  propio equipo y desde ningún otro. No lo guarda.
 - No registra lo que escribes. Si pones el portapapeles en la isla, lo que copias se queda en la memoria mientras Fluira está abierta: no se guarda en el
   disco ni sale de tu equipo, y se salta lo de los gestores de contraseñas.
 - No guarda tus notificaciones ni las manda a ningún sitio. Solo las lee si pones esa parte en la isla y le das permiso a Windows.
