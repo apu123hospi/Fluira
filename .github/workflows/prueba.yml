@@ -12,29 +12,22 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        idioma: [Spanish, English]
-        escenas: ['02', '03', '06', '08']
-    name: peli-${{ matrix.idioma }}-${{ strategy.job-index }}
-    runs-on: windows-2025
-    timeout-minutes: 20
+        en: [windows-2025, windows-2022]
+    name: paseo-${{ matrix.en }}
+    runs-on: ${{ matrix.en }}
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - shell: pwsh
         run: |
-          $env:IDIOMA = '${{ matrix.idioma }}'; $env:FOTOS = "$pwd\fondos"; $env:VIDEO = "$pwd\peli"; $env:SCREENSHOTS = "$pwd\salida"; mkdir salida, npm | Out-Null
-          Push-Location npm
-          npm pack '@ffmpeg-installer/win32-x64@4.1.0' --silent
-          tar -xf (Get-ChildItem *.tgz)[0].Name
-          Pop-Location
-          Copy-Item npm\package\ffmpeg.exe peli\ffmpeg.exe
+          [Console]::OutputEncoding = [Text.Encoding]::UTF8
           .\Fluira.Tests.exe pantalla 1920 1080
-          cd pruebas
-          # Cada escena en su proceso: los temas dejan piezas en el hilo de quien los abrió primero.
-          foreach ($cual in '${{ matrix.escenas }}'.Split(' ')) { & .\xunit.console.exe Fluira.Tests.dll -parallel none -nologo -method "Fluira.Tests.StoreFilm.Scene$cual" }
-          Get-ChildItem ..\salida | ForEach-Object { "$($_.Name) $($_.Length)" }
+          Start-Sleep 2
+          .\Fluira.Tests.exe esconde
+          .\Fluira.Tests.exe paseo salida
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: peli-${{ matrix.idioma }}-${{ strategy.job-index }}
+          name: paseo-${{ matrix.en }}
           path: salida
           compression-level: 0
