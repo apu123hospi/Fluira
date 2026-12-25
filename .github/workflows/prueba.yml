@@ -13,8 +13,9 @@ jobs:
       fail-fast: false
       matrix:
         parte: [vivo, vivo-150]
-        en: [windows-2025, windows-2022]
-    name: ${{ matrix.parte }}-${{ matrix.en }}
+        vez: [1, 2, 3]
+        en: [windows-2025]
+    name: ${{ matrix.parte }}-${{ matrix.en }}-${{ matrix.vez }}
     runs-on: ${{ matrix.en }}
     timeout-minutes: 12
     steps:
@@ -24,6 +25,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: ${{ matrix.parte }}-${{ matrix.en }}
+          name: ${{ matrix.parte }}-${{ matrix.en }}-${{ matrix.vez }}
           if-no-files-found: ignore
           path: salida
