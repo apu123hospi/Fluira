@@ -148,7 +148,11 @@ Las fotos son de la aplicación, con datos de ejemplo. En tu equipo la letra pue
 
 ## Novedades
 
-### 3.11.0, la última
+### 3.11.1, la última
+
+- Discord: al pulsar transmitir o la cámara por primera vez, Discord te pregunta si le das permiso a Fluira. Antes salía un aviso de que no se lo habías dado, sin llegar a preguntarte.
+
+### 3.11.0
 
 - Tu mando en pantalla: uno de PlayStation o de Xbox, dibujado, que mueve los botones, las palancas y los gatillos a la vez que el tuyo. Hay diez diseños, o hazte el tuyo. Está en «Overlay», y sale o se esconde con Ctrl + Alt + P.
 - El mando se puede enviar a OBS para tus directos, con transparencia y sin tener que verlo tú.

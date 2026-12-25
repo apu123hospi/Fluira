@@ -148,7 +148,11 @@ The pictures are from the app, with sample data. The lettering may look slightly
 
 ## What's new
 
-### 3.11.0, the latest
+### 3.11.1, the latest
+
+- Discord: the first time you go live or turn on the camera, Discord asks whether you give Fluira permission. Before, a notice said you hadn't given it, without ever asking you.
+
+### 3.11.0
 
 - Your controller on screen: a drawn PlayStation or Xbox one that moves its buttons, sticks and triggers along with yours. There are ten designs, or make your own. It's in "Overlay", and Ctrl + Alt + P shows or hides it.
 - You can send the controller to OBS for your streams, with transparency and without having to see it yourself.
