@@ -1,0 +1,99 @@
+# Privacidad de Fluira
+
+*[English below](#privacy-in-fluira)*
+
+Última revisión: 25 de diciembre de 2026. Vale para la Fluira de Microsoft Store y para la de GitHub.
+
+**Lo tuyo se queda en tu equipo.** Fluira no tiene cuentas, anuncios ni estadísticas de uso, y no hay ningún servidor suyo al que mande nada. No recoge
+datos personales, no los vende y no los comparte.
+
+## Lo que guarda en tu equipo
+
+- Tus ajustes, tus juegos, tus mascotas, los últimos tests de red y las notas del calendario. Están en `%LOCALAPPDATA%\Fluira` y, si la instalas desde
+  Microsoft Store, en la carpeta que Windows le da, que se borra al desinstalarla.
+- De tus vídeos y de los archivos que dejas en la isla, solo dónde están.
+- Si conectas Discord, el permiso que le das, cifrado por Windows.
+
+## Lo que mira para funcionar, sin guardarlo ni mandarlo
+
+Cada cosa, solo si enciendes la función que la necesita:
+
+- **Música.** El título, el artista, la carátula y por dónde va la canción, para enseñarlos.
+- **Sonido.** Con las olas al ritmo de la música, lo fuerte que suenan los graves, los medios y los agudos por tus altavoces. No graba nada y no usa el micrófono.
+- **Pantalla.** El cristal mira lo que tiene detrás para curvarlo, y el fondo animado comprueba un instante que el vídeo se ve.
+- **Ventanas.** Su sitio, su título y su icono, para la barra de tareas y para que las mascotas se suban a ellas. No lo que hay dentro.
+- **Portapapeles.** Si lo pones en la isla, lo que copias, mientras Fluira está abierta. Se salta lo de los gestores de contraseñas.
+- **Notificaciones.** Si las pones en la isla y le das permiso a Windows.
+- **Wi-Fi.** El nombre, la señal y las redes de alrededor. Windows 11 lo cuenta como ubicación y por eso puede pedirte ese permiso. Fluira no usa tu ubicación.
+
+## Con quién habla por internet
+
+| Cuándo | Con quién | Qué manda |
+|---|---|---|
+| Al medir el ping | Cloudflare (`1.1.1.1`) | Nada tuyo |
+| Al hacer un test de red | Cloudflare o servidores de LibreSpeed | Datos de relleno, para medir la velocidad |
+| Si enciendes la letra | [LRCLIB](https://lrclib.net) | El título, el artista, el álbum y la duración de la canción |
+| Si eliges una ciudad para ver el tiempo | [Open-Meteo](https://open-meteo.com) | El nombre que buscas y las coordenadas aproximadas de esa ciudad |
+| Si conectas Discord | Discord | El permiso que le das, y lo que pulses: silenciarte, la cámara o transmitir |
+| Al buscar actualizaciones, solo en la de GitHub | GitHub | Nada tuyo |
+
+Como en cualquier conexión, esos servicios ven tu dirección IP y tienen sus propias normas de privacidad.
+
+## Cómo borrarlo todo
+
+Desinstálala o, si la descargaste de GitHub, borra el programa y la carpeta `%LOCALAPPDATA%\Fluira`. El permiso de Discord se quita en Discord, en
+**Ajustes de usuario → Aplicaciones autorizadas**.
+
+## Dudas
+
+Escríbelas en [Issues](https://github.com/apu123hospi/Fluira/issues). Si algo de esto cambia, se cuenta aquí y en las novedades de esa versión.
+
+---
+
+# Privacy in Fluira
+
+Last reviewed: December 25, 2026. It covers both the Microsoft Store edition and the one on GitHub.
+
+**What's yours stays on your PC.** Fluira has no accounts, ads or usage statistics, and there is no server of its own to send anything to. It does not
+collect personal data, sell it or share it.
+
+## What it keeps on your PC
+
+- Your settings, games, pets, latest network tests and calendar notes. They are in `%LOCALAPPDATA%\Fluira` or, if you install it from Microsoft Store, in
+  the folder Windows gives it, which is deleted when you uninstall it.
+- For your videos and the files you leave in the island, only where they are.
+- If you connect Discord, the permission you grant, encrypted by Windows.
+
+## What it looks at to work, without keeping or sending it
+
+Each one, only if you turn on the feature that needs it:
+
+- **Music.** The title, artist, cover and position of the song, to show them.
+- **Sound.** With the waves that move to the music, how loud the low, middle and high tones are on your speakers. It records nothing and does not use the microphone.
+- **Screen.** The glass looks at what is behind it so it can bend it, and the live wallpaper checks for an instant that the video can be seen.
+- **Windows.** Their place, title and icon, for the taskbar and so that pets can climb them. Not what is inside.
+- **Clipboard.** If you put it in the island, what you copy while Fluira is open. It skips what comes from password managers.
+- **Notifications.** If you put them in the island and give Windows permission.
+- **Wi-Fi.** Its name, signal and the networks around you. Windows 11 counts that as location, so it may ask you for that permission. Fluira does not use your location.
+
+## Who it talks to over the internet
+
+| When | Who | What it sends |
+|---|---|---|
+| When measuring ping | Cloudflare (`1.1.1.1`) | Nothing of yours |
+| When running a network test | Cloudflare or LibreSpeed servers | Filler data, to measure speed |
+| If you turn on lyrics | [LRCLIB](https://lrclib.net) | The title, artist, album and length of the song |
+| If you pick a city to see the weather | [Open-Meteo](https://open-meteo.com) | The name you search for and the approximate coordinates of that city |
+| If you connect Discord | Discord | The permission you grant, and what you press: mute, camera or screen sharing |
+| When looking for updates, only in the GitHub edition | GitHub | Nothing of yours |
+
+As with any connection, those services see your IP address and have their own privacy rules.
+
+## How to delete everything
+
+Uninstall it or, if you downloaded it from GitHub, delete the program and the `%LOCALAPPDATA%\Fluira` folder. The Discord permission is removed in Discord,
+under **User Settings → Authorized Apps**.
+
+## Questions
+
+Post them in [Issues](https://github.com/apu123hospi/Fluira/issues). If any of this changes, it will be explained here and in that version's news.

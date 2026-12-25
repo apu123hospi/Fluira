@@ -21,7 +21,7 @@ You turn on each thing separately, and see it before you apply it. Almost everyt
 
 ### An island with everything at hand
 
-![The island open on the desktop, in liquid glass, and nine of its parts](imagenes/isla.en.jpg)
+![Eight parts of the open island, and four presets at rest](imagenes/isla.en.jpg)
 
 - **At rest** it shows what you choose: the time, the song, the temperature, the battery…
 - **Bring the mouse close and it opens** with the parts you want: music, calendar with notes, timer, clipboard history, a place to keep files at hand,
@@ -32,11 +32,13 @@ You turn on each thing separately, and see it before you apply it. Almost everyt
 
 ### Your taskbar
 
-![The glass taskbar, the drawings for the Start button and ten more models](imagenes/barra.en.jpg)
+![An islands taskbar with waves, three pets on top, and eight more models](imagenes/barra.en.jpg)
 
 - **24 models** that take the place of the Windows one: islands, dock, bubbles, from other times… and one made of glass, which bends what is behind it.
 - **You choose what goes on it and where:** any app, music, lyrics, volume, network, temperatures, your games and Fluira's shortcuts.
-- **Drag the icons to put them in order,** and open apps can always go on the right.
+- **Waves that move to your music,** all along the taskbar and behind the song's lyrics. When nothing is playing, they go away.
+- **Drag the icons to put them in order,** and open apps can always go on the right. The ones next to the clock can have a different size.
+- **It moves like the Windows one:** icons shrink when you press them, hop when their window opens and duck when you hide it.
 - **The Start button, your way:** with seven drawings, or a picture of yours. And Search, as a magnifying glass or with its box.
 - **Other programs' icons**, inside the arrow or in sight. Rest the mouse on an app to see its window.
 
@@ -57,9 +59,9 @@ The four big pictures are from a real Windows.
 
 ### Pets on your desktop
 
-![Eleven pets, drawn and in pixels, on a desktop, on the ground and on top of two windows](imagenes/mascotas.en.jpg)
+![Drawn and pixel pets, on top of two windows and an islands taskbar](imagenes/mascotas.en.jpg)
 
-- **They live their own lives:** they wander around, climb onto your windows, dance when music is playing and fall asleep when you're away for a while.
+- **They live their own lives:** they wander around, climb onto your windows and your taskbar, dance when music is playing and fall asleep when you're away for a while.
 - **Pick them up, throw them, stroke them and feed them,** or play ball with them. Right-click for their menu.
 - **Up to six at once, from 16 animals and 44 presets,** drawn or in pixels. Each one with its own colors, clothes, size, name and personality.
 - **You decide how much they use.** With a full-screen game or video they hide and stop.
@@ -68,7 +70,7 @@ The four big pictures are from a real Windows.
 
 ### Snow
 
-![A snowy desktop, with a snowball on the taskbar and another splattered on the edge, and six of the snow presets](imagenes/nieve.en.jpg)
+![A snowy desktop, with a snowball on the taskbar and another splattered on the edge, and four of the snow presets](imagenes/nieve.en.jpg)
 
 - **It falls over your desktop and piles up** on the taskbar, the clock, the music and the island.
 - **Make snowballs and throw them:** move the mouse sideways through the snow to pack it, grab the ball and throw it at an edge of your desktop. It
@@ -79,7 +81,7 @@ The four big pictures are from a real Windows.
 
 ### Your videos as wallpaper
 
-![The live wallpaper page, with four videos](imagenes/fondo.en.jpg)
+![Four desktops with a video as wallpaper, and its settings](imagenes/fondo.en.jpg)
 
 - **Put any videos you like** behind the icons. Each one remembers its speed, rotation, framing, brightness and color, and can have sound.
 - **You decide how much it uses:** frames per second, detail, and what it does while you play, when it is hidden or on battery.
@@ -100,11 +102,12 @@ The four big pictures are from a real Windows.
   you open it and undone when you close it.
 - **Overlay.** FPS, temperatures, power and ping on top of the game, without blocking your clicks.
 - **Crosshair.** One in the center of the screen, different for each game if you like.
-- **Discord.** A button or a shortcut to mute yourself, and an overlay your way that shows who is talking.
+- **Discord.** A button or a shortcut to mute yourself, and an overlay your way that shows who is talking, where you can go live with your game and turn
+  on your camera.
 
 ### Your music
 
-![The music widget and the lyrics, with several of their presets](imagenes/musica.en.jpg)
+![The music widget and the lyrics, with several of their presets, and the taskbar with waves](imagenes/musica.en.jpg)
 
 - **Music widget.** Whatever is playing in Spotify, the browser or any player. Drag it, snap it to the edges, and hide it for a few seconds if it gets in
   the way.
@@ -139,7 +142,17 @@ The pictures are from the app, with sample data. The lettering may look slightly
 
 ## What's new
 
-### 3.9.2, the latest
+### 3.10.0, the latest
+
+- Taskbar: waves that move to the music, all along the taskbar and behind the song's lyrics. Choose sea or lines, the height and the color. When nothing is playing, they go away.
+- The icons on the right have their own size, without changing the ones in the center. And the ones missing next to the clock now show up, such as Discord's.
+- Icons move like the ones on Windows' taskbar: they shrink when you press them, hop when their window opens and duck when you hide it. And another click on Search or Start closes them.
+- The glass on the taskbar and the clocks now shows the live wallpaper you actually see, Wallpaper Engine's too.
+- With an islands taskbar, pets walk on top of each one and climb down into the gaps.
+- Discord: from the overlay you can go live with your game or anything you choose, turn on your camera and open the video settings. The first time, Discord asks for your permission.
+- Glass no longer stays in memory after you close the window, the island or the clock that used it. Discord connects sooner, and long texts can be read in full.
+
+### 3.9.2
 
 - Windows' look is back, and now it does work: File Explorer, Search, the Start menu with its button and the notifications. It has been rebuilt, and tested on PCs running real Windows. It comes turned off, with your designs as you left them.
 - If that part of Windows ever crashes or stops responding, Fluira removes it straight away, and won't put it back unless you say so.
@@ -276,8 +289,11 @@ The result has to match the `sha256` in [version.json](version.json), ignoring u
 - It doesn't store your notifications or send them anywhere. It only reads them if you put that part on the island and allow it in Windows.
 - The pets don't watch what you do. To climb onto your windows they only see where each one is, not what's inside, and to fall asleep, how long it's been
   since you touched the mouse or keyboard.
-- It doesn't look at your screen, with two exceptions that stay on your PC: glass, to bend what is behind it, and the live wallpaper, which looks at the
-  screen for an instant, reduced to 48 × 27 squares, to know whether the video can be seen. None of that is stored or sent.
+- It doesn't look at your screen, with two exceptions that stay on your PC: glass, to bend what is behind it (on the taskbar, only your wallpaper), and
+  the live wallpaper, which looks at the screen for an instant, reduced to 48 × 27 squares, to know whether the video can be seen. None of that is
+  stored or sent.
+- It doesn't record what is playing or listen to the microphone. For the waves on the taskbar it measures how loud the low, middle and high tones are on
+  your speakers, only while there is a song on, and it stores nothing.
 - It doesn't send reports. If something doesn't work for you, on the live wallpaper and Windows' look pages you can copy one: you see it, and it doesn't
   include your name, your files or your windows' titles.
 - It has no ads or usage statistics, and it doesn't ask you for an account.
@@ -288,7 +304,9 @@ The result has to match the `sha256` in [version.json](version.json), ignoring u
 - Your settings, games, pets, history and calendar notes stay on your PC, in `%LOCALAPPDATA%\Fluira`. For your videos and the files you
   leave on the island it only remembers where they are: it doesn't copy or move them.
 - If you connect Discord, which is optional, its permission is stored there, encrypted by Windows.
-- In Windows it only changes what you ask it to, such as starting with Windows, the cursors, the resolution, the color, the volume or its look.
+- In Windows it only changes what you ask it to, such as starting with Windows, the cursors, the resolution, the color, the volume or its look. With its
+  taskbar on, the search box on the Windows one also stays as an icon, and goes back to how you had it when you turn it off.
+- To show the icons next to the clock, it receives those programs' notices and looks at the ones Windows remembers. It stores nothing of that.
 
 ### What it connects to
 
@@ -299,9 +317,9 @@ The result has to match the `sha256` in [version.json](version.json), ignoring u
 | Running a network test | Cloudflare or LibreSpeed servers | Filler data, to measure the speed |
 | If you turn on lyrics | [LRCLIB](https://lrclib.net) | The song's title, artist, album and length |
 | If you choose a city for the weather | [Open-Meteo](https://open-meteo.com) | The name you search for and the rough coordinates of that city. It doesn't use your location |
-| If you connect Discord | Discord | The permission you give it |
+| If you connect Discord | Discord | The permission you give it, and what you press: mute, camera or going live. For the last two it asks for another permission the first time |
 
-As with any connection, those services see your IP address.
+As with any connection, those services see your IP address. [PRIVACIDAD.md](PRIVACIDAD.md#privacy-in-fluira) has everything it looks at, stores and sends.
 
 ### Administrator rights
 

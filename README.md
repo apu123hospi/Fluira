@@ -21,7 +21,7 @@ Cada cosa se enciende por separado y se ve antes de ponerla. Casi todo trae dise
 
 ### Una isla con todo a mano
 
-![La isla abierta en el escritorio, con cristal líquido, y nueve de sus partes](imagenes/isla.jpg)
+![Ocho de las partes de la isla abierta, y cuatro modelos en reposo](imagenes/isla.jpg)
 
 - **En reposo** enseña lo que elijas: la hora, la canción, la temperatura, la batería…
 - **Al acercar el ratón se abre** con las partes que le pongas: música, calendario con notas, temporizador, historial del portapapeles, un hueco para
@@ -33,11 +33,13 @@ Cada cosa se enciende por separado y se ve antes de ponerla. Casi todo trae dise
 
 ### Tu barra de tareas
 
-![La barra de cristal, los dibujos del botón de Inicio y diez modelos más](imagenes/barra.jpg)
+![Una barra de islas con olas, tres mascotas encima, y ocho modelos más](imagenes/barra.jpg)
 
 - **24 modelos** que se ponen en el sitio de la de Windows: islas, muelle, burbujas, de otras épocas… y uno de cristal, que curva lo que tiene detrás.
 - **Eliges qué lleva y dónde:** cualquier aplicación, música, letra, volumen, red, temperaturas, tus juegos y los atajos de Fluira.
-- **Los iconos se ordenan arrastrándolos,** y las aplicaciones abiertas pueden ir siempre a la derecha.
+- **Olas al ritmo de tu música,** por toda la barra y detrás de la letra de la canción. Cuando no suena nada, se van.
+- **Los iconos se ordenan arrastrándolos,** y las aplicaciones abiertas pueden ir siempre a la derecha. Los de junto al reloj pueden llevar otro tamaño.
+- **Se mueve como la de Windows:** los iconos se encogen al pulsarlos, saltan al abrirse su ventana y se agachan al esconderla.
 - **El botón de Inicio, como quieras:** con siete dibujos, o con una imagen tuya. Y el buscador, con una lupa o con su cuadro.
 - **Los iconos de los demás programas**, dentro de la flecha o a la vista. Al pasar por una aplicación ves cómo está su ventana.
 
@@ -57,9 +59,9 @@ Las cuatro fotos grandes son de un Windows de verdad.
 
 ### Mascotas en el escritorio
 
-![Once mascotas, dibujadas y de píxeles, en un escritorio, en el suelo y encima de dos ventanas](imagenes/mascotas.jpg)
+![Mascotas dibujadas y de píxeles, encima de dos ventanas y de una barra de islas](imagenes/mascotas.jpg)
 
-- **Viven a su aire:** pasean, se suben a tus ventanas, bailan si suena música y se duermen si te vas un rato.
+- **Viven a su aire:** pasean, se suben a tus ventanas y a tu barra de tareas, bailan si suena música y se duermen si te vas un rato.
 - **Se dejan coger, lanzar, acariciar y dar de comer,** y juegan a la pelota. Con el botón derecho sale su menú.
 - **Hasta seis a la vez, entre 16 animales y 44 diseños,** dibujados o de píxeles. Cada una con sus colores, su ropa, su tamaño, su nombre y su carácter.
 - **Tú decides cuánto gastan.** Con un juego o un vídeo a pantalla completa se esconden y se paran.
@@ -68,7 +70,7 @@ Las cuatro fotos grandes son de un Windows de verdad.
 
 ### Nieve
 
-![Un escritorio nevado, con una bola en la barra y otra estampada contra el borde, y seis de los modelos de nieve](imagenes/nieve.jpg)
+![Un escritorio nevado, con una bola en la barra y otra estampada contra el borde, y cuatro de los modelos de nieve](imagenes/nieve.jpg)
 
 - **Cae por el escritorio y se amontona** en la barra de tareas, el reloj, la música y la isla.
 - **Haz bolas y lánzalas:** pasa el ratón de lado por la nieve para apiñarla, agarra la bola y tírala contra un borde del escritorio. Se estampa, gotea y
@@ -79,7 +81,7 @@ Las cuatro fotos grandes son de un Windows de verdad.
 
 ### Tus vídeos, de fondo
 
-![La página del fondo animado, con cuatro vídeos](imagenes/fondo.jpg)
+![Cuatro escritorios con un vídeo de fondo, y sus ajustes](imagenes/fondo.jpg)
 
 - **Pon los vídeos que quieras** detrás de los iconos. Cada uno recuerda su velocidad, su giro, su encuadre, su brillo y su color, y puede llevar sonido.
 - **Tú decides cuánto gasta:** las imágenes por segundo, el detalle y qué hace mientras juegas, cuando no se ve o con batería.
@@ -100,11 +102,12 @@ Las cuatro fotos grandes son de un Windows de verdad.
   se ponen al abrirlo y se quitan al cerrarlo.
 - **Overlay.** FPS, temperaturas, consumo y ping encima del juego, sin tapar los clics.
 - **Crosshair.** Una mirilla en el centro de la pantalla, distinta para cada juego si quieres.
-- **Discord.** Un botón o un atajo para silenciarte, y un overlay a tu gusto con quién está hablando.
+- **Discord.** Un botón o un atajo para silenciarte, y un overlay a tu gusto con quién está hablando, desde el que transmites el juego y enciendes la
+  cámara.
 
 ### Tu música
 
-![El widget de música y la letra, con varios de sus diseños](imagenes/musica.jpg)
+![El widget de música y la letra, con varios de sus diseños, y la barra con olas](imagenes/musica.jpg)
 
 - **Widget de música.** Lo que suena en Spotify, el navegador o cualquier reproductor. Se arrastra, se pega a los bordes y se oculta unos segundos si te
   estorba.
@@ -139,7 +142,17 @@ Las fotos son de la aplicación, con datos de ejemplo. En tu equipo la letra pue
 
 ## Novedades
 
-### 3.9.2, la última
+### 3.10.0, la última
+
+- Barra de tareas: olas que se mueven al ritmo de la música, en toda la barra y detrás de la letra de la canción. Eliges mar o líneas, la altura y el color. Cuando no suena nada, se van.
+- Los iconos de la derecha tienen su propio tamaño, sin tocar los del centro. Y ya salen los que faltaban junto al reloj, como el de Discord.
+- Los iconos se mueven como en la barra de Windows: se encogen al pulsarlos, saltan al abrirse su ventana y se agachan al esconderla. Y con otro clic en la lupa o en Inicio, se cierran.
+- El cristal de la barra y de los relojes enseña ya el fondo animado que se ve, también el de Wallpaper Engine.
+- Con una barra de islas, las mascotas andan por encima de cada una y bajan a los huecos.
+- Discord: desde el overlay transmites el juego o lo que elijas, enciendes la cámara y abres los ajustes de vídeo. La primera vez, Discord te pide permiso.
+- El cristal ya no se queda en la memoria al cerrar la ventana, la isla o el reloj que lo llevaban. Discord se conecta antes, y los textos largos se leen enteros.
+
+### 3.9.2
 
 - «Aspecto de Windows» vuelve, y ahora sí funciona: el Explorador de archivos, el buscador, el menú Inicio con su botón y las notificaciones. Está rehecho, y probado en equipos con Windows de verdad. Viene apagado, con tus diseños como los dejaste.
 - Si esa parte de Windows llegara a fallar o a dejar de responder, Fluira lo quita a la primera, y no lo vuelve a poner sin que tú lo digas.
@@ -300,8 +313,10 @@ El resultado tiene que ser igual que el `sha256` de [version.json](version.json)
 - No guarda tus notificaciones ni las manda a ningún sitio. Solo las lee si pones esa parte en la isla y le das permiso a Windows.
 - Las mascotas no miran lo que haces. Para subirse a tus ventanas solo ven dónde está cada una, no lo que hay dentro, y para dormirse, cuánto hace que
   no tocas el ratón ni el teclado.
-- No mira tu pantalla, con dos excepciones que se quedan en tu equipo: el cristal, para curvar lo que tiene detrás, y el fondo animado, que la mira un
-  instante reducida a 48 × 27 cuadros para saber si el vídeo se ve. Nada de eso se guarda ni se manda.
+- No mira tu pantalla, con dos excepciones que se quedan en tu equipo: el cristal, para curvar lo que tiene detrás (el de la barra, solo tu fondo de
+  pantalla), y el fondo animado, que la mira un instante reducida a 48 × 27 cuadros para saber si el vídeo se ve. Nada de eso se guarda ni se manda.
+- No graba lo que suena ni escucha el micrófono. Para las olas de la barra mide cuánto suenan los graves, los medios y los agudos por tus altavoces,
+  solo mientras hay una canción puesta, y no guarda nada.
 - No manda informes. Si algo no te funciona, en las páginas del fondo animado y del aspecto de Windows puedes copiar uno: lo ves tú, y no lleva
   tu nombre, tus archivos ni el título de tus ventanas.
 - No tiene publicidad ni estadísticas de uso, y no te pide ninguna cuenta.
@@ -312,7 +327,9 @@ El resultado tiene que ser igual que el `sha256` de [version.json](version.json)
 - Tus ajustes, tus juegos, tus mascotas, el historial y las notas del calendario se quedan en tu equipo, en `%LOCALAPPDATA%\Fluira`.
   De tus vídeos y de los archivos que dejas en la isla solo recuerda dónde están: no los copia ni los mueve.
 - Si conectas Discord, que es opcional, su permiso se guarda ahí cifrado por Windows.
-- En Windows solo cambia lo que tú le pides, como el inicio automático, los cursores, la resolución, el color, el volumen o el aspecto.
+- En Windows solo cambia lo que tú le pides, como el inicio automático, los cursores, la resolución, el color, el volumen o el aspecto. Con su barra de
+  tareas puesta, además, el cuadro de búsqueda de la de Windows se queda en un icono, y vuelve como lo tenías al quitarla.
+- Para enseñar los iconos de junto al reloj, recibe los avisos de esos programas y mira los que Windows recuerda. De eso no guarda nada.
 
 ### A qué se conecta
 
@@ -323,9 +340,9 @@ El resultado tiene que ser igual que el `sha256` de [version.json](version.json)
 | Al hacer un test de red | Cloudflare o servidores de LibreSpeed | Datos de relleno, para medir la velocidad |
 | Si enciendes la letra | [LRCLIB](https://lrclib.net) | El título, el artista, el álbum y la duración de la canción |
 | Si eliges una ciudad para ver el tiempo | [Open-Meteo](https://open-meteo.com) | El nombre que buscas y las coordenadas aproximadas de esa ciudad. No usa tu ubicación |
-| Si conectas Discord | Discord | El permiso que le das |
+| Si conectas Discord | Discord | El permiso que le das, y lo que pulses: silenciarte, la cámara o transmitir. Para los dos últimos te pide otro permiso la primera vez |
 
-Como en cualquier conexión, esos servicios ven tu dirección IP.
+Como en cualquier conexión, esos servicios ven tu dirección IP. En [PRIVACIDAD.md](PRIVACIDAD.md) está todo lo que mira, guarda y manda.
 
 ### Permisos de administrador
 
