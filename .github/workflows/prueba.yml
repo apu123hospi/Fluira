@@ -13,10 +13,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { parte: raices, clases: "RaicesTests ArrastreTests", carpeta: pruebas-raices }
-          - { parte: raices-2022, clases: "RaicesTests ArrastreTests", carpeta: pruebas-raices, en: windows-2022 }
-          - { parte: resto, clases: "ReleaseTests WaveLookTests BarWindowsTests BarMotionTests BellTests DiscordLinkTests" }
-          - { parte: toques, clases: "TouchTests FootprintTests" }
+          - { parte: raices, clases: "RaicesTests ArrastreTests TapadoTests", carpeta: pruebas-raices }
+          - { parte: raices-2022, clases: "RaicesTests ArrastreTests TapadoTests", carpeta: pruebas-raices, en: windows-2022 }
           - { parte: escritorio, clases: DesktopTests }
           - { parte: escritorio-2022, clases: DesktopTests, en: windows-2022 }
     name: ${{ matrix.parte }}

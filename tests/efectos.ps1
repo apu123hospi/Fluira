@@ -28,8 +28,26 @@ public static class Escritorio
     [DllImport("user32.dll", CharSet = CharSet.Unicode)] private static extern int ChangeDisplaySettingsW(ref Mode mode, int flags);
     [DllImport("user32.dll", CharSet = CharSet.Unicode)] private static extern bool SystemParametersInfoW(uint action, uint number, IntPtr value, uint flags);
 
+    [StructLayout(LayoutKind.Sequential)]
+    private struct MouseKeys
+    {
+        public int Size, Flags, MostSpeed, TimeToMost, WithControl, Reserved1, Reserved2;
+    }
+
+    [DllImport("user32.dll", EntryPoint = "SystemParametersInfoW")] private static extern bool SetMouseKeys(uint action, int size, ref MouseKeys keys, uint flags);
+    [DllImport("user32.dll")] private static extern void mouse_event(uint flags, int x, int y, uint data, IntPtr extra);
+
     public static string Preparar(int width, int height)
     {
+        // Sin ratón enchufado, Windows esconde el puntero. Con las teclas de ratón puestas, no.
+        var keys = new MouseKeys { Size = Marshal.SizeOf(typeof(MouseKeys)), Flags = 1 | 2, MostSpeed = 80, TimeToMost = 1000 };
+        SetMouseKeys(0x37, keys.Size, ref keys, 0);
+        for (int i = 0; i < 4; i++)
+        {
+            mouse_event(1, i % 2 == 0 ? 3 : -3, 0, 0, IntPtr.Zero);
+            System.Threading.Thread.Sleep(60);
+        }
+
         var mode = new Mode { Size = (short)Marshal.SizeOf(typeof(Mode)) };
         EnumDisplaySettingsW(null, -1, ref mode);
         mode.Width = width;
