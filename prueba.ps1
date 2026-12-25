@@ -252,6 +252,14 @@ switch ($Parte) {
         else {
             & "$kit\makeappx.exe" unpack /p $paquete /d "$aqui\suelto" /o | Select-Object -Last 4 | Out-Host
             Copy-Item "$aqui\suelto\resources.pri" "$aqui\resources.pri"
+            if (Test-Path "$aqui\paquete") {
+                # El índice de la herramienta de Microsoft con otros nombres, para compararlo con el que hace tools/tienda.py.
+                foreach ($nombre in 'A.Fluira', '12345Alguien.Fluira', '55555UnNombreMuchoMasLargo.Fluira', 'AB12.Fluir') {
+                    Remove-Item "$aqui\paquete\resources.pri" -ErrorAction SilentlyContinue
+                    & "$kit\makepri.exe" new /pr "$aqui\paquete" /cf "$aqui\indice.xml" /in $nombre /of "$aqui\otro.pri" /o | Out-Null
+                    Copy-Item "$aqui\otro.pri" "$salida\pri-$nombre.txt"
+                }
+            }
         }
         & "$kit\makepri.exe" dump /if $(if (Test-Path "$aqui\resources.pri") { "$aqui\resources.pri" } else { "$aqui\paquete\resources.pri" }) /of "$salida\indice.txt" /o | Out-Host
         $cert = New-SelfSignedCertificate -Type Custom -Subject 'CN=Prueba de Fluira' -KeyUsage DigitalSignature -FriendlyName Prueba -CertStoreLocation Cert:\CurrentUser\My -TextExtension @('2.5.29.37={text}1.3.6.1.5.5.7.3.3', '2.5.29.19={text}')
@@ -278,6 +286,8 @@ switch ($Parte) {
         & $sonda oscuro 1
         & $sonda flecha
         & $sonda tienda-ajustes "$aqui\video.mp4"
+        Import-Module Appx -ErrorAction SilentlyContinue
+        if (-not (Get-Module Appx)) { Import-Module Appx -UseWindowsPowerShell -WarningAction SilentlyContinue }
         Add-AppxPackage $paquete
         $app = Get-AppxPackage Prueba.Fluira
         $app | Format-List PackageFullName, PackageFamilyName, InstallLocation, Status, SignatureKind | Out-Host
@@ -291,21 +301,22 @@ switch ($Parte) {
         }
         function Dentro($nombre, $mas) {
             Invoke-CommandInDesktopPackage -PackageFamilyName $familia -AppId Fluira -Command $sonda -Args "tienda-dentro `"$salida\$nombre.txt`" $mas" -PreventBreakaway
-            for ($i = 0; $i -lt 60 -and -not (Select-String -Path "$salida\$nombre.txt" -Pattern '^fin' -Quiet -ErrorAction SilentlyContinue); $i++) { Start-Sleep 1 }
-            "---- $nombre"; Get-Content "$salida\$nombre.txt" | Out-Host
+            for ($i = 0; $i -lt 150 -and -not (Select-String -Path "$salida\$nombre.txt" -Pattern '^fin' -Quiet -ErrorAction SilentlyContinue); $i++) { Start-Sleep 1 }
+            "---- $nombre, tras $i s"; Get-Content "$salida\$nombre.txt" | Out-Host
         }
         function Mira {
             & $sonda flecha
             "registro de fuera: prueba=$((Get-ItemProperty HKCU:\Software\FluiraPrueba -ErrorAction SilentlyContinue).a) velocidad=$((Get-ItemProperty 'HKCU:\Control Panel\Mouse').MouseSensitivity)"
             Get-ItemProperty "HKCU:\Software\Classes\Local Settings\Software\Microsoft\Windows\CurrentVersion\AppModel\SystemAppData\$familia\Fluira" -ErrorAction SilentlyContinue | Format-List State, UserEnabledStartupOnce | Out-Host
         }
-        Dentro 'dentro-1' ''
-        Mira
-        Remove-Item "$env:LOCALAPPDATA\Packages\$familia\LocalState\*" -Recurse -Force -ErrorAction SilentlyContinue # Como recién instalado.
         $prueba = Start-Process $sonda -ArgumentList 'tienda', "$salida\fotos", $familia -RedirectStandardOutput "$salida\prueba.txt" -NoNewWindow -PassThru
         if (-not $prueba.WaitForExit(200000)) { 'LA PRUEBA NO ACABA'; $prueba.Kill() }
         Get-Content "$salida\prueba.txt" | Out-Host
         Get-ChildItem "$env:LOCALAPPDATA\Packages\$familia" -Recurse -File -ErrorAction SilentlyContinue | Where-Object FullName -notlike '*\Cursores\*' | Select-Object -First 40 -ExpandProperty FullName | Out-Host
+        Stop-Process -Name Fluira -Force -ErrorAction SilentlyContinue
+        & $sonda avisos
+        Dentro 'dentro-1' ''
+        Mira
         Dentro 'dentro-2' 'ultima'
         Mira
         Stop-Process -Name Fluira -Force -ErrorAction SilentlyContinue

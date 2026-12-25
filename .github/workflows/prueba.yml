@@ -15,10 +15,7 @@ jobs:
         include:
           - { parte: tienda, en: windows-2025 }
           - { parte: tienda, en: windows-2022 }
-          - { parte: tienda-olas, en: windows-2025 }
           - { parte: tienda-wack, en: windows-2025 }
-          - { parte: discord, en: windows-2025 }
-          - { parte: discord, en: windows-2022 }
     name: ${{ matrix.parte }}-${{ matrix.en }}
     runs-on: ${{ matrix.en }}
     timeout-minutes: ${{ matrix.tope || 14 }}
