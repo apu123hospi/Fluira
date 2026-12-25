@@ -289,9 +289,10 @@ switch ($Parte) {
         Import-Module Appx -ErrorAction SilentlyContinue
         if (-not (Get-Module Appx)) { Import-Module Appx -UseWindowsPowerShell -WarningAction SilentlyContinue }
         Add-AppxPackage $paquete
-        $app = Get-AppxPackage Prueba.Fluira
+        $app = Get-AppxPackage *Fluira*
         $app | Format-List PackageFullName, PackageFamilyName, InstallLocation, Status, SignatureKind | Out-Host
         $familia = $app.PackageFamilyName
+        & $sonda logos $familia
         if ($Parte -eq 'tienda-olas') {
             Altavoces
             Invoke-CommandInDesktopPackage -PackageFamilyName $familia -AppId Fluira -Command 'cmd.exe' -Args "/c `"`"$sonda`" olas `"$salida\fotos`" > `"$salida\prueba.txt`" 2>&1 & echo ya > `"$salida\fin.txt`"`"" -PreventBreakaway
@@ -301,7 +302,7 @@ switch ($Parte) {
         }
         function Dentro($nombre, $mas) {
             Invoke-CommandInDesktopPackage -PackageFamilyName $familia -AppId Fluira -Command $sonda -Args "tienda-dentro `"$salida\$nombre.txt`" $mas" -PreventBreakaway
-            for ($i = 0; $i -lt 150 -and -not (Select-String -Path "$salida\$nombre.txt" -Pattern '^fin' -Quiet -ErrorAction SilentlyContinue); $i++) { Start-Sleep 1 }
+            for ($i = 0; $i -lt 90; $i++) { if ((Test-Path "$salida\$nombre.txt") -and (Get-Content "$salida\$nombre.txt") -contains 'fin') { break }; Start-Sleep 1 }
             "---- $nombre, tras $i s"; Get-Content "$salida\$nombre.txt" | Out-Host
         }
         function Mira {
@@ -321,7 +322,7 @@ switch ($Parte) {
         Mira
         Stop-Process -Name Fluira -Force -ErrorAction SilentlyContinue
         Remove-AppxPackage $app.PackageFullName
-        "quitado: $(-not (Get-AppxPackage Prueba.Fluira)), queda su carpeta: $(Test-Path "$env:LOCALAPPDATA\Packages\$familia")"
+        "quitado: $(-not (Get-AppxPackage *Fluira*)), queda su carpeta: $(Test-Path "$env:LOCALAPPDATA\Packages\$familia")"
     }
     { $_ -in 'botones', 'redes', 'nuevas', 'rondas', 'colgado', 'fondos', 'cristal', 'lupa', 'iconos', 'orden', 'olas', 'coste', 'discord' } {
         Efectos
