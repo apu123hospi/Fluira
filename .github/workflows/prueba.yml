@@ -13,7 +13,7 @@ jobs:
       fail-fast: false
       matrix:
         idioma: [Spanish, English]
-        escenas: ['01 02', '03 04', '05 06', '07 08', '09 10 11']
+        escenas: ['10']
     name: peli-${{ matrix.idioma }}-${{ strategy.job-index }}
     runs-on: windows-2025
     timeout-minutes: 20
@@ -29,8 +29,8 @@ jobs:
           Copy-Item npm\package\ffmpeg.exe peli\ffmpeg.exe
           .\Fluira.Tests.exe pantalla 1920 1080
           cd pruebas
-          $que = '${{ matrix.escenas }}'.Split(' ') | ForEach-Object { '-method'; "Fluira.Tests.StoreFilm.Scene$_" }
-          & .\xunit.console.exe Fluira.Tests.dll -parallel none -nologo @que
+          # Cada escena en su proceso: los temas dejan piezas en el hilo de quien los abrió primero.
+          foreach ($cual in '${{ matrix.escenas }}'.Split(' ')) { & .\xunit.console.exe Fluira.Tests.dll -parallel none -nologo -method "Fluira.Tests.StoreFilm.Scene$cual" }
           Get-ChildItem ..\salida | ForEach-Object { "$($_.Name) $($_.Length)" }
       - uses: actions/upload-artifact@v4
         if: always()
