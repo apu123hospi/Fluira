@@ -1,0 +1,83 @@
+name: Prueba en Windows
+on:
+  push:
+    branches: [prueba-windows]
+permissions:
+  contents: read
+concurrency:
+  group: completa
+  cancel-in-progress: true
+jobs:
+  mandos:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { parte: mandos, en: windows-2025 }
+          - { parte: mandos, en: windows-2022 }
+          - { parte: obs, en: windows-2025 }
+    name: ${{ matrix.parte }}-${{ matrix.en }}
+    runs-on: ${{ matrix.en }}
+    timeout-minutes: 14
+    steps:
+      - uses: actions/checkout@v4
+      - shell: pwsh
+        run: ./mandos.ps1 ${{ matrix.parte }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ${{ matrix.parte }}-${{ matrix.en }}
+          path: salida
+  prueba:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { parte: a, clases: "AdvisorTests AppearanceTests BarExtrasTests ChartTests ClockTests ColorAndKeyTests CrosshairTests CursorTests CustomResolutionTests DiscordTests DiscordLinkTests DiscordViewTests EnglishTests FormatTests FrameStatsTests GameLibraryTests GameSessionTests" }
+          - { parte: b, clases: "GaugeTests GlassTests HardwareTests HistoryTests InsideTests ShellTests IslandTests LanguageTests LedgerTests LiquidGlassTests LyricsTests MeasurementTests MemoryTests MetricTests MotionTests MusicTests WaveTests" }
+          - { parte: c, clases: "NativeLayoutTests OverlayTests PadTests ToastTests PetTests PlacementTests PresetTests ReleaseTests ScheduleTests ScreenTests SnowTests SnowBallTests VideoSightTests SoundTests SpeedServerTests" }
+          - { parte: d, clases: "TaskbarTests TrailTests UpdateTests UpgradeTests ShellLinkTests ShellFeatureTests ShellWindowTests VerdictTests WallpaperTests WidgetPlacementTests WifiFactsTests WaveLookTests" }
+          - { parte: e, clases: "BarMotionTests BarWindowsTests BellTests ClockDrawingTests FootprintTests GlassEffectTests IslandDrawingTests NetworkEventTests PetDrawingTests SoftShadowTests SpeedTests TouchTests WindowsTests EditionTests" }
+          - { parte: temas-1, clases: ThemeTests, temas: "Steampunk,Clay" }
+          - { parte: temas-2, clases: ThemeTests, temas: "Collage,Blueprint" }
+          - { parte: temas-3, clases: ThemeTests, temas: "Notebook,CutPaper" }
+          - { parte: pantallas, clases: ScreenshotTests }
+          - { parte: ingles, clases: "ScreenshotTests LanguageTests EnglishTests", idioma: English }
+          - { parte: toques-ingles, clases: TouchTests, idioma: English }
+          - { parte: escritorio, clases: DesktopTests }
+          - { parte: escritorio-2022, clases: DesktopTests, en: windows-2022 }
+          - { parte: arranque }
+          - { parte: arranque-2022, en: windows-2022 }
+    name: ${{ matrix.parte }}
+    runs-on: ${{ matrix.en || 'windows-2025' }}
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - shell: pwsh
+        run: ./tests/efectos.ps1
+      - if: ${{ !matrix.clases }}
+        shell: pwsh
+        run: |
+          [Console]::OutputEncoding = [Text.Encoding]::UTF8
+          mkdir salida | Out-Null
+          ./tests/arranque.ps1 pruebas/Fluira.exe -Nueva nueva/Fluira.exe -Capturas salida
+      - if: ${{ matrix.clases }}
+        shell: pwsh
+        env:
+          IDIOMA: ${{ matrix.idioma || 'Spanish' }}
+          TEMAS: ${{ matrix.temas }}
+        run: |
+          [Console]::OutputEncoding = [Text.Encoding]::UTF8
+          $env:SCREENSHOTS = "$pwd\salida"; if (-not $env:TEMAS) { Remove-Item Env:TEMAS -ErrorAction SilentlyContinue }
+          $clases = '${{ matrix.clases }}'.Split(' ') | ForEach-Object { '-class'; "Fluira.Tests.$_" }
+          mkdir salida | Out-Null
+          if ($clases -contains 'Fluira.Tests.InsideTests') { Copy-Item -Recurse ventanas pruebas/ventanas }
+          cd ${{ matrix.carpeta || 'pruebas' }}
+          & .\xunit.console.exe Fluira.Tests.dll -nologo @clases -notrait Category=Speed
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ${{ matrix.parte }}
+          path: salida
+          compression-level: 0
+          if-no-files-found: ignore
