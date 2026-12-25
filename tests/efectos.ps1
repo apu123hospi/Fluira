@@ -43,3 +43,6 @@ public static class Escritorio
 }
 '@
 [Escritorio]::Preparar(1920, 1080)
+
+# Nada por medio: la ventana del propio programa que lanza todo esto tapa medio escritorio.
+(New-Object -ComObject Shell.Application).MinimizeAll()
