@@ -64,3 +64,5 @@ public static class Escritorio
 
 # Nada por medio: la ventana del propio programa que lanza todo esto tapa medio escritorio.
 (New-Object -ComObject Shell.Application).MinimizeAll()
+# Y el aviso de que el archivo de paginación es provisional, que sale en algunas y no se deja minimizar.
+Get-Process | Where-Object MainWindowTitle -eq 'System Properties' | ForEach-Object { $_.CloseMainWindow() | Out-Null }

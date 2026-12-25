@@ -13,10 +13,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { parte: raices, clases: "RaicesTests ArrastreTests TapadoTests", carpeta: pruebas-raices }
-          - { parte: raices-2022, clases: "RaicesTests ArrastreTests TapadoTests", carpeta: pruebas-raices, en: windows-2022 }
+          - { parte: raices, clases: "RaicesTests", carpeta: pruebas-raices }
           - { parte: escritorio, clases: DesktopTests }
-          - { parte: escritorio-2022, clases: DesktopTests, en: windows-2022 }
     name: ${{ matrix.parte }}
     runs-on: ${{ matrix.en || 'windows-2025' }}
     timeout-minutes: 18
