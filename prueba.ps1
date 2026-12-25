@@ -239,6 +239,79 @@ switch ($Parte) {
         if (-not $prueba.WaitForExit(490000)) { 'LA PRUEBA NO ACABA'; $prueba.Kill() }
         Get-Content "$salida\prueba.txt" | Out-Host
     }
+    { $_ -like 'tienda*' } {
+        # El paquete de Microsoft Store, firmado aquí con un certificado de prueba que solo vale en esta máquina.
+        $kit = Get-ChildItem 'C:\Program Files (x86)\Windows Kits\10\bin\10.*\x64\makeappx.exe' | Sort-Object { [version]$_.Directory.Parent.Name } | Select-Object -Last 1 -ExpandProperty DirectoryName
+        "herramientas: $kit"
+        $paquete = "$aqui\Fluira.msix"
+        if (-not (Test-Path $paquete)) {
+            & "$kit\makepri.exe" new /pr "$aqui\paquete" /cf "$aqui\indice.xml" /in Prueba.Fluira /of "$aqui\paquete\resources.pri" /o | Out-Host
+            Copy-Item "$aqui\paquete\resources.pri" "$salida\resources.txt"
+            & "$kit\makeappx.exe" pack /d "$aqui\paquete" /p $paquete /o | Select-Object -Last 4 | Out-Host
+        }
+        else {
+            & "$kit\makeappx.exe" unpack /p $paquete /d "$aqui\suelto" /o | Select-Object -Last 4 | Out-Host
+            Copy-Item "$aqui\suelto\resources.pri" "$aqui\resources.pri"
+        }
+        & "$kit\makepri.exe" dump /if $(if (Test-Path "$aqui\resources.pri") { "$aqui\resources.pri" } else { "$aqui\paquete\resources.pri" }) /of "$salida\indice.txt" /o | Out-Host
+        $cert = New-SelfSignedCertificate -Type Custom -Subject 'CN=Prueba de Fluira' -KeyUsage DigitalSignature -FriendlyName Prueba -CertStoreLocation Cert:\CurrentUser\My -TextExtension @('2.5.29.37={text}1.3.6.1.5.5.7.3.3', '2.5.29.19={text}')
+        Export-Certificate -Cert $cert -FilePath "$aqui\prueba.cer" | Out-Null
+        Import-Certificate "$aqui\prueba.cer" -CertStoreLocation Cert:\LocalMachine\TrustedPeople | Out-Null
+        & "$kit\signtool.exe" sign /fd SHA256 /sha1 $cert.Thumbprint $paquete | Out-Host
+        if ($Parte -eq 'tienda-wack') {
+            $revisa = 'C:\Program Files (x86)\Windows Kits\10\App Certification Kit\appcert.exe'
+            if (-not (Test-Path $revisa)) { 'no hay App Certification Kit'; break }
+            $proceso = Start-Process $revisa -ArgumentList 'test', '-appxpackagepath', $paquete, '-reportoutputpath', "$aqui\informe.xml" -PassThru -RedirectStandardOutput "$salida\wack.txt" -NoNewWindow
+            if (-not $proceso.WaitForExit(560000)) { 'LA REVISIÓN NO ACABA'; $proceso.Kill() }
+            Get-Content "$salida\wack.txt" -Tail 12 | Out-Host
+            if (Test-Path "$aqui\informe.xml") {
+                [xml]$informe = Get-Content "$aqui\informe.xml"
+                "resultado: $($informe.REPORT.OVERALL_RESULT)"
+                foreach ($prueba in $informe.SelectNodes('//TEST')) {
+                    $nota = $prueba.RESULT.InnerText
+                    "[$nota] $($prueba.NAME) ($($prueba.OPTIONAL))"
+                    if ($nota -notlike 'PASS*') { foreach ($aviso in $prueba.SelectNodes('MESSAGES/MESSAGE')) { "      $($aviso.TEXT)" } }
+                }
+            }
+            break
+        }
+        & $sonda oscuro 1
+        & $sonda flecha
+        & $sonda tienda-ajustes "$aqui\video.mp4"
+        Add-AppxPackage $paquete
+        $app = Get-AppxPackage Prueba.Fluira
+        $app | Format-List PackageFullName, PackageFamilyName, InstallLocation, Status, SignatureKind | Out-Host
+        $familia = $app.PackageFamilyName
+        if ($Parte -eq 'tienda-olas') {
+            Altavoces
+            Invoke-CommandInDesktopPackage -PackageFamilyName $familia -AppId Fluira -Command 'cmd.exe' -Args "/c `"`"$sonda`" olas `"$salida\fotos`" > `"$salida\prueba.txt`" 2>&1 & echo ya > `"$salida\fin.txt`"`"" -PreventBreakaway
+            for ($i = 0; $i -lt 300 -and -not (Test-Path "$salida\fin.txt"); $i++) { Start-Sleep 1 }
+            "tras $i s"; Get-Content "$salida\prueba.txt" | Out-Host
+            break
+        }
+        function Dentro($nombre, $mas) {
+            Invoke-CommandInDesktopPackage -PackageFamilyName $familia -AppId Fluira -Command $sonda -Args "tienda-dentro `"$salida\$nombre.txt`" $mas" -PreventBreakaway
+            for ($i = 0; $i -lt 60 -and -not (Select-String -Path "$salida\$nombre.txt" -Pattern '^fin' -Quiet -ErrorAction SilentlyContinue); $i++) { Start-Sleep 1 }
+            "---- $nombre"; Get-Content "$salida\$nombre.txt" | Out-Host
+        }
+        function Mira {
+            & $sonda flecha
+            "registro de fuera: prueba=$((Get-ItemProperty HKCU:\Software\FluiraPrueba -ErrorAction SilentlyContinue).a) velocidad=$((Get-ItemProperty 'HKCU:\Control Panel\Mouse').MouseSensitivity)"
+            Get-ItemProperty "HKCU:\Software\Classes\Local Settings\Software\Microsoft\Windows\CurrentVersion\AppModel\SystemAppData\$familia\Fluira" -ErrorAction SilentlyContinue | Format-List State, UserEnabledStartupOnce | Out-Host
+        }
+        Dentro 'dentro-1' ''
+        Mira
+        Remove-Item "$env:LOCALAPPDATA\Packages\$familia\LocalState\*" -Recurse -Force -ErrorAction SilentlyContinue # Como recién instalado.
+        $prueba = Start-Process $sonda -ArgumentList 'tienda', "$salida\fotos", $familia -RedirectStandardOutput "$salida\prueba.txt" -NoNewWindow -PassThru
+        if (-not $prueba.WaitForExit(200000)) { 'LA PRUEBA NO ACABA'; $prueba.Kill() }
+        Get-Content "$salida\prueba.txt" | Out-Host
+        Get-ChildItem "$env:LOCALAPPDATA\Packages\$familia" -Recurse -File -ErrorAction SilentlyContinue | Where-Object FullName -notlike '*\Cursores\*' | Select-Object -First 40 -ExpandProperty FullName | Out-Host
+        Dentro 'dentro-2' 'ultima'
+        Mira
+        Stop-Process -Name Fluira -Force -ErrorAction SilentlyContinue
+        Remove-AppxPackage $app.PackageFullName
+        "quitado: $(-not (Get-AppxPackage Prueba.Fluira)), queda su carpeta: $(Test-Path "$env:LOCALAPPDATA\Packages\$familia")"
+    }
     { $_ -in 'botones', 'redes', 'nuevas', 'rondas', 'colgado', 'fondos', 'cristal', 'lupa', 'iconos', 'orden', 'olas', 'coste', 'discord' } {
         Efectos
         if ($Parte -eq 'olas') { Altavoces }
