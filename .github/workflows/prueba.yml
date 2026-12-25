@@ -21,7 +21,7 @@ jobs:
       - shell: pwsh
         run: |
           $env:IDIOMA = '${{ matrix.idioma }}'; $env:FOTOS = "$pwd\fondos"; $env:SCREENSHOTS = "$pwd\salida"; mkdir salida | Out-Null
-          (Get-Command ffmpeg -ErrorAction SilentlyContinue).Source; (Get-ChildItem C:\Windows\Fonts\Seg*).Name -join ' '
+          .\Fluira.Tests.exe pantalla 1920 1080
           cd pruebas
           & .\xunit.console.exe Fluira.Tests.dll -parallel none -nologo -class Fluira.Tests.StoreShots
           (Get-ChildItem ..\salida).Count
