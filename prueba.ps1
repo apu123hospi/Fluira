@@ -293,6 +293,7 @@ switch ($Parte) {
         $app | Format-List PackageFullName, PackageFamilyName, InstallLocation, Status, SignatureKind | Out-Host
         $familia = $app.PackageFamilyName
         & $sonda logos $familia
+        if ($Parte -eq 'tienda-logos') { Remove-AppxPackage $app.PackageFullName; break }
         if ($Parte -eq 'tienda-olas') {
             Altavoces
             Invoke-CommandInDesktopPackage -PackageFamilyName $familia -AppId Fluira -Command 'cmd.exe' -Args "/c `"`"$sonda`" olas `"$salida\fotos`" > `"$salida\prueba.txt`" 2>&1 & echo ya > `"$salida\fin.txt`"`"" -PreventBreakaway
