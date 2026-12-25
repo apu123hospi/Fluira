@@ -295,6 +295,7 @@ switch ($Parte) {
         "LA FAMILIA: $familia, la de Partner Center: $($familia -ceq 'apu123hospi.Fluira_7z743wt3y2nvj')"
         "EL PROGRAMA: $((Get-Item "$($app.InstallLocation)\Fluira.exe").VersionInfo.FileVersion)"
         & $sonda logos $familia
+        Start-Process ms-settings:; Start-Sleep 5 # Otra de las que van en un paquete, para ver su icono.
         if ($Parte -eq 'tienda-olas') {
             Altavoces
             Invoke-CommandInDesktopPackage -PackageFamilyName $familia -AppId Fluira -Command 'cmd.exe' -Args "/c `"`"$sonda`" olas `"$salida\fotos`" > `"$salida\prueba.txt`" 2>&1 & echo ya > `"$salida\fin.txt`"`"" -PreventBreakaway
