@@ -113,6 +113,7 @@ Las cuatro fotos grandes son de un Windows de verdad.
 
 - **Tu mando, en pantalla.** Uno de PlayStation o de Xbox, dibujado, que mueve los botones, las palancas y los gatillos a la vez que el tuyo. Diez
   diseños, o el tuyo. Vale para los mandos de Xbox y compatibles, y para los de PlayStation 4 y 5.
+- **Solo para los demás.** En Discord o donde compartas la pantalla entera, lo ve quien te mira y a ti no te tapa el juego. Sin OBS.
 - **En tus directos.** Se envía a OBS con su transparencia, y no hace falta que lo veas tú.
 
 ### Tu música
@@ -152,7 +153,13 @@ Las fotos son de la aplicación, con datos de ejemplo. En tu equipo la letra pue
 
 ## Novedades
 
-### 3.12.0, la última
+### 3.13.0, la última
+
+- Tu mando en pantalla, solo para los demás: lo ve quien mira la pantalla que compartes, y a ti no te tapa el juego. Sin OBS. Está en «Overlay», «Mando»: enciende «Que lo vean los demás, y tú no».
+- En Discord, transmite la pantalla entera para que salga. Si transmites solo el juego no se ve, y Fluira te avisa.
+- Para comprobarlo, pulsa Windows + Impr Pant con el juego delante: en la foto sale el mando.
+
+### 3.12.0
 
 - Discord, sin salir de donde estás: al pulsar transmitir, el overlay te enseña los programas que tienes abiertos y eliges ahí. Los juegos que Discord reconoce empiezan sin que se abra su ventana.
 - El overlay de Discord tiene un botón para colgar y otro con los ajustes de voz: el micrófono, los auriculares, y quitar el ruido o el eco.

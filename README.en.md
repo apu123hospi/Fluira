@@ -113,6 +113,7 @@ The four big pictures are from a real Windows.
 
 - **Your controller, on screen.** A drawn PlayStation or Xbox one that moves its buttons, sticks and triggers along with yours. Ten designs, or your
   own. It works with Xbox and compatible controllers, and with PlayStation 4 and 5 ones.
+- **Just for others.** On Discord, or wherever you share your entire screen, whoever watches sees it and it doesn't cover the game for you. Without OBS.
 - **On your streams.** Send it to OBS with its transparency, without having to see it yourself.
 
 ### Your music
@@ -152,7 +153,13 @@ The pictures are from the app, with sample data. The lettering may look slightly
 
 ## What's new
 
-### 3.12.0, the latest
+### 3.13.0, the latest
+
+- Your controller on screen, just for others: whoever watches the screen you share sees it, and it doesn't cover the game for you. Without OBS. It's in "Overlay", "Controller": turn on "Others see it, you don't".
+- In Discord, stream your entire screen so it shows. If you stream only the game it doesn't, and Fluira tells you.
+- To check it, press Windows + Print Screen with the game in front: the controller is in the picture.
+
+### 3.12.0
 
 - Discord, without leaving where you are: when you press go live, the overlay shows the programs you have open and you choose right there. The games Discord recognizes start without opening its window.
 - The Discord overlay has a button to hang up and another with the voice settings: the microphone, the headphones, and removing noise or echo.
