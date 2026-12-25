@@ -35,7 +35,7 @@ Cada cosa, solo si enciendes la función que la necesita:
 | Al hacer un test de red | Cloudflare o servidores de LibreSpeed | Datos de relleno, para medir la velocidad |
 | Si enciendes la letra | [LRCLIB](https://lrclib.net) | El título, el artista, el álbum y la duración de la canción |
 | Si eliges una ciudad para ver el tiempo | [Open-Meteo](https://open-meteo.com) | El nombre que buscas y las coordenadas aproximadas de esa ciudad |
-| Si conectas Discord | Discord | El permiso que le das, y lo que pulses: silenciarte, la cámara o transmitir |
+| Si conectas Discord | Discord | El permiso que le das, y lo que pulses: silenciarte, la cámara, transmitir, colgar, el volumen de alguien o tus ajustes de voz |
 | Al buscar actualizaciones, solo en la de GitHub | GitHub | Nada tuyo |
 
 Como en cualquier conexión, esos servicios ven tu dirección IP y tienen sus propias normas de privacidad.
@@ -86,7 +86,7 @@ Each one, only if you turn on the feature that needs it:
 | When running a network test | Cloudflare or LibreSpeed servers | Filler data, to measure speed |
 | If you turn on lyrics | [LRCLIB](https://lrclib.net) | The title, artist, album and length of the song |
 | If you pick a city to see the weather | [Open-Meteo](https://open-meteo.com) | The name you search for and the approximate coordinates of that city |
-| If you connect Discord | Discord | The permission you grant, and what you press: mute, camera or screen sharing |
+| If you connect Discord | Discord | The permission you grant, and what you press: mute, camera, screen sharing, hang up, someone's volume or your voice settings |
 | When looking for updates, only in the GitHub edition | GitHub | Nothing of yours |
 
 As with any connection, those services see your IP address and have their own privacy rules.

@@ -102,8 +102,12 @@ Las cuatro fotos grandes son de un Windows de verdad.
   se ponen al abrirlo y se quitan al cerrarlo.
 - **Overlay.** FPS, temperaturas, consumo y ping encima del juego, sin tapar los clics.
 - **Crosshair.** Una mirilla en el centro de la pantalla, distinta para cada juego si quieres.
-- **Discord.** Un botón o un atajo para silenciarte, y un overlay a tu gusto con quién está hablando, desde el que transmites el juego y enciendes la
-  cámara.
+- **Discord.** Un botón o un atajo para silenciarte, y un overlay a tu gusto con quién está hablando.
+
+![El overlay de Discord: elegir qué transmitir, los ajustes de voz y el volumen de alguien](imagenes/discord.jpg)
+
+- **La llamada, sin abrir Discord.** Desde el overlay transmites el juego, enciendes la cámara, cuelgas, cambias de micrófono o de auriculares y le subes o
+  le bajas el volumen a cada persona. La pantalla entera y la calidad se eligen en la ventana de Discord.
 
 ![El mando en pantalla, con seis de sus diseños y cómo se envía a OBS](imagenes/mando.jpg)
 
@@ -148,7 +152,14 @@ Las fotos son de la aplicación, con datos de ejemplo. En tu equipo la letra pue
 
 ## Novedades
 
-### 3.11.1, la última
+### 3.12.0, la última
+
+- Discord, sin salir de donde estás: al pulsar transmitir, el overlay te enseña los programas que tienes abiertos y eliges ahí. Los juegos que Discord reconoce empiezan sin que se abra su ventana.
+- El overlay de Discord tiene un botón para colgar y otro con los ajustes de voz: el micrófono, los auriculares, y quitar el ruido o el eco.
+- Pulsa en alguien de la llamada para subirle o bajarle el volumen, o para silenciarle solo para ti.
+- La pantalla entera y la calidad se siguen eligiendo en la ventana de Discord, que no deja hacerlo desde otro programa.
+
+### 3.11.1
 
 - Discord: al pulsar transmitir o la cámara por primera vez, Discord te pregunta si le das permiso a Fluira. Antes salía un aviso de que no se lo habías dado, sin llegar a preguntarte.
 
@@ -360,7 +371,7 @@ El resultado tiene que ser igual que el `sha256` de [version.json](version.json)
 | Al hacer un test de red | Cloudflare o servidores de LibreSpeed | Datos de relleno, para medir la velocidad |
 | Si enciendes la letra | [LRCLIB](https://lrclib.net) | El título, el artista, el álbum y la duración de la canción |
 | Si eliges una ciudad para ver el tiempo | [Open-Meteo](https://open-meteo.com) | El nombre que buscas y las coordenadas aproximadas de esa ciudad. No usa tu ubicación |
-| Si conectas Discord | Discord | El permiso que le das, y lo que pulses: silenciarte, la cámara o transmitir. Para los dos últimos te pide otro permiso la primera vez |
+| Si conectas Discord | Discord | El permiso que le das, y lo que pulses: silenciarte, la cámara, transmitir, colgar, el volumen de alguien o tus ajustes de voz. Para la cámara y transmitir te pide otro permiso la primera vez |
 
 Como en cualquier conexión, esos servicios ven tu dirección IP. En [PRIVACIDAD.md](PRIVACIDAD.md) está todo lo que mira, guarda y manda.
 

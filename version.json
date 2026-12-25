@@ -1,16 +1,20 @@
 {
-  "version": "3.11.1",
-  "minimum": "3.11.1",
-  "file": "versiones/Fluira-3.11.1.exe",
-  "size": 5930496,
-  "sha256": "ec830295773fab00b6ed265eceb9a2be703adba3154bbe037a1d20e03760f885",
+  "version": "3.12.0",
+  "minimum": "3.12.0",
+  "file": "versiones/Fluira-3.12.0.exe",
+  "size": 5958656,
+  "sha256": "394dfbe98429343b788a731bc5c8c1bd7158d98293af4045928eea613e92edd7",
   "date": "2026-12-25",
   "notes": [
-    "Discord: al pulsar transmitir o la cámara por primera vez, Discord te pregunta si le das permiso a Fluira. Antes salía un aviso de que no se lo habías dado, sin llegar a preguntarte.",
-    "Si vienes de la 3.10: además tienes tu mando de PlayStation o de Xbox en pantalla, encima del juego o en OBS. Está en «Overlay»."
+    "Discord, sin salir de donde estás: al pulsar transmitir, el overlay te enseña los programas que tienes abiertos y eliges ahí. Los juegos que Discord reconoce empiezan sin que se abra su ventana.",
+    "El overlay de Discord tiene un botón para colgar y otro con los ajustes de voz: el micrófono, los auriculares, y quitar el ruido o el eco.",
+    "Pulsa en alguien de la llamada para subirle o bajarle el volumen, o para silenciarle solo para ti.",
+    "La pantalla entera y la calidad se siguen eligiendo en la ventana de Discord, que no deja hacerlo desde otro programa."
   ],
   "notes_en": [
-    "Discord: the first time you go live or turn on the camera, Discord asks whether you give Fluira permission. Before, a notice said you hadn't given it, without ever asking you.",
-    "If you come from 3.10: you also have your PlayStation or Xbox controller on screen, over your game or in OBS. It's in \"Overlay\"."
+    "Discord, without leaving where you are: when you press go live, the overlay shows the programs you have open and you choose right there. The games Discord recognizes start without opening its window.",
+    "The Discord overlay has a button to hang up and another with the voice settings: the microphone, the headphones, and removing noise or echo.",
+    "Press someone in the call to turn their volume up or down, or to mute them just for you.",
+    "The whole screen and the quality are still chosen in Discord's window, because it doesn't let other programs do it."
   ]
 }

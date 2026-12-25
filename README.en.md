@@ -102,8 +102,12 @@ The four big pictures are from a real Windows.
   you open it and undone when you close it.
 - **Overlay.** FPS, temperatures, power and ping on top of the game, without blocking your clicks.
 - **Crosshair.** One in the center of the screen, different for each game if you like.
-- **Discord.** A button or a shortcut to mute yourself, and an overlay your way that shows who is talking, where you can go live with your game and turn
-  on your camera.
+- **Discord.** A button or a shortcut to mute yourself, and an overlay your way that shows who is talking.
+
+![The Discord overlay: choosing what to stream, the voice settings and someone's volume](imagenes/discord.en.jpg)
+
+- **The call, without opening Discord.** From the overlay you go live with your game, turn on your camera, hang up, switch microphone or headphones, and
+  turn each person's volume up or down. The whole screen and the quality are chosen in Discord's window.
 
 ![The on-screen controller, with six of its designs and how to send it to OBS](imagenes/mando.en.jpg)
 
@@ -148,7 +152,14 @@ The pictures are from the app, with sample data. The lettering may look slightly
 
 ## What's new
 
-### 3.11.1, the latest
+### 3.12.0, the latest
+
+- Discord, without leaving where you are: when you press go live, the overlay shows the programs you have open and you choose right there. The games Discord recognizes start without opening its window.
+- The Discord overlay has a button to hang up and another with the voice settings: the microphone, the headphones, and removing noise or echo.
+- Press someone in the call to turn their volume up or down, or to mute them just for you.
+- The whole screen and the quality are still chosen in Discord's window, because it doesn't let other programs do it.
+
+### 3.11.1
 
 - Discord: the first time you go live or turn on the camera, Discord asks whether you give Fluira permission. Before, a notice said you hadn't given it, without ever asking you.
 
@@ -337,7 +348,7 @@ The result has to match the `sha256` in [version.json](version.json), ignoring u
 | Running a network test | Cloudflare or LibreSpeed servers | Filler data, to measure the speed |
 | If you turn on lyrics | [LRCLIB](https://lrclib.net) | The song's title, artist, album and length |
 | If you choose a city for the weather | [Open-Meteo](https://open-meteo.com) | The name you search for and the rough coordinates of that city. It doesn't use your location |
-| If you connect Discord | Discord | The permission you give it, and what you press: mute, camera or going live. For the last two it asks for another permission the first time |
+| If you connect Discord | Discord | The permission you give it, and what you press: mute, camera, going live, hanging up, someone's volume or your voice settings. For the camera and going live it asks for another permission the first time |
 
 As with any connection, those services see your IP address. [PRIVACIDAD.md](PRIVACIDAD.md#privacy-in-fluira) has everything it looks at, stores and sends.
 
