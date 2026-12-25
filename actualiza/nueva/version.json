@@ -1,0 +1,26 @@
+{
+  "version": "3.10.0",
+  "minimum": "3.10.0",
+  "file": "versiones/Fluira-3.10.0.exe",
+  "size": 5803008,
+  "sha256": "2a63885148cc3f7d8206a3838f7101b95bc3e4143f2f23952f2a2bbb8cfe5173",
+  "date": "2026-12-25",
+  "notes": [
+    "Barra de tareas: olas que se mueven al ritmo de la música, en toda la barra y detrás de la letra de la canción. Eliges mar o líneas, la altura y el color. Cuando no suena nada, se van.",
+    "Los iconos de la derecha tienen su propio tamaño, sin tocar los del centro. Y ya salen los que faltaban junto al reloj, como el de Discord.",
+    "Los iconos se mueven como en la barra de Windows: se encogen al pulsarlos, saltan al abrirse su ventana y se agachan al esconderla. Y con otro clic en la lupa o en Inicio, se cierran.",
+    "El cristal de la barra y de los relojes enseña ya el fondo animado que se ve, también el de Wallpaper Engine.",
+    "Con una barra de islas, las mascotas andan por encima de cada una y bajan a los huecos.",
+    "Discord: desde el overlay transmites el juego o lo que elijas, enciendes la cámara y abres los ajustes de vídeo. La primera vez, Discord te pide permiso.",
+    "Si vienes de la 3.8: además tienes el aspecto de Windows, nieve en el escritorio, veinte mascotas de píxeles y bastante menos consumo."
+  ],
+  "notes_en": [
+    "Taskbar: waves that move to the music, all along the taskbar and behind the song's lyrics. Choose sea or lines, the height and the color. When nothing is playing, they go away.",
+    "The icons on the right have their own size, without changing the ones in the center. And the ones missing next to the clock now show up, such as Discord's.",
+    "Icons move like the ones on Windows' taskbar: they shrink when you press them, hop when their window opens and duck when you hide it. And another click on Search or Start closes them.",
+    "The glass on the taskbar and the clocks now shows the live wallpaper you actually see, Wallpaper Engine's too.",
+    "With an islands taskbar, pets walk on top of each one and climb down into the gaps.",
+    "Discord: from the overlay you can go live with your game or anything you choose, turn on your camera and open the video settings. The first time, Discord asks for your permission.",
+    "If you come from 3.8: you also have Windows' look, snow on your desktop, twenty pixel pets and much lower usage."
+  ]
+}

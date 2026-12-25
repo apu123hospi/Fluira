@@ -13,21 +13,17 @@ jobs:
       fail-fast: false
       matrix:
         en: [windows-2025, windows-2022]
-    name: paseo-${{ matrix.en }}
+    name: actualiza-${{ matrix.en }}
     runs-on: ${{ matrix.en }}
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - shell: pwsh
         run: |
-          [Console]::OutputEncoding = [Text.Encoding]::UTF8
-          .\Fluira.Tests.exe pantalla 1920 1080
-          Start-Sleep 2
-          .\Fluira.Tests.exe esconde
-          .\Fluira.Tests.exe paseo salida
+          ./actualiza.ps1
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: paseo-${{ matrix.en }}
+          name: actualiza-${{ matrix.en }}
           path: salida
           compression-level: 0
