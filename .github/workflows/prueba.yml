@@ -13,7 +13,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { parte: raices, clases: "RaicesTests SobrasTests", carpeta: pruebas-raices }
+          - { parte: raices, clases: "SuenaTests RaicesTests SobrasTests", carpeta: pruebas-raices }
+          - { parte: raices-2022, clases: "SuenaTests", carpeta: pruebas-raices, en: windows-2022 }
           - { parte: a, clases: "AdvisorTests AppearanceTests BarExtrasTests ChartTests ClockTests ColorAndKeyTests CrosshairTests CursorTests CustomResolutionTests DiscordTests DiscordLinkTests DiscordViewTests EnglishTests FormatTests FrameStatsTests GameLibraryTests GameSessionTests" }
           - { parte: b, clases: "GaugeTests GlassTests HardwareTests HistoryTests InsideTests ShellTests IslandTests LanguageTests LedgerTests LiquidGlassTests LyricsTests MeasurementTests MemoryTests MetricTests MotionTests MusicTests WaveTests" }
           - { parte: c, clases: "NativeLayoutTests OverlayTests PetTests PlacementTests PresetTests ReleaseTests ScheduleTests ScreenTests SnowTests SnowBallTests VideoSightTests SoundTests SpeedServerTests" }
