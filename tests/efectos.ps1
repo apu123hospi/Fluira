@@ -37,6 +37,27 @@ public static class Escritorio
     [DllImport("user32.dll", EntryPoint = "SystemParametersInfoW")] private static extern bool SetMouseKeys(uint action, int size, ref MouseKeys keys, uint flags);
     [DllImport("user32.dll")] private static extern void mouse_event(uint flags, int x, int y, uint data, IntPtr extra);
 
+    [DllImport("user32.dll", CharSet = CharSet.Unicode)] private static extern IntPtr FindWindowW(string kind, string title);
+    [DllImport("user32.dll")] private static extern bool PostMessageW(IntPtr window, uint message, IntPtr first, IntPtr second);
+
+    /// <summary>Cierra las que lleven ese título. Pueden tardar en salir: se espera a que lleve tres segundos sin haber ninguna.</summary>
+    public static string Cerrar(string title)
+    {
+        int closed = 0;
+        for (int quiet = 0, tries = 0; quiet < 6 && tries < 40; tries++, quiet++)
+        {
+            IntPtr window = FindWindowW(null, title);
+            if (window != IntPtr.Zero)
+            {
+                PostMessageW(window, 0x10, IntPtr.Zero, IntPtr.Zero);
+                closed++;
+                quiet = 0;
+            }
+            System.Threading.Thread.Sleep(500);
+        }
+        return title + ": " + closed + (FindWindowW(null, title) == IntPtr.Zero ? "" : ", y sigue ahí");
+    }
+
     public static string Preparar(int width, int height)
     {
         // Sin ratón enchufado, Windows esconde el puntero. Con las teclas de ratón puestas, no.
@@ -65,4 +86,4 @@ public static class Escritorio
 # Nada por medio: la ventana del propio programa que lanza todo esto tapa medio escritorio.
 (New-Object -ComObject Shell.Application).MinimizeAll()
 # Y el aviso de que el archivo de paginación es provisional, que sale en algunas y no se deja minimizar.
-Get-Process | Where-Object MainWindowTitle -eq 'System Properties' | ForEach-Object { $_.CloseMainWindow() | Out-Null }
+[Escritorio]::Cerrar('System Properties')
