@@ -23,6 +23,7 @@ jobs:
           - { parte: temas-3, clases: ThemeTests, temas: "Notebook,CutPaper" }
           - { parte: pantallas, clases: ScreenshotTests }
           - { parte: ingles, clases: "ScreenshotTests LanguageTests EnglishTests", idioma: English }
+          - { parte: toques-ingles, clases: TouchTests, idioma: English }
           - { parte: escritorio, clases: DesktopTests }
           - { parte: escritorio-2022, clases: DesktopTests, en: windows-2022 }
           - { parte: arranque }
@@ -38,6 +39,7 @@ jobs:
         shell: pwsh
         run: |
           [Console]::OutputEncoding = [Text.Encoding]::UTF8
+          mkdir salida | Out-Null
           ./tests/arranque.ps1 pruebas/Fluira.exe -Nueva nueva/Fluira.exe -Capturas salida
       - if: ${{ matrix.clases }}
         shell: pwsh
@@ -48,6 +50,8 @@ jobs:
           [Console]::OutputEncoding = [Text.Encoding]::UTF8
           $env:SCREENSHOTS = "$pwd\salida"; if (-not $env:TEMAS) { Remove-Item Env:TEMAS -ErrorAction SilentlyContinue }
           $clases = '${{ matrix.clases }}'.Split(' ') | ForEach-Object { '-class'; "Fluira.Tests.$_" }
+          mkdir salida | Out-Null
+          if ($clases -contains 'Fluira.Tests.InsideTests') { Copy-Item -Recurse ventanas pruebas/ventanas }
           cd pruebas
           & .\xunit.console.exe Fluira.Tests.dll -nologo @clases -notrait Category=Speed
       - uses: actions/upload-artifact@v4
