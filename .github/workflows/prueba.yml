@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        parte: [piezas-100]
+        parte: [disenos-100, disenos-150, ritmo-100, oscuro-100, oscurofondo-100, alternar-100, pasos-100]
         en: [windows-2025, windows-2022]
     name: ${{ matrix.parte }}-${{ matrix.en }}
     runs-on: ${{ matrix.en }}
