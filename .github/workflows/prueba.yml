@@ -13,8 +13,9 @@ jobs:
       fail-fast: false
       matrix:
         en: [windows-2025, windows-2022]
-        que: [nada, todo]
-    name: ${{ matrix.que }}-${{ matrix.en }}
+        que: [abrir, mover]
+        cual: [antes, pruebas]
+    name: ${{ matrix.que }}-${{ matrix.cual }}-${{ matrix.en }}
     runs-on: ${{ matrix.en }}
     timeout-minutes: 12
     steps:
@@ -23,13 +24,17 @@ jobs:
         run: ./efectos.ps1
       - shell: pwsh
         env:
-          TIRONES: ${{ matrix.que }}
-          SCREENSHOTS: ${{ github.workspace }}\medidas
+          TIRONES: todo ${{ matrix.que }}
           IDIOMA: Spanish
         run: |
-          Set-Location pruebas
-          $p = Start-Process ./xunit.console.exe -ArgumentList 'Fluira.Tests.dll','-nologo','-parallel','none','-method','Fluira.Tests.StallTests.Where_the_window_stutters' -PassThru -NoNewWindow
-          $null = $p.WaitForExit(420000)
-          if (-not $p.HasExited) { 'NO HA TERMINADO'; Stop-Process $p }
-          Get-Content ..\medidas\tirones.txt -Encoding UTF8 | ForEach-Object { "M> $_" }
+          Set-Location ${{ matrix.cual }}
+          $veces = if ('${{ matrix.que }}' -eq 'abrir') { 1, 2 } else { 1 }
+          foreach ($vez in $veces) {
+            $env:SCREENSHOTS = "$env:GITHUB_WORKSPACE\medidas$vez"
+            $p = Start-Process ./xunit.console.exe -ArgumentList 'Fluira.Tests.dll','-nologo','-parallel','none','-method','Fluira.Tests.StallTests.Where_the_window_stutters' -PassThru -NoNewWindow
+            $null = $p.WaitForExit(240000)
+            if (-not $p.HasExited) { 'NO HA TERMINADO'; Stop-Process $p }
+            Get-Content "$env:SCREENSHOTS\tirones.txt" -Encoding UTF8 | ForEach-Object { "M$vez> $_" }
+            Get-ChildItem "$env:LOCALAPPDATA\Fluira\Arranque" -ErrorAction Ignore | ForEach-Object { "A$vez> $($_.Name) $($_.Length)" }
+          }
           Get-Content "$env:LOCALAPPDATA\Fluira\error.log" -ErrorAction Ignore
