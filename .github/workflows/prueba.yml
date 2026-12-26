@@ -8,22 +8,22 @@ concurrency:
   group: barra
   cancel-in-progress: true
 jobs:
-  barra:
+  arranque:
     strategy:
       fail-fast: false
       matrix:
-        parte: [clics-100, clics-125, clics-150, previa, antes, antessola]
         en: [windows-2025, windows-2022]
-    name: ${{ matrix.parte }}-${{ matrix.en }}
+        que: [arranca, actualiza]
+    name: ${{ matrix.que }}-${{ matrix.en }}
     runs-on: ${{ matrix.en }}
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - shell: pwsh
-        run: ./prueba.ps1 ${{ matrix.parte }}
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: ${{ matrix.parte }}-${{ matrix.en }}
-          if-no-files-found: ignore
-          path: salida
+        run: ./efectos.ps1
+      - if: matrix.que == 'arranca'
+        shell: pwsh
+        run: ./arranque.ps1 nueva/Fluira.exe
+      - if: matrix.que == 'actualiza'
+        shell: pwsh
+        run: ./arranque.ps1 vieja/Fluira.exe -Nueva nueva/Fluira.exe
