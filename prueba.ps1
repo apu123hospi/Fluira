@@ -34,10 +34,12 @@ $cuales = switch ($que) {
   'ritmo' { 'Fluira.Tests.SwitcherScreenTests.Windows_move_at_the_pace_of_the_monitor' }
   'oscuro' { "$barra.Nothing_goes_dark_when_changing_window_from_the_bar" }
   'vuelve' { 'Fluira.Tests.SwitcherScreenTests.A_minimized_window_comes_with_one_animation_only'; 'Fluira.Tests.SwitcherScreenTests.Windows_of_other_programs_can_be_kept_still' }
-  'vuelvevieja' { Copy-Item "$aqui\nueva\Fluira.exe" "$aqui\pruebas\Fluira.exe" -Force; 'Fluira.Tests.SwitcherScreenTests.A_minimized_window_comes_with_one_animation_only' }
+  'vuelvevieja' { Copy-Item "$aqui\vieja\Fluira.exe" "$aqui\pruebas\Fluira.exe" -Force; 'Fluira.Tests.SwitcherScreenTests.A_minimized_window_comes_with_one_animation_only' }
   'tirones' { $env:TIRONES = 'nada abrir'; 'Fluira.Tests.StallTests.Where_the_window_stutters' }
   'tironestodo' { $env:TIRONES = 'todo abrir'; 'Fluira.Tests.StallTests.Where_the_window_stutters' }
   'tiempos' { $env:SPEED = '1'; 'Fluira.Tests.SpeedTests.Where_the_time_of_a_page_goes' }
+  'tironesensayado' { $env:TIRONES = 'todo ensayado abrir'; 'Fluira.Tests.StallTests.Where_the_window_stutters' }
+  'tironesvieja' { Copy-Item "$aqui\vieja\Fluira.exe" "$aqui\pruebas\Fluira.exe" -Force; $env:TIRONES = 'todo abrir'; 'Fluira.Tests.StallTests.Where_the_window_stutters' }
   'formas' { 'Fluira.Tests.SketchTests.A_page_shows_its_shapes_first' }
   'sombra' { "$barra.The_preview_stays_while_the_mouse_is_still" }
   'sombravieja' { Copy-Item "$aqui\vieja\Fluira.exe" "$aqui\pruebas\Fluira.exe" -Force; "$barra.The_preview_stays_while_the_mouse_is_still" }
