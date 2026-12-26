@@ -36,13 +36,13 @@ if ($que -like 'saltos*' -or $que -like 'salir*') {
   Set-Location "$aqui\pruebas"
   $registros = { Get-ChildItem $env:LOCALAPPDATA, $env:TEMP, $aqui -Recurse -Filter error.log -ErrorAction Ignore | ForEach-Object { "== $($_.FullName)"; Get-Content $_.FullName -Encoding UTF8 -TotalCount 70; Remove-Item $_.FullName } }
   $cdb = 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\cdb.exe'
-  1..3 | ForEach-Object {
+  $(if ($que -like '*pila*') { 1..2 } else { 1..3 }) | ForEach-Object {
     $p = Start-Process .\xunit.console.exe -ArgumentList 'Fluira.Tests.dll -parallel none -nologo -method Fluira.Tests.StallTests.Where_the_window_stutters' -PassThru -NoNewWindow -RedirectStandardOutput "$env:TEMP\dice.txt" -RedirectStandardError "$env:TEMP\dice2.txt"
     $null = $p.Handle
-    if ($p.WaitForExit(115000)) { "RESULTADO $_ sale con $($p.ExitCode)" }
+    if ($p.WaitForExit($(if ($que -like '*pila*') { 170000 } else { 115000 }))) { "RESULTADO $_ sale con $($p.ExitCode)" }
     else {
       "RESULTADO $_ PARADO"
-      if (Test-Path $cdb) { & $cdb -p $p.Id -pv -c '.loadby sos clr; ~*e !clrstack; q' 2>&1 | Select-Object -First 200 }
+      if (Test-Path $cdb) { & $cdb -p $p.Id -pv -c ".dump /ma $volcados\parado$_.dmp; q" 2>&1 | Select-Object -Last 2 }
       Stop-Process -Id $p.Id -Force
     }
     Get-Content "$env:TEMP\dice.txt", "$env:TEMP\dice2.txt" -ErrorAction Ignore | Select-Object -Last 16 | ForEach-Object { "  $_" }
@@ -53,11 +53,11 @@ if ($que -like 'saltos*' -or $que -like 'salir*') {
   Get-ChildItem $env:LOCALAPPDATA -Recurse -Filter error.log -ErrorAction Ignore | ForEach-Object { "== $_"; Get-Content $_.FullName -TotalCount 60 }
   $cdb = Get-ChildItem 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\cdb.exe' -ErrorAction Ignore
   "depurador: $cdb; volcados: $((Get-ChildItem $volcados).Name -join ' ')"
-  if ($cdb) { Get-ChildItem $volcados | Select-Object -First 2 | ForEach-Object {
+  Get-ChildItem $volcados | Sort-Object { $_.Name -notlike 'parado*' } | Select-Object -First 2 | ForEach-Object {
     "== volcado $($_.Name)"
-    $loc = '.loadby sos clr; .lastevent; .ecxr; k 40; !pe; !clrstack; ~*k 12; q'
-    & $cdb -z $_.FullName -y 'srv*C:\simbolos*https://msdl.microsoft.com/download/symbols' -c $loc 2>&1 | Select-Object -First 260
-  } }
+    & $cdb -z $_.FullName -y 'srv*C:\simbolos*https://msdl.microsoft.com/download/symbols' -c '.loadby sos clr; .lastevent; .ecxr; k 40; !pe; !threads; ~*e !clrstack; ~*k 22; q' 2>&1 | Select-Object -First 900
+    "== fin"
+  }
   exit 0
 }
 $barra = 'Fluira.Tests.BarWindowsTests'; $zonas = 'Fluira.Tests.BarZoneTests'; $todo = 'Fluira.Tests.DesktopTests'
