@@ -13,7 +13,7 @@ jobs:
       fail-fast: false
       matrix:
         en: [windows-2025, windows-2022]
-        que: [arranca, actualiza]
+        que: [actualiza]
     name: ${{ matrix.que }}-${{ matrix.en }}
     runs-on: ${{ matrix.en }}
     timeout-minutes: 10

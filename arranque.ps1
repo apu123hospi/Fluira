@@ -202,7 +202,7 @@ if ($Nueva) {
     function Publish($version, $sha, $minimum) {
         @{ version = $version; minimum = $minimum; file = 'Fluira.exe'; size = (Get-Item "$web\Fluira.exe").Length; sha256 = $sha; notes = @('Una mejora') } | ConvertTo-Json | Set-Content "$web\version.json"
     }
-    Publish '9.9.9' (Get-FileHash "$web\Fluira.exe" -Algorithm SHA256).Hash
+    Publish '3.13.1' (Get-FileHash "$web\Fluira.exe" -Algorithm SHA256).Hash
     $server = Start-Process python -ArgumentList '-m', 'http.server', '8123', '--bind', '127.0.0.1', '--directory', "`"$web`"" -PassThru -WindowStyle Hidden -RedirectStandardError "$env:TEMP\servidor.log"
     # La aplicación pregunta a los dos segundos, y si nadie contesta no vuelve a hacerlo hasta media hora después.
     Wait-For 'el servidor de prueba contesta' { try { (Invoke-WebRequest 'http://127.0.0.1:8123/version.json' -TimeoutSec 5).StatusCode -eq 200 } catch { $false } }
@@ -219,14 +219,14 @@ if ($Nueva) {
     Check (-not $app.HasExited -and -not [Ventana]::ConfiguradorVisible()) 'y sin una versión mínima no pasa nada'
     Stop-Process $app
     $app.WaitForExit()
-    Publish '9.9.9' $good '9.9.9'
+    Publish '3.13.1' $good '3.13.1'
     $app = Start-Process $Exe -PassThru -ArgumentList $from
     Wait-For 'cuando deja de valer se cierra' { $app.HasExited }
     Wait-For 'y se abre su ventana' { [Ventana]::ConfiguradorVisible() }
     Start-Sleep 4
     Check (-not [Ventana]::Visible($widget)) 'ya sin el widget'
     Check (@(Get-Process Fluira).Count -eq 1) 'y se queda quieta: una sola copia'
-    Check ((Get-Item $Exe).VersionInfo.FileVersion -ne '9.9.9.0') 'sin instalar nada que no se haya pedido'
+    Check ((Get-Item $Exe).VersionInfo.FileVersion -ne '3.13.1.0') 'sin instalar nada que no se haya pedido'
     Get-Process Fluira | Stop-Process
     Start-Sleep 2
     $app = Start-Process $Exe -PassThru -ArgumentList '--segundo-plano', '--actualizar-desde', 'http://127.0.0.1:8124/version.json'
@@ -237,12 +237,12 @@ if ($Nueva) {
     Stop-Process $app
     $app.WaitForExit()
     Remove-Item "$data\musica.json", "$data\actualizaciones.json"
-    Publish '9.9.9' $good
+    Publish '3.13.1' $good
     '{"Mode":1}' | Set-Content "$data\actualizaciones.json"
     $settingsBefore = (Get-ChildItem $data -File | ForEach-Object Name) -join ' '
 
     $app = Start-Process $Exe -ArgumentList $from -PassThru
-    try { Wait-For 'la versión nueva ocupa el sitio de la anterior' { (Get-Item $Exe -ErrorAction Ignore).VersionInfo.FileVersion -eq '9.9.9.0' } }
+    try { Wait-For 'la versión nueva ocupa el sitio de la anterior' { (Get-Item $Exe -ErrorAction Ignore).VersionInfo.FileVersion -eq '3.13.1.0' } }
     catch {
         Get-Content "$env:TEMP\servidor.log" # Hasta dónde ha llegado: si ha preguntado, y si lo ha descargado.
         Get-ChildItem $solo | ForEach-Object { "$($_.Name) $($_.Length)" }
@@ -260,12 +260,12 @@ if ($Nueva) {
     $app.WaitForExit()
 
     # Una descarga estropeada no cambia nada.
-    Publish '9.9.10' ('0' * 64)
+    Publish '3.13.2' ('0' * 64)
     $app = Start-Process $Exe -ArgumentList $from -PassThru
     Start-Sleep 12
     $app.Refresh()
     Check (-not $app.HasExited) 'con una descarga estropeada sigue en marcha'
-    Check ((Get-Item $Exe).VersionInfo.FileVersion -eq '9.9.9.0') 'y se queda la versión que había'
+    Check ((Get-Item $Exe).VersionInfo.FileVersion -eq '3.13.1.0') 'y se queda la versión que había'
     Check (-not (Test-Path $log)) 'una descarga estropeada no registra errores'
     Stop-Process $app
     Stop-Process $server
