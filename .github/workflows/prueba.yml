@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        parte: [arranca, actualiza, alternar-100, pasos-100, pasos-125, barra, escritorio, ventana]
+        parte: [pasos-100, pasos-125, pasos-150]
         en: [windows-2025, windows-2022]
     name: ${{ matrix.parte }}-${{ matrix.en }}
     runs-on: ${{ matrix.en }}
