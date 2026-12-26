@@ -8,16 +8,16 @@ concurrency:
   group: tirones
   cancel-in-progress: true
 jobs:
-  nube:
+  sube:
     strategy:
       fail-fast: false
       matrix:
         nivel: [Default, High]
-        en: [windows-2025, windows-2022, windows-11-arm]
-    name: nube-${{ matrix.nivel }}-${{ matrix.en }}
+        en: [windows-2025, windows-11-arm]
+    name: sube-${{ matrix.nivel }}-${{ matrix.en }}
     runs-on: ${{ matrix.en }}
-    timeout-minutes: 9
+    timeout-minutes: 7
     steps:
       - uses: actions/checkout@v4
       - shell: pwsh
-        run: ./nube.ps1 ${{ matrix.nivel }} '*'
+        run: ./sube.ps1 ${{ matrix.nivel }}
