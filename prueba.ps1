@@ -1,0 +1,22 @@
+﻿param([string] $Parte)
+$ErrorActionPreference = 'Continue'
+[Console]::OutputEncoding = [Text.Encoding]::UTF8
+$aqui = $PSScriptRoot; $salida = "$aqui\salida"; New-Item -ItemType Directory -Force $salida | Out-Null
+$sonda = "$aqui\sonda\Fluira.Tests.exe"
+& $sonda pantalla 1600 900
+& $sonda esconde
+$que, $escala = $Parte -split '-'
+if ($escala) { & $sonda escala $escala; Start-Sleep 3 }
+$env:SCREENSHOTS = $salida; $env:IDIOMA = 'Spanish'
+$barra = 'Fluira.Tests.BarWindowsTests'; $zonas = 'Fluira.Tests.BarZoneTests'; $todo = 'Fluira.Tests.DesktopTests'
+$cuales = switch ($que) {
+  'clics' { "$zonas.Every_button_answers_in_its_whole_place"; 'a_full_bar', 'a_dock', 'a_floating_bar', 'islands', 'pills' | ForEach-Object { "$zonas.Clicks_count_up_to_the_edges_of_$_" } }
+  'inicio' { "$barra.The_preview_is_not_left_behind_start"; "$barra.The_preview_of_several_windows_is_not_left_behind_start"; "$todo.Opening_start_is_noticed_without_the_keyboard" }
+  'barra' { 'The_cross_of_a_preview_closes_its_window', 'A_window_that_asks_something_comes_forward', 'A_capture_does_not_hide_the_bar', 'Icons_are_dragged_to_another_place', 'Open_ones_go_to_the_right' | ForEach-Object { "$barra.$_" } }
+  'escritorio' { 'Windows_are_previewed_from_the_bar', 'The_taskbar_takes_the_place_of_the_one_of_Windows_and_gives_it_back', 'Any_program_can_be_pinned', 'Other_bars_still_get_their_space', 'The_arrow_shows_the_icons_of_other_programs' | ForEach-Object { "$todo.$_" } }
+}
+Set-Location "$aqui\pruebas"
+& .\xunit.console.exe Fluira.Tests.dll -parallel none -nologo -verbose -xml "$salida\$Parte.xml" ($cuales | ForEach-Object { '-method', $_ })
+$r = $LASTEXITCODE
+([xml](Get-Content "$salida\$Parte.xml" -Raw)).SelectNodes('//test') | ForEach-Object { "RESULTADO $($_.result) $([math]::Round([double]$_.time, 1)) s $($_.method)"; if ($_.output) { $_.output.InnerText } ; if ($_.failure) { "FALLO " + $_.failure.message.InnerText } }
+exit $r
