@@ -38,6 +38,7 @@ $cuales = switch ($que) {
   'tirones' { $env:TIRONES = 'nada abrir'; 'Fluira.Tests.StallTests.Where_the_window_stutters' }
   'tironestodo' { $env:TIRONES = 'todo abrir'; 'Fluira.Tests.StallTests.Where_the_window_stutters' }
   'tiempos' { $env:SPEED = '1'; 'Fluira.Tests.SpeedTests.Where_the_time_of_a_page_goes' }
+  'formas' { 'Fluira.Tests.SketchTests.A_page_shows_its_shapes_first' }
   'sombra' { "$barra.The_preview_stays_while_the_mouse_is_still" }
   'sombravieja' { Copy-Item "$aqui\vieja\Fluira.exe" "$aqui\pruebas\Fluira.exe" -Force; "$barra.The_preview_stays_while_the_mouse_is_still" }
   'pasos' { "$todo.The_screen_passes_from_one_window_to_another" }
