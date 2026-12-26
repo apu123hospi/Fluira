@@ -16,7 +16,7 @@ $tinta = [Drawing.Drawing2D.LinearGradientBrush]::new([Drawing.Rectangle]::new(0
 $lienzo.FillRectangle($tinta, 0, 0, 1600, 900); $dibujo.Save($claro, [Drawing.Imaging.ImageFormat]::Bmp)
 [W.P]::SystemParametersInfoW(0x14, 0, $claro, 3) | Out-Null
 Start-Sleep 2
-if ($que -eq 'escenario') { & $sonda escenario $salida | ForEach-Object { "RESULTADO $_" }; exit 0 }
+if ($que -in 'escenario','piezas') { & $sonda $que $salida | ForEach-Object { "RESULTADO $_" }; exit 0 }
 if ($que -like '*fondo') {
   $que = $que -replace 'fondo$', ''
   Start-Process $sonda -ArgumentList 'fondo', 'Flipped', 'Plain', '500' -WindowStyle Hidden -RedirectStandardOutput "$salida\fondo.txt"
