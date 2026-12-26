@@ -1,22 +1,20 @@
 {
-  "version": "3.13.2",
-  "minimum": "3.13.2",
-  "file": "versiones/Fluira-3.13.2.exe",
-  "size": 5990400,
-  "sha256": "8e185394b7f0449596196110b09a005346a3ea829b421af364c0de6035a509ae",
+  "version": "3.14.0",
+  "minimum": "3.14.0",
+  "file": "versiones/Fluira-3.14.0.exe",
+  "size": 6104576,
+  "sha256": "55776f78fbb4904451a33e31bf4509a745633a81f732697c59b69e52c3ff7089",
   "date": "2026-12-26",
   "notes": [
-    "La ventana de Fluira va más suelta: al ir de una página a otra se para bastante menos. Con el ratón sobre una opción del menú, su página ya se va preparando.",
-    "Al arrastrar un ajuste del reloj, de la isla o de la música con ellos puestos en el escritorio, el deslizador da menos saltos.",
-    "La primera vez que la abras aún irá algo más lenta: Fluira apunta lo que necesita y desde la siguiente lo tiene listo.",
-    "Ahora se quedan preparadas cinco páginas en vez de dos, que son unos 20 MB más con la ventana abierta. Si prefieres ahorrar memoria, elige «Ninguna» en «Consumo».",
-    "Si vienes de la 3.13.0: además, los iconos de la barra responden en todo su sitio y la vista previa ya no se queda detrás de Inicio."
+    "Alt + Tab a tu gusto: el de Fluira, en el sitio del de Windows, con diez diseños. Hay cuadrícula, tira, carrusel, baraja, lista y solo iconos, y puedes cambiar el tamaño, los colores y cómo aparece, y guardar el tuyo.",
+    "Animaciones al pasar de una ventana a otra: ocho, como crecer, deslizar, empujar o girar. También al pulsar en la barra de tareas de Fluira.",
+    "Con él abierto puedes elegir con Tab, con las flechas o con el ratón, y cerrar una ventana con Supr.",
+    "Está en la página nueva «Alt + Tab», y viene apagado. Con un juego o un vídeo a pantalla completa sigue saliendo el de Windows, y también con un programa abierto como administrador."
   ],
   "notes_en": [
-    "Fluira's window feels lighter: it freezes far less when you go from one page to another. With the mouse over a menu option, its page is already getting ready.",
-    "When you drag a setting of the clock, the island or the music while they are on the desktop, the slider jumps less.",
-    "The first time you open it, it will still be a bit slower: Fluira notes down what it needs and has it ready from then on.",
-    "Five pages now stay ready instead of two, which is about 20 MB more while the window is open. If you'd rather save memory, choose \"None\" in \"Memory use\".",
-    "If you come from 3.13.0: also, the taskbar icons respond across their whole space and the preview no longer stays behind Start."
+    "Alt + Tab, your way: Fluira's own in place of the Windows one, with ten designs. There is a grid, a strip, a carousel, a deck, a list and just icons, and you can change the size, the colors and how it appears, and save your own.",
+    "Animations when you go from one window to another: eight, such as grow, slide, push or turn. Also when you click on Fluira's taskbar.",
+    "While it is open you can choose with Tab, the arrow keys or the mouse, and close a window with Delete.",
+    "It's on the new \"Alt + Tab\" page, and it comes turned off. With a full-screen game or video the Windows one still shows, and also with a program opened as administrator."
   ]
 }

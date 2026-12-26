@@ -4,14 +4,26 @@
 
 **Español** · [English](README.en.md)
 
-**Cambia Windows 10 y 11 a tu gusto, sin tocar sus archivos.** Una isla dinámica, una barra de tareas de cristal, otro aspecto para el Explorador,
-Inicio, el buscador y las notificaciones, mascotas y nieve en el escritorio, tus vídeos de fondo, un reloj al estilo del Mac, cursores, música con
-letra, overlay para los juegos y mucho más. Todo en una aplicación que vive junto al reloj.
+**Tu Windows 10 u 11, como tú quieras, y sin tocar sus archivos.** Fluira junta en una sola aplicación, que vive junto al reloj, lo que normalmente
+pide un montón de programas:
+
+- **Un escritorio con vida:** una isla dinámica, una barra de tareas de cristal, tu propio Alt + Tab, mascotas, nieve, tus vídeos de fondo y un reloj
+  al estilo del Mac.
+- **Windows con otra cara:** el Explorador, Inicio, el buscador, las notificaciones y los cursores.
+- **Para jugar y escuchar:** overlay con FPS y temperaturas, mirilla, la llamada de Discord, tu mando en pantalla y música con letra.
+
+Enciende solo lo que te guste. Lo demás se queda apagado.
 
 ### [⬇ Descargar Fluira](https://github.com/apu123hospi/Fluira/raw/main/Fluira.zip)
 
 Gratis y sin instalar nada: descomprime el zip y abre `Fluira.exe`. En español y en inglés: sale en el idioma de tu Windows, y se cambia arriba
 del todo en **Aspecto**.
+
+### Muy pronto en Microsoft Store
+
+![El logo de Fluira: muy pronto en Microsoft Store](imagenes/tienda.jpg)
+
+Fluira ya está enviada a Microsoft y espera su revisión. Cuando salga, el enlace estará aquí mismo. Mientras, la tienes en el botón de arriba.
 
 [Qué hace](#qué-hace) · [Novedades](#novedades) · [Cómo funciona](#cómo-funciona) · [Seguridad](#seguridad) · [Idiomas](#idiomas)
 
@@ -42,6 +54,16 @@ Cada cosa se enciende por separado y se ve antes de ponerla. Casi todo trae dise
 - **Se mueve como la de Windows:** los iconos se encogen al pulsarlos, saltan al abrirse su ventana y se agachan al esconderla.
 - **El botón de Inicio, como quieras:** con siete dibujos, o con una imagen tuya. Y el buscador, con una lupa o con su cuadro.
 - **Los iconos de los demás programas**, dentro de la flecha o a la vista. Al pasar por una aplicación ves cómo está su ventana.
+
+### Tu Alt + Tab
+
+![Seis de los diez diseños del Alt + Tab](imagenes/alt-tab.jpg)
+
+- **Diez diseños en el sitio del de Windows:** cuadrícula, tira, carrusel, baraja, lista, solo iconos… Cambia el tamaño, los colores, cómo se marca la
+  elegida y cómo aparece, y guarda el tuyo.
+- **Ocho animaciones al pasar de una ventana a otra:** crecer, deslizar, empujar, girar como un cubo… También al pulsar en la barra de tareas de Fluira.
+- **Con el teclado o con el ratón:** Tab, las flechas o un clic para elegir, y Supr para cerrar una ventana.
+- **No estorba al jugar.** Con un juego o un vídeo a pantalla completa sale el de Windows, salvo que elijas lo contrario.
 
 ### El aspecto de Windows
 
@@ -153,7 +175,14 @@ Las fotos son de la aplicación, con datos de ejemplo. En tu equipo la letra pue
 
 ## Novedades
 
-### 3.13.2, la última
+### 3.14.0, la última
+
+- Alt + Tab a tu gusto: el de Fluira, en el sitio del de Windows, con diez diseños. Hay cuadrícula, tira, carrusel, baraja, lista y solo iconos, y puedes cambiar el tamaño, los colores y cómo aparece, y guardar el tuyo.
+- Animaciones al pasar de una ventana a otra: ocho, como crecer, deslizar, empujar o girar. También al pulsar en la barra de tareas de Fluira.
+- Con él abierto puedes elegir con Tab, con las flechas o con el ratón, y cerrar una ventana con Supr.
+- Está en la página nueva «Alt + Tab», y viene apagado. Con un juego o un vídeo a pantalla completa sigue saliendo el de Windows, y también con un programa abierto como administrador.
+
+### 3.13.2
 
 - La ventana de Fluira va más suelta: al ir de una página a otra se para bastante menos. Con el ratón sobre una opción del menú, su página ya se va preparando.
 - Al arrastrar un ajuste del reloj, de la isla o de la música con ellos puestos en el escritorio, el deslizador da menos saltos.
@@ -358,13 +387,13 @@ El resultado tiene que ser igual que el `sha256` de [version.json](version.json)
   antivirus puede avisar de eso. Al apagarlo, o al cerrar Fluira, todo queda como estaba.
 - Del mando solo lee lo que pulsas, para dibujarlo, y solo si enciendes esa parte. Si lo envías a OBS, lo enseña en una página que se abre desde tu
   propio equipo y desde ningún otro. No lo guarda.
-- No registra lo que escribes. Si pones el portapapeles en la isla, lo que copias se queda en la memoria mientras Fluira está abierta: no se guarda en el
+- No registra lo que escribes. El Alt + Tab de Fluira ve pasar las teclas para reconocer las suyas, y no apunta ninguna. Si pones el portapapeles en la isla, lo que copias se queda en la memoria mientras Fluira está abierta: no se guarda en el
   disco ni sale de tu equipo, y se salta lo de los gestores de contraseñas.
 - No guarda tus notificaciones ni las manda a ningún sitio. Solo las lee si pones esa parte en la isla y le das permiso a Windows.
 - Las mascotas no miran lo que haces. Para subirse a tus ventanas solo ven dónde está cada una, no lo que hay dentro, y para dormirse, cuánto hace que
   no tocas el ratón ni el teclado.
-- No mira tu pantalla, con dos excepciones que se quedan en tu equipo: el cristal, para curvar lo que tiene detrás (el de la barra, solo tu fondo de
-  pantalla), y el fondo animado, que la mira un instante reducida a 48 × 27 cuadros para saber si el vídeo se ve. Nada de eso se guarda ni se manda.
+- No mira tu pantalla, con tres excepciones que se quedan en tu equipo: el cristal, para curvar lo que tiene detrás (el de la barra, solo tu fondo de
+  pantalla), el Alt + Tab de Fluira, para desenfocarla mientras está abierto, y el fondo animado, que la mira un instante reducida a 48 × 27 cuadros para saber si el vídeo se ve. Nada de eso se guarda ni se manda.
 - No graba lo que suena ni escucha el micrófono. Para las olas de la barra mide cuánto suenan los graves, los medios y los agudos por tus altavoces,
   solo mientras hay una canción puesta, y no guarda nada.
 - No manda informes. Si algo no te funciona, en las páginas del fondo animado y del aspecto de Windows puedes copiar uno: lo ves tú, y no lleva

@@ -4,14 +4,25 @@
 
 [Español](README.md) · **English**
 
-**Make Windows 10 and 11 your own, without touching its files.** A dynamic island, a glass taskbar, a new look for File Explorer, Start, Search and
-notifications, pets and snow on your desktop, your videos as wallpaper, a Mac-style clock, cursors, music with lyrics, an overlay for your games
-and much more. All in one app that lives next to the clock.
+**Your Windows 10 or 11, just the way you want it, without touching its files.** Fluira brings together, in a single app that lives next to the clock, what
+usually takes a whole bunch of programs:
+
+- **A desktop that feels alive:** a dynamic island, a glass taskbar, your own Alt + Tab, pets, snow, your videos as wallpaper and a Mac-style clock.
+- **A new face for Windows:** File Explorer, Start, Search, the notifications and the cursors.
+- **For playing and listening:** an overlay with FPS and temperatures, a crosshair, your Discord call, your controller on screen and music with lyrics.
+
+Turn on only what you like. The rest stays off.
 
 ### [⬇ Download Fluira](https://github.com/apu123hospi/Fluira/raw/main/Fluira.zip)
 
 Free, with nothing to install: unzip it and open `Fluira.exe`. It starts out in the language of your Windows, and you can change it at the top of
 **Appearance**.
+
+### Coming soon to Microsoft Store
+
+![Fluira's logo: coming soon to Microsoft Store](imagenes/tienda.en.jpg)
+
+Fluira has been submitted to Microsoft and is waiting for its review. When it's out, the link will be right here. Until then, get it with the button above.
 
 [What it does](#what-it-does) · [What's new](#whats-new) · [How it works](#how-it-works) · [Security](#security) · [Languages](#languages)
 
@@ -41,6 +52,16 @@ You turn on each thing separately, and see it before you apply it. Almost everyt
 - **It moves like the Windows one:** icons shrink when you press them, hop when their window opens and duck when you hide it.
 - **The Start button, your way:** with seven drawings, or a picture of yours. And Search, as a magnifying glass or with its box.
 - **Other programs' icons**, inside the arrow or in sight. Rest the mouse on an app to see its window.
+
+### Your Alt + Tab
+
+![Six of the ten Alt + Tab designs](imagenes/alt-tab.en.jpg)
+
+- **Ten designs in place of the Windows one:** grid, strip, carousel, deck, list, just icons… Change the size, the colors, how the chosen one is marked and
+  how it appears, and save your own.
+- **Eight animations when you go from one window to another:** grow, slide, push, turn like a cube… Also when you click on Fluira's taskbar.
+- **With the keyboard or the mouse:** Tab, the arrow keys or a click to choose, and Delete to close a window.
+- **It stays out of the way when you play.** With a full-screen game or video the Windows one shows, unless you choose otherwise.
 
 ### Windows' look
 
@@ -153,7 +174,14 @@ The pictures are from the app, with sample data. The lettering may look slightly
 
 ## What's new
 
-### 3.13.2, the latest
+### 3.14.0, the latest
+
+- Alt + Tab, your way: Fluira's own in place of the Windows one, with ten designs. There is a grid, a strip, a carousel, a deck, a list and just icons, and you can change the size, the colors and how it appears, and save your own.
+- Animations when you go from one window to another: eight, such as grow, slide, push or turn. Also when you click on Fluira's taskbar.
+- While it is open you can choose with Tab, the arrow keys or the mouse, and close a window with Delete.
+- It's on the new "Alt + Tab" page, and it comes turned off. With a full-screen game or video the Windows one still shows, and also with a program opened as administrator.
+
+### 3.13.2
 
 - Fluira's window feels lighter: it freezes far less when you go from one page to another. With the mouse over a menu option, its page is already getting ready.
 - When you drag a setting of the clock, the island or the music while they are on the desktop, the slider jumps less.
@@ -334,13 +362,13 @@ The result has to match the `sha256` in [version.json](version.json), ignoring u
   Some antivirus programs may warn you about that. When you turn it off, or close Fluira, everything goes back to how it was.
 - From your controller it only reads what you press, to draw it, and only if you turn that part on. If you send it to OBS, it shows it on a page that opens
   from your own PC and nowhere else. It doesn't store it.
-- It doesn't record what you type. If you put the clipboard on the island, what you copy stays in memory while Fluira is open: it isn't saved to disk, never
+- It doesn't record what you type. Fluira's Alt + Tab sees keys go by to recognize its own, and writes none of them down. If you put the clipboard on the island, what you copy stays in memory while Fluira is open: it isn't saved to disk, never
   leaves your PC, and skips anything from password managers.
 - It doesn't store your notifications or send them anywhere. It only reads them if you put that part on the island and allow it in Windows.
 - The pets don't watch what you do. To climb onto your windows they only see where each one is, not what's inside, and to fall asleep, how long it's been
   since you touched the mouse or keyboard.
-- It doesn't look at your screen, with two exceptions that stay on your PC: glass, to bend what is behind it (on the taskbar, only your wallpaper), and
-  the live wallpaper, which looks at the screen for an instant, reduced to 48 × 27 squares, to know whether the video can be seen. None of that is
+- It doesn't look at your screen, with three exceptions that stay on your PC: glass, to bend what is behind it (on the taskbar, only your wallpaper),
+  Fluira's Alt + Tab, to blur it while it is open, and the live wallpaper, which looks at the screen for an instant, reduced to 48 × 27 squares, to know whether the video can be seen. None of that is
   stored or sent.
 - It doesn't record what is playing or listen to the microphone. For the waves on the taskbar it measures how loud the low, middle and high tones are on
   your speakers, only while there is a song on, and it stores nothing.
