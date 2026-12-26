@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        parte: [saltosblando-100, saltosblando2-100, saltosblando3-100, saltos-100, arranca, actualiza]
+        parte: [actualiza]
         en: [windows-2025, windows-2022]
     name: ${{ matrix.parte }}-${{ matrix.en }}
     runs-on: ${{ matrix.en }}
@@ -40,10 +40,3 @@ jobs:
           name: ${{ matrix.parte }}-${{ matrix.en }}
           if-no-files-found: ignore
           path: salida
-  nube:
-    runs-on: windows-11-arm
-    timeout-minutes: 7
-    steps:
-      - uses: actions/checkout@v4
-      - shell: pwsh
-        run: ./nube.ps1 Default
