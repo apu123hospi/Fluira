@@ -161,7 +161,8 @@ Las cuatro fotos grandes son de un Windows de verdad.
 - **Memoria.** Libera la RAM a mano, al llenarse o a las horas que digas.
 - **Consumo.** Cuánto ocupa la propia Fluira y qué se queda preparado, para que gaste menos sin perder ninguna función.
 - **Volumen.** El de cada programa por separado, con mezclas que los cambian todos de golpe.
-- **Pantalla.** La resolución, los hercios y la intensidad de los colores.
+- **Pantalla.** La resolución, los hercios y la intensidad de los colores. La que elijas se queda puesta, y puedes estirarla o centrarla si tu tarjeta
+  gráfica lo permite.
 - **Red.** Un test que dice si el problema es tuyo o del operador.
 - **Consejos.** Qué puedes mejorar en tu equipo. No cambia nada por su cuenta.
 
@@ -175,7 +176,17 @@ Las fotos son de la aplicación, con datos de ejemplo. En tu equipo la letra pue
 
 ## Novedades
 
-### 3.14.3, la última
+### 3.15.0, la última
+
+- Cada página está repartida en apartados con su icono: color, forma, animación, sitio… Solo se ve el que elijas, así que ya no hay una lista larguísima a la derecha.
+- La página de la barra de tareas tiene ocho apartados a lo ancho, con la vista previa siempre arriba.
+- Fluira se acuerda del apartado por el que ibas en cada página mientras está abierta.
+- La resolución que elijas se queda puesta de verdad, también al cerrar Fluira y al reiniciar. La que escribes a mano ya no vuelve a la de antes después de decir que se ve bien.
+- La resolución de un juego ya no se pierde cuando el juego toca la pantalla. Al cerrarlo vuelve la tuya, también si el ordenador se apagó a medias. Si le quitas «Volver a la normal al cerrarlo», se queda.
+- En Pantalla puedes elegir qué hacer si la resolución no llena el monitor: estirarla o centrarla. Depende de tu tarjeta gráfica.
+- Al cambiar de ventana, la que llega ya no se corre unos píxeles y vuelve a su sitio al final de la animación. En la isla, lo de dentro ya no da un saltito al terminar de abrirse.
+
+### 3.14.3
 
 - Al cerrarse, Fluira a veces terminaba con un error interno, sobre todo con «Sin la tarjeta gráfica» puesto y después de usar Alt + Tab. Ya se cierra limpia. Pasaba también al reiniciarse para actualizarse.
 
@@ -367,7 +378,7 @@ vietnamita.
 
 1. **Descárgala.** Descomprime el zip y abre `Fluira.exe`. No se instala: es un solo archivo, y puedes guardarlo donde quieras.
 2. **Elige lo que quieras usar.** Al abrirla aparece el configurador. La isla, la barra de tareas, el aspecto de Windows, las mascotas, la nieve,
-   el fondo, el overlay, los cursores y lo demás se encienden por separado, y cada cosa tiene su página con una vista previa.
+   el fondo, el overlay, los cursores y lo demás se encienden por separado, y cada cosa tiene su página, con una vista previa y sus apartados.
 3. **Se queda junto al reloj.** Al cerrar la ventana sigue en marcha. Clic izquierdo en el icono: tu conexión y tus juegos. Clic derecho:
    el menú, con **Iniciar con Windows** y **Salir**. Si no ves el icono, pulsa la flecha `^` y arrástralo a la barra.
 4. **Se actualiza desde aquí.** Fluira busca las versiones nuevas en este repositorio. En **Actualizaciones** eliges si te avisa, si se

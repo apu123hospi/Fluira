@@ -160,7 +160,8 @@ The four big pictures are from a real Windows.
 - **Memory.** Frees up RAM by hand, when it fills up or at the times you say.
 - **Memory use.** How much Fluira itself takes up and what it keeps ready, so it uses less without losing any feature.
 - **Volume.** Each program's volume separately, with mixes that change them all at once.
-- **Display.** Resolution, refresh rate and how strong the colors are.
+- **Display.** Resolution, refresh rate and how strong the colors are. The resolution you choose stays, and you can stretch or center it if your graphics
+  card allows it.
 - **Network.** A test that tells you whether the problem is yours or your provider's.
 - **Tips.** What you can improve on your PC. It doesn't change anything on its own.
 
@@ -174,7 +175,17 @@ The pictures are from the app, with sample data. The lettering may look slightly
 
 ## What's new
 
-### 3.14.3, the latest
+### 3.15.0, the latest
+
+- Each page is split into sections with their own icon: color, shape, animation, position… You only see the one you choose, so there's no longer a very long list on the right.
+- The taskbar page has eight sections across its whole width, with the preview always at the top.
+- While it's open, Fluira remembers which section you were in on each page.
+- The resolution you choose now really stays, even after closing Fluira and after restarting. One you type in no longer goes back to the previous one after you say it looks good.
+- The resolution of a game is no longer lost when the game touches the screen. When you close it yours comes back, even if the computer was turned off halfway. If you turn off "Go back to normal when it closes", it stays.
+- On the Display page you can choose what to do when the resolution doesn't fill the monitor: stretch it or center it. It depends on your graphics card.
+- When switching windows, the one arriving no longer shifts a few pixels and goes back into place at the end of the animation. In the island, what's inside no longer makes a small jump when it finishes opening.
+
+### 3.14.3
 
 - When closing, Fluira sometimes ended with an internal error, mostly with "Without the graphics card" on and after using Alt + Tab. It now closes cleanly. It also happened when restarting to update.
 
@@ -342,7 +353,7 @@ Vietnamese.
 
 1. **Download it.** Unzip it and open `Fluira.exe`. There's no installer: it's a single file, and you can keep it wherever you want.
 2. **Choose what you want to use.** The settings window opens first. The island, taskbar, Windows' look, pets, snow, wallpaper, overlay, cursors
-   and the rest are turned on separately, and each has its own page with a preview.
+   and the rest are turned on separately, and each has its own page, with a preview and its sections.
 3. **It stays next to the clock.** It keeps running when you close the window. Left-click the icon for your connection and your games. Right-click
    it for the menu, with **Start with Windows** and **Exit**. If you can't see the icon, click the `^` arrow and drag it onto the taskbar.
 4. **It updates from here.** Fluira looks for new versions in this repository. In **Updates** you choose whether it tells you, installs them on its
