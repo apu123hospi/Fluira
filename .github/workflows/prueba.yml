@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        parte: [clics-100, clics-125, clics-150, inicio-100, inicio-150, barra, escritorio]
+        parte: [clics-100, clics-125, clics-150, previa, antes, antessola]
         en: [windows-2025, windows-2022]
     name: ${{ matrix.parte }}-${{ matrix.en }}
     runs-on: ${{ matrix.en }}
