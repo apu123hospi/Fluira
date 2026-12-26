@@ -174,7 +174,14 @@ The pictures are from the app, with sample data. The lettering may look slightly
 
 ## What's new
 
-### 3.14.1, the latest
+### 3.14.2, the latest
+
+- Taskbar: the preview no longer goes away and comes back over and over while the mouse is still on the icon, and clicking the upper part of the icon always opens the window. Its shadow was taking the mouse.
+- Animations between windows: opening a minimized one shows only the animation you chose. Before, the one from Windows peeked out underneath.
+- The Fluira window feels smoother: going to a section shows its shapes right away, and the section appears on top when it is ready, with far fewer freezes. It also opens sooner.
+- Checking for updates no longer causes a stutter.
+
+### 3.14.1
 
 - When you go from one window to another from the taskbar, the screen and the bar no longer turn black for an instant: the bar and your wallpaper, animated ones included, now stay in view for the whole animation.
 - Alt + Tab and the animations run at your monitor's refresh rate, even while Fluira is busy with something else or has "Without the graphics card" turned on.

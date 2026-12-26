@@ -175,7 +175,14 @@ Las fotos son de la aplicación, con datos de ejemplo. En tu equipo la letra pue
 
 ## Novedades
 
-### 3.14.1, la última
+### 3.14.2, la última
+
+- Barra de tareas: la vista previa ya no se va y vuelve una y otra vez con el ratón quieto encima del icono, y el clic en la parte de arriba del icono abre siempre la ventana. Su sombra se quedaba con el ratón.
+- Animaciones entre ventanas: al abrir una minimizada solo se ve la animación que hayas elegido. Antes asomaba por debajo la de Windows.
+- La ventana de Fluira va más suelta: al ir a un apartado salen al momento sus formas, y el apartado aparece encima cuando está listo; la ventana se para bastante menos. También se abre antes.
+- Buscar actualizaciones ya no da un tirón.
+
+### 3.14.1
 
 - Al pasar de una ventana a otra desde la barra de tareas, la pantalla y la barra ya no se quedan en negro un instante: ahora se ven la barra y tu fondo, también si es animado, durante toda la animación.
 - Alt + Tab y las animaciones van a los hercios de tu monitor, también cuando Fluira está ocupada en otra cosa o tiene puesto «Sin la tarjeta gráfica».

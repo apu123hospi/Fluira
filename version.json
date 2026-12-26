@@ -1,20 +1,20 @@
 {
-  "version": "3.14.1",
-  "minimum": "3.14.1",
-  "file": "versiones/Fluira-3.14.1.exe",
-  "size": 6126592,
-  "sha256": "7a83219d80900962ebecf9caf70fcf45840d30d57c85f16c85ebca85c6864d84",
+  "version": "3.14.2",
+  "minimum": "3.14.2",
+  "file": "versiones/Fluira-3.14.2.exe",
+  "size": 6172160,
+  "sha256": "7a579af543f8ce525474764ddd21075f8643e9e57593329a99e0255ae9d422d1",
   "date": "2026-12-26",
   "notes": [
-    "Al pasar de una ventana a otra desde la barra de tareas, la pantalla y la barra ya no se quedan en negro un instante: ahora se ven la barra y tu fondo, también si es animado, durante toda la animación.",
-    "Alt + Tab y las animaciones van a los hercios de tu monitor, también cuando Fluira está ocupada en otra cosa o tiene puesto «Sin la tarjeta gráfica».",
-    "Las ventanas en pequeño ya no salen estiradas ni cortadas al ir pasando de una a otra. Pasaba sobre todo en Carrusel y Baraja.",
-    "Lo que escribas nada más cambiar llega a la ventana nueva, aunque la animación no haya acabado."
+    "Barra de tareas: la vista previa ya no se va y vuelve una y otra vez con el ratón quieto encima del icono, y el clic en la parte de arriba del icono abre siempre la ventana. Su sombra se quedaba con el ratón.",
+    "Animaciones entre ventanas: al abrir una minimizada solo se ve la animación que hayas elegido. Antes asomaba por debajo la de Windows.",
+    "La ventana de Fluira va más suelta: al ir a un apartado salen al momento sus formas, y el apartado aparece encima cuando está listo; la ventana se para bastante menos. También se abre antes.",
+    "Buscar actualizaciones ya no da un tirón."
   ],
   "notes_en": [
-    "When you go from one window to another from the taskbar, the screen and the bar no longer turn black for an instant: the bar and your wallpaper, animated ones included, now stay in view for the whole animation.",
-    "Alt + Tab and the animations run at your monitor's refresh rate, even while Fluira is busy with something else or has \"Without the graphics card\" turned on.",
-    "Small windows no longer come out stretched or cut off as you move from one to another. It happened mostly in Carousel and Deck.",
-    "What you type right after switching reaches the new window, even if the animation hasn't finished."
+    "Taskbar: the preview no longer goes away and comes back over and over while the mouse is still on the icon, and clicking the upper part of the icon always opens the window. Its shadow was taking the mouse.",
+    "Animations between windows: opening a minimized one shows only the animation you chose. Before, the one from Windows peeked out underneath.",
+    "The Fluira window feels smoother: going to a section shows its shapes right away, and the section appears on top when it is ready, with far fewer freezes. It also opens sooner.",
+    "Checking for updates no longer causes a stutter."
   ]
 }
