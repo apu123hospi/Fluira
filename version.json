@@ -1,20 +1,20 @@
 {
-  "version": "3.14.0",
-  "minimum": "3.14.0",
-  "file": "versiones/Fluira-3.14.0.exe",
-  "size": 6104576,
-  "sha256": "55776f78fbb4904451a33e31bf4509a745633a81f732697c59b69e52c3ff7089",
+  "version": "3.14.1",
+  "minimum": "3.14.1",
+  "file": "versiones/Fluira-3.14.1.exe",
+  "size": 6126592,
+  "sha256": "7a83219d80900962ebecf9caf70fcf45840d30d57c85f16c85ebca85c6864d84",
   "date": "2026-12-26",
   "notes": [
-    "Alt + Tab a tu gusto: el de Fluira, en el sitio del de Windows, con diez diseños. Hay cuadrícula, tira, carrusel, baraja, lista y solo iconos, y puedes cambiar el tamaño, los colores y cómo aparece, y guardar el tuyo.",
-    "Animaciones al pasar de una ventana a otra: ocho, como crecer, deslizar, empujar o girar. También al pulsar en la barra de tareas de Fluira.",
-    "Con él abierto puedes elegir con Tab, con las flechas o con el ratón, y cerrar una ventana con Supr.",
-    "Está en la página nueva «Alt + Tab», y viene apagado. Con un juego o un vídeo a pantalla completa sigue saliendo el de Windows, y también con un programa abierto como administrador."
+    "Al pasar de una ventana a otra desde la barra de tareas, la pantalla y la barra ya no se quedan en negro un instante: ahora se ven la barra y tu fondo, también si es animado, durante toda la animación.",
+    "Alt + Tab y las animaciones van a los hercios de tu monitor, también cuando Fluira está ocupada en otra cosa o tiene puesto «Sin la tarjeta gráfica».",
+    "Las ventanas en pequeño ya no salen estiradas ni cortadas al ir pasando de una a otra. Pasaba sobre todo en Carrusel y Baraja.",
+    "Lo que escribas nada más cambiar llega a la ventana nueva, aunque la animación no haya acabado."
   ],
   "notes_en": [
-    "Alt + Tab, your way: Fluira's own in place of the Windows one, with ten designs. There is a grid, a strip, a carousel, a deck, a list and just icons, and you can change the size, the colors and how it appears, and save your own.",
-    "Animations when you go from one window to another: eight, such as grow, slide, push or turn. Also when you click on Fluira's taskbar.",
-    "While it is open you can choose with Tab, the arrow keys or the mouse, and close a window with Delete.",
-    "It's on the new \"Alt + Tab\" page, and it comes turned off. With a full-screen game or video the Windows one still shows, and also with a program opened as administrator."
+    "When you go from one window to another from the taskbar, the screen and the bar no longer turn black for an instant: the bar and your wallpaper, animated ones included, now stay in view for the whole animation.",
+    "Alt + Tab and the animations run at your monitor's refresh rate, even while Fluira is busy with something else or has \"Without the graphics card\" turned on.",
+    "Small windows no longer come out stretched or cut off as you move from one to another. It happened mostly in Carousel and Deck.",
+    "What you type right after switching reaches the new window, even if the animation hasn't finished."
   ]
 }

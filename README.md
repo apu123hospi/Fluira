@@ -175,7 +175,14 @@ Las fotos son de la aplicación, con datos de ejemplo. En tu equipo la letra pue
 
 ## Novedades
 
-### 3.14.0, la última
+### 3.14.1, la última
+
+- Al pasar de una ventana a otra desde la barra de tareas, la pantalla y la barra ya no se quedan en negro un instante: ahora se ven la barra y tu fondo, también si es animado, durante toda la animación.
+- Alt + Tab y las animaciones van a los hercios de tu monitor, también cuando Fluira está ocupada en otra cosa o tiene puesto «Sin la tarjeta gráfica».
+- Las ventanas en pequeño ya no salen estiradas ni cortadas al ir pasando de una a otra. Pasaba sobre todo en Carrusel y Baraja.
+- Lo que escribas nada más cambiar llega a la ventana nueva, aunque la animación no haya acabado.
+
+### 3.14.0
 
 - Alt + Tab a tu gusto: el de Fluira, en el sitio del de Windows, con diez diseños. Hay cuadrícula, tira, carrusel, baraja, lista y solo iconos, y puedes cambiar el tamaño, los colores y cómo aparece, y guardar el tuyo.
 - Animaciones al pasar de una ventana a otra: ocho, como crecer, deslizar, empujar o girar. También al pulsar en la barra de tareas de Fluira.

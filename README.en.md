@@ -174,7 +174,14 @@ The pictures are from the app, with sample data. The lettering may look slightly
 
 ## What's new
 
-### 3.14.0, the latest
+### 3.14.1, the latest
+
+- When you go from one window to another from the taskbar, the screen and the bar no longer turn black for an instant: the bar and your wallpaper, animated ones included, now stay in view for the whole animation.
+- Alt + Tab and the animations run at your monitor's refresh rate, even while Fluira is busy with something else or has "Without the graphics card" turned on.
+- Small windows no longer come out stretched or cut off as you move from one to another. It happened mostly in Carousel and Deck.
+- What you type right after switching reaches the new window, even if the animation hasn't finished.
+
+### 3.14.0
 
 - Alt + Tab, your way: Fluira's own in place of the Windows one, with ten designs. There is a grid, a strip, a carousel, a deck, a list and just icons, and you can change the size, the colors and how it appears, and save your own.
 - Animations when you go from one window to another: eight, such as grow, slide, push or turn. Also when you click on Fluira's taskbar.
