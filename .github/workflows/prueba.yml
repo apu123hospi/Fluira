@@ -1,0 +1,29 @@
+name: Prueba en Windows
+on:
+  push:
+    branches: [prueba-windows]
+permissions:
+  contents: read
+concurrency:
+  group: tirones
+  cancel-in-progress: true
+jobs:
+  barra:
+    strategy:
+      fail-fast: false
+      matrix:
+        parte: [alternar-100, alternar-150, pasos-100, pasos-150, barra, escritorio]
+        en: [windows-2025, windows-2022]
+    name: ${{ matrix.parte }}-${{ matrix.en }}
+    runs-on: ${{ matrix.en }}
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - shell: pwsh
+        run: ./prueba.ps1 ${{ matrix.parte }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ${{ matrix.parte }}-${{ matrix.en }}
+          if-no-files-found: ignore
+          path: salida
