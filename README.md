@@ -153,7 +153,12 @@ Las fotos son de la aplicación, con datos de ejemplo. En tu equipo la letra pue
 
 ## Novedades
 
-### 3.13.0, la última
+### 3.13.1, la última
+
+- Barra de tareas: los iconos responden en todo su sitio, también entre uno y otro y en el borde de la pantalla. Ya no hace falta apuntar justo al dibujo, y el cursor es siempre la flecha.
+- La vista previa de una ventana ya no se queda detrás del menú Inicio: al pasar por el icono de una aplicación abierta, Inicio se cierra y la vista previa sale entera.
+
+### 3.13.0
 
 - Tu mando en pantalla, solo para los demás: lo ve quien mira la pantalla que compartes, y a ti no te tapa el juego. Sin OBS. Está en «Overlay», «Mando»: enciende «Que lo vean los demás, y tú no».
 - En Discord, transmite la pantalla entera para que salga. Si transmites solo el juego no se ve, y Fluira te avisa.

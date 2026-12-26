@@ -153,7 +153,12 @@ The pictures are from the app, with sample data. The lettering may look slightly
 
 ## What's new
 
-### 3.13.0, the latest
+### 3.13.1, the latest
+
+- Taskbar: icons respond across their whole space, including between one and the next and at the edge of the screen. You no longer have to aim right at the picture, and the cursor is always the arrow.
+- The preview of a window no longer stays behind the Start menu: when you hover the icon of an open app, Start closes and the whole preview shows.
+
+### 3.13.0
 
 - Your controller on screen, just for others: whoever watches the screen you share sees it, and it doesn't cover the game for you. Without OBS. It's in "Overlay", "Controller": turn on "Others see it, you don't".
 - In Discord, stream your entire screen so it shows. If you stream only the game it doesn't, and Fluira tells you.

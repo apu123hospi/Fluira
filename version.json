@@ -1,18 +1,18 @@
 {
-  "version": "3.13.0",
-  "minimum": "3.13.0",
-  "file": "versiones/Fluira-3.13.0.exe",
-  "size": 5968384,
-  "sha256": "aabeb6d01ac5f92cc68b994994fa8eb01ad7fa8f5c66a0f26b7cd2da63632bcb",
+  "version": "3.13.1",
+  "minimum": "3.13.1",
+  "file": "versiones/Fluira-3.13.1.exe",
+  "size": 5981184,
+  "sha256": "1192d00396518f13af78484abf97eee169b055931468f955b8ca8563ce3a787b",
   "date": "2026-12-26",
   "notes": [
-    "Tu mando en pantalla, solo para los demás: lo ve quien mira la pantalla que compartes, y a ti no te tapa el juego. Sin OBS. Está en «Overlay», «Mando»: enciende «Que lo vean los demás, y tú no».",
-    "En Discord, transmite la pantalla entera para que salga. Si transmites solo el juego no se ve, y Fluira te avisa.",
-    "Para comprobarlo, pulsa Windows + Impr Pant con el juego delante: en la foto sale el mando."
+    "Barra de tareas: los iconos responden en todo su sitio, también entre uno y otro y en el borde de la pantalla. Ya no hace falta apuntar justo al dibujo, y el cursor es siempre la flecha.",
+    "La vista previa de una ventana ya no se queda detrás del menú Inicio: al pasar por el icono de una aplicación abierta, Inicio se cierra y la vista previa sale entera.",
+    "Si vienes de la 3.12: además, tu mando en pantalla puede salir solo para los demás, sin OBS. Está en «Overlay», «Mando»."
   ],
   "notes_en": [
-    "Your controller on screen, just for others: whoever watches the screen you share sees it, and it doesn't cover the game for you. Without OBS. It's in \"Overlay\", \"Controller\": turn on \"Others see it, you don't\".",
-    "In Discord, stream your entire screen so it shows. If you stream only the game it doesn't, and Fluira tells you.",
-    "To check it, press Windows + Print Screen with the game in front: the controller is in the picture."
+    "Taskbar: icons respond across their whole space, including between one and the next and at the edge of the screen. You no longer have to aim right at the picture, and the cursor is always the arrow.",
+    "The preview of a window no longer stays behind the Start menu: when you hover the icon of an open app, Start closes and the whole preview shows.",
+    "If you come from 3.12: also, your controller on screen can show just for others, without OBS. It's in \"Overlay\", \"Controller\"."
   ]
 }
