@@ -7,7 +7,6 @@ function Prueba($que, [scriptblock] $como) { try { & $como; "OK $que" } catch { 
 Prueba 'nube' { Set-MpPreference -MAPSReporting Advanced -SubmitSamplesConsent NeverSend -CloudBlockLevel $Nivel -CloudExtendedTimeout 20 -ErrorAction Stop }
 Prueba 'primera vista' { Set-MpPreference -DisableBlockAtFirstSeen $false -DisableIOAVProtection $false -PUAProtection Enabled -ErrorAction Stop }
 Prueba 'en directo' { Set-MpPreference -DisableRealtimeMonitoring $false -ErrorAction Stop }
-Prueba 'comportamiento' { Set-MpPreference -DisableBehaviorMonitoring $false -ErrorAction Stop }
 Prueba 'que mire tambien en C' { Remove-MpPreference -ExclusionPath 'C:\' -ErrorAction Stop }
 Start-Sleep 10
 $e = Get-MpComputerStatus
