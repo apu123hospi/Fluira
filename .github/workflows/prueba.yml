@@ -1,0 +1,23 @@
+name: Prueba en Windows
+on:
+  push:
+    branches: [prueba-windows]
+permissions:
+  contents: read
+concurrency:
+  group: tirones
+  cancel-in-progress: true
+jobs:
+  variantes:
+    strategy:
+      fail-fast: false
+      matrix:
+        nivel: [Default, High, HighPlus, ZeroTolerance]
+        en: [windows-2025, windows-2022]
+    name: variantes-${{ matrix.nivel }}-${{ matrix.en }}
+    runs-on: ${{ matrix.en }}
+    timeout-minutes: 9
+    steps:
+      - uses: actions/checkout@v4
+      - shell: pwsh
+        run: ./variantes.ps1 ${{ matrix.nivel }}
