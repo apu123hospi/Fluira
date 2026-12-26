@@ -16,7 +16,7 @@ jobs:
         en: [windows-2025, windows-2022]
     name: variantes-${{ matrix.nivel }}-${{ matrix.en }}
     runs-on: ${{ matrix.en }}
-    timeout-minutes: 9
+    timeout-minutes: 6
     steps:
       - uses: actions/checkout@v4
       - shell: pwsh

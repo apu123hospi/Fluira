@@ -1,4 +1,4 @@
-# Que variante le da mala espina al antivirus de Windows, con la nube cada vez mas desconfiada.
+﻿# Que variante le da mala espina al antivirus de Windows, con la nube cada vez mas desconfiada.
 param([string] $Nivel = 'Default')
 $ErrorActionPreference = 'Continue'
 $mp = "$env:ProgramFiles\Windows Defender\MpCmdRun.exe"
@@ -20,14 +20,16 @@ foreach ($f in Get-ChildItem "$PSScriptRoot\variantes" | Sort-Object Name) {
   Copy-Item $f.FullName $a
   Set-Content -Path $a -Stream Zone.Identifier -Value "[ZoneTransfer]`r`nZoneId=3" -ErrorAction SilentlyContinue # Como bajada de internet.
   Start-Sleep 2
-  $texto = & $mp -Scan -ScanType 3 -File $a -DisableRemediation
-  $dice = $LASTEXITCODE
-  $nombre = ($texto | Select-String 'Threat  ') -join ' '
+  $m = Start-Process $mp -ArgumentList "-Scan -ScanType 3 -File $a -DisableRemediation" -PassThru -NoNewWindow -RedirectStandardOutput "$env:TEMP\mira.txt"
+  $null = $m.Handle
+  if ($m.WaitForExit(40000)) { $dice = $m.ExitCode } else { $dice = 'NO ACABA'; Stop-Process -Id $m.Id -Force }
+  $nombre = (Get-Content "$env:TEMP\mira.txt" | Select-String 'Threat  ') -join ' '
+  Unblock-File $a -ErrorAction SilentlyContinue # Si no, Windows pregunta antes de abrirlo, y aqui no contesta nadie.
   if ($f.Extension -eq '.exe' -and (Test-Path $a)) {
     try {
       $p = Start-Process $a -ArgumentList '--comprobar' -PassThru -ErrorAction Stop
       $null = $p.Handle
-      if ($p.WaitForExit(25000)) { $abre = "abre y sale con $($p.ExitCode)" } else { Stop-Process -Id $p.Id -Force; $abre = 'abre' }
+      if ($p.WaitForExit(12000)) { $abre = "abre y sale con $($p.ExitCode)" } else { Stop-Process -Id $p.Id -Force; $abre = 'abre' }
     } catch { $abre = "NO ABRE: $($_.Exception.Message)" }
   }
   "MIRA $Nivel | $($f.Name) | $dice $nombre | $abre | sigue $(Test-Path $a)"
