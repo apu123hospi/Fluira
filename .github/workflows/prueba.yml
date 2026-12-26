@@ -12,15 +12,15 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        parte: [es1, es2, en1, en2]
-        en: [windows-2025]
+        parte: [nube, actualiza]
+        en: [windows-2025, windows-2022]
     name: ${{ matrix.parte }}-${{ matrix.en }}
     runs-on: ${{ matrix.en }}
     timeout-minutes: 9
     steps:
       - uses: actions/checkout@v4
       - shell: pwsh
-        run: ./orden.ps1 ${{ matrix.parte }}
+        run: if ('${{ matrix.parte }}' -eq 'nube') { ./nube.ps1 Default 'n-*' } else { ./efectos.ps1; ./arranque.ps1 vieja/Fluira.exe -Nueva nueva/Fluira.exe }
       - uses: actions/upload-artifact@v4
         if: always()
         with:
