@@ -8,33 +8,26 @@ concurrency:
   group: tirones
   cancel-in-progress: true
 jobs:
-  tirones:
+  todo:
     strategy:
       fail-fast: false
       matrix:
         en: [windows-2025, windows-2022]
-        que: [abrir, mover]
-        cual: [antes, pruebas]
-    name: ${{ matrix.que }}-${{ matrix.cual }}-${{ matrix.en }}
+        que: [arranca, actualiza, inicio-100, barra, escritorio, ventana, clics-100]
+    name: ${{ matrix.que }}-${{ matrix.en }}
     runs-on: ${{ matrix.en }}
-    timeout-minutes: 12
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - shell: pwsh
+      - if: matrix.que == 'arranca' || matrix.que == 'actualiza'
+        shell: pwsh
         run: ./efectos.ps1
-      - shell: pwsh
-        env:
-          TIRONES: todo ${{ matrix.que }}
-          IDIOMA: Spanish
-        run: |
-          Set-Location ${{ matrix.cual }}
-          $veces = if ('${{ matrix.que }}' -eq 'abrir') { 1, 2 } else { 1 }
-          foreach ($vez in $veces) {
-            $env:SCREENSHOTS = "$env:GITHUB_WORKSPACE\medidas$vez"
-            $p = Start-Process ./xunit.console.exe -ArgumentList 'Fluira.Tests.dll','-nologo','-parallel','none','-method','Fluira.Tests.StallTests.Where_the_window_stutters' -PassThru -NoNewWindow
-            $null = $p.WaitForExit(240000)
-            if (-not $p.HasExited) { 'NO HA TERMINADO'; Stop-Process $p }
-            Get-Content "$env:SCREENSHOTS\tirones.txt" -Encoding UTF8 | ForEach-Object { "M$vez> $_" }
-            Get-ChildItem "$env:LOCALAPPDATA\Fluira\Arranque" -ErrorAction Ignore | ForEach-Object { "A$vez> $($_.Name) $($_.Length)" }
-          }
-          Get-Content "$env:LOCALAPPDATA\Fluira\error.log" -ErrorAction Ignore
+      - if: matrix.que == 'arranca'
+        shell: pwsh
+        run: ./arranque.ps1 nueva/Fluira.exe
+      - if: matrix.que == 'actualiza'
+        shell: pwsh
+        run: ./arranque.ps1 vieja/Fluira.exe -Nueva nueva/Fluira.exe
+      - if: matrix.que != 'arranca' && matrix.que != 'actualiza'
+        shell: pwsh
+        run: ./prueba.ps1 ${{ matrix.que }}
