@@ -1,0 +1,35 @@
+name: Prueba en Windows
+on:
+  push:
+    branches: [prueba-windows]
+permissions:
+  contents: read
+concurrency:
+  group: tirones
+  cancel-in-progress: true
+jobs:
+  tirones:
+    strategy:
+      fail-fast: false
+      matrix:
+        en: [windows-2025, windows-2022]
+        que: [nada, todo]
+    name: ${{ matrix.que }}-${{ matrix.en }}
+    runs-on: ${{ matrix.en }}
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - shell: pwsh
+        run: ./efectos.ps1
+      - shell: pwsh
+        env:
+          TIRONES: ${{ matrix.que }}
+          SCREENSHOTS: ${{ github.workspace }}\medidas
+          IDIOMA: Spanish
+        run: |
+          Set-Location pruebas
+          $p = Start-Process ./xunit.console.exe -ArgumentList 'Fluira.Tests.dll','-nologo','-parallel','none','-method','Fluira.Tests.StallTests.Where_the_window_stutters' -PassThru -NoNewWindow
+          $null = $p.WaitForExit(420000)
+          if (-not $p.HasExited) { 'NO HA TERMINADO'; Stop-Process $p }
+          Get-Content ..\medidas\tirones.txt -Encoding UTF8 | ForEach-Object { "M> $_" }
+          Get-Content "$env:LOCALAPPDATA\Fluira\error.log" -ErrorAction Ignore
