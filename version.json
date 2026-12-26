@@ -1,20 +1,14 @@
 {
-  "version": "3.14.2",
-  "minimum": "3.14.2",
-  "file": "versiones/Fluira-3.14.2.exe",
+  "version": "3.14.3",
+  "minimum": "3.14.3",
+  "file": "versiones/Fluira-3.14.3.exe",
   "size": 6172160,
-  "sha256": "7a579af543f8ce525474764ddd21075f8643e9e57593329a99e0255ae9d422d1",
+  "sha256": "d5d031d9e0aba17b550769bf0a41ca847ebfa1a441ac72d4870c305904fb51de",
   "date": "2026-12-26",
   "notes": [
-    "Barra de tareas: la vista previa ya no se va y vuelve una y otra vez con el ratón quieto encima del icono, y el clic en la parte de arriba del icono abre siempre la ventana. Su sombra se quedaba con el ratón.",
-    "Animaciones entre ventanas: al abrir una minimizada solo se ve la animación que hayas elegido. Antes asomaba por debajo la de Windows.",
-    "La ventana de Fluira va más suelta: al ir a un apartado salen al momento sus formas, y el apartado aparece encima cuando está listo; la ventana se para bastante menos. También se abre antes.",
-    "Buscar actualizaciones ya no da un tirón."
+    "Al cerrarse, Fluira a veces terminaba con un error interno, sobre todo con «Sin la tarjeta gráfica» puesto y después de usar Alt + Tab. Ya se cierra limpia. Pasaba también al reiniciarse para actualizarse."
   ],
   "notes_en": [
-    "Taskbar: the preview no longer goes away and comes back over and over while the mouse is still on the icon, and clicking the upper part of the icon always opens the window. Its shadow was taking the mouse.",
-    "Animations between windows: opening a minimized one shows only the animation you chose. Before, the one from Windows peeked out underneath.",
-    "The Fluira window feels smoother: going to a section shows its shapes right away, and the section appears on top when it is ready, with far fewer freezes. It also opens sooner.",
-    "Checking for updates no longer causes a stutter."
+    "When closing, Fluira sometimes ended with an internal error, mostly with \"Without the graphics card\" on and after using Alt + Tab. It now closes cleanly. It also happened when restarting to update."
   ]
 }

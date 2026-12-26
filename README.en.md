@@ -174,7 +174,11 @@ The pictures are from the app, with sample data. The lettering may look slightly
 
 ## What's new
 
-### 3.14.2, the latest
+### 3.14.3, the latest
+
+- When closing, Fluira sometimes ended with an internal error, mostly with "Without the graphics card" on and after using Alt + Tab. It now closes cleanly. It also happened when restarting to update.
+
+### 3.14.2
 
 - Taskbar: the preview no longer goes away and comes back over and over while the mouse is still on the icon, and clicking the upper part of the icon always opens the window. Its shadow was taking the mouse.
 - Animations between windows: opening a minimized one shows only the animation you chose. Before, the one from Windows peeked out underneath.

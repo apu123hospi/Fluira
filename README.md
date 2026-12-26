@@ -175,7 +175,11 @@ Las fotos son de la aplicación, con datos de ejemplo. En tu equipo la letra pue
 
 ## Novedades
 
-### 3.14.2, la última
+### 3.14.3, la última
+
+- Al cerrarse, Fluira a veces terminaba con un error interno, sobre todo con «Sin la tarjeta gráfica» puesto y después de usar Alt + Tab. Ya se cierra limpia. Pasaba también al reiniciarse para actualizarse.
+
+### 3.14.2
 
 - Barra de tareas: la vista previa ya no se va y vuelve una y otra vez con el ratón quieto encima del icono, y el clic en la parte de arriba del icono abre siempre la ventana. Su sombra se quedaba con el ratón.
 - Animaciones entre ventanas: al abrir una minimizada solo se ve la animación que hayas elegido. Antes asomaba por debajo la de Windows.
