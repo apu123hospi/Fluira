@@ -153,7 +153,14 @@ The pictures are from the app, with sample data. The lettering may look slightly
 
 ## What's new
 
-### 3.13.1, the latest
+### 3.13.2, the latest
+
+- Fluira's window feels lighter: it freezes far less when you go from one page to another. With the mouse over a menu option, its page is already getting ready.
+- When you drag a setting of the clock, the island or the music while they are on the desktop, the slider jumps less.
+- The first time you open it, it will still be a bit slower: Fluira notes down what it needs and has it ready from then on.
+- Five pages now stay ready instead of two, which is about 20 MB more while the window is open. If you'd rather save memory, choose "None" in "Memory use".
+
+### 3.13.1
 
 - Taskbar: icons respond across their whole space, including between one and the next and at the edge of the screen. You no longer have to aim right at the picture, and the cursor is always the arrow.
 - The preview of a window no longer stays behind the Start menu: when you hover the icon of an open app, Start closes and the whole preview shows.
@@ -347,6 +354,7 @@ The result has to match the `sha256` in [version.json](version.json), ignoring u
 - Your settings, games, pets, history and calendar notes stay on your PC, in `%LOCALAPPDATA%\Fluira`. For your videos and the files you
   leave on the island it only remembers where they are: it doesn't copy or move them.
 - If you connect Discord, which is optional, its permission is stored there, encrypted by Windows.
+- It also stores a list of the parts of Fluira itself that are used when you open it, so it runs smoother next time. It says nothing about you.
 - In Windows it only changes what you ask it to, such as starting with Windows, the cursors, the resolution, the color, the volume or its look. With its
   taskbar on, the search box on the Windows one also stays as an icon, and goes back to how you had it when you turn it off.
 - To show the icons next to the clock, it receives those programs' notices and looks at the ones Windows remembers. It stores nothing of that.

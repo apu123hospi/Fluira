@@ -153,7 +153,14 @@ Las fotos son de la aplicación, con datos de ejemplo. En tu equipo la letra pue
 
 ## Novedades
 
-### 3.13.1, la última
+### 3.13.2, la última
+
+- La ventana de Fluira va más suelta: al ir de una página a otra se para bastante menos. Con el ratón sobre una opción del menú, su página ya se va preparando.
+- Al arrastrar un ajuste del reloj, de la isla o de la música con ellos puestos en el escritorio, el deslizador da menos saltos.
+- La primera vez que la abras aún irá algo más lenta: Fluira apunta lo que necesita y desde la siguiente lo tiene listo.
+- Ahora se quedan preparadas cinco páginas en vez de dos, que son unos 20 MB más con la ventana abierta. Si prefieres ahorrar memoria, elige «Ninguna» en «Consumo».
+
+### 3.13.1
 
 - Barra de tareas: los iconos responden en todo su sitio, también entre uno y otro y en el borde de la pantalla. Ya no hace falta apuntar justo al dibujo, y el cursor es siempre la flecha.
 - La vista previa de una ventana ya no se queda detrás del menú Inicio: al pasar por el icono de una aplicación abierta, Inicio se cierra y la vista previa sale entera.
@@ -370,6 +377,7 @@ El resultado tiene que ser igual que el `sha256` de [version.json](version.json)
 - Tus ajustes, tus juegos, tus mascotas, el historial y las notas del calendario se quedan en tu equipo, en `%LOCALAPPDATA%\Fluira`.
   De tus vídeos y de los archivos que dejas en la isla solo recuerda dónde están: no los copia ni los mueve.
 - Si conectas Discord, que es opcional, su permiso se guarda ahí cifrado por Windows.
+- Guarda también una lista de las piezas de la propia Fluira que se usan al abrirla, para que la próxima vez vaya más suelta. No dice nada de ti.
 - En Windows solo cambia lo que tú le pides, como el inicio automático, los cursores, la resolución, el color, el volumen o el aspecto. Con su barra de
   tareas puesta, además, el cuadro de búsqueda de la de Windows se queda en un icono, y vuelve como lo tenías al quitarla.
 - Para enseñar los iconos de junto al reloj, recibe los avisos de esos programas y mira los que Windows recuerda. De eso no guarda nada.

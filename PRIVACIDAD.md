@@ -13,6 +13,7 @@ datos personales, no los vende y no los comparte.
   Microsoft Store, en la carpeta que Windows le da, que se borra al desinstalarla.
 - De tus vídeos y de los archivos que dejas en la isla, solo dónde están.
 - Si conectas Discord, el permiso que le das, cifrado por Windows.
+- Una lista de las piezas de la propia Fluira que se usan al abrirla, para que la próxima vez vaya más suelta. No dice nada de ti.
 
 ## Lo que mira para funcionar, sin guardarlo ni mandarlo
 
@@ -64,6 +65,7 @@ collect personal data, sell it or share it.
   the folder Windows gives it, which is deleted when you uninstall it.
 - For your videos and the files you leave in the island, only where they are.
 - If you connect Discord, the permission you grant, encrypted by Windows.
+- A list of the parts of Fluira itself that are used when you open it, so it runs smoother next time. It says nothing about you.
 
 ## What it looks at to work, without keeping or sending it
 
