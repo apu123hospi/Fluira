@@ -12,11 +12,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        parte: [pantalla, a, b, c, d]
+        parte: [ahora, antes, isla]
         en: [windows-2025]
-        include:
-          - { parte: pantalla, en: windows-2022 }
-          - { parte: b, en: windows-2022 }
     name: ${{ matrix.parte }}-${{ matrix.en }}
     runs-on: ${{ matrix.en }}
     timeout-minutes: 9

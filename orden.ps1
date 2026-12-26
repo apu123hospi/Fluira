@@ -3,11 +3,8 @@
 $aqui = $PSScriptRoot; $salida = "$aqui\salida"; New-Item -ItemType Directory -Force $salida | Out-Null
 $env:SCREENSHOTS = $salida; $env:IDIOMA = 'Spanish'
 Set-Location "$aqui\pruebas"
-$g = 'Fluira.Tests.ScreenshotTests.Every_part_of_a_page_renders'
-$que = switch ($Parte) {
-  'pantalla' { '-class Fluira.Tests.DisplayTests -method Fluira.Tests.HardwareTests.Launching_a_game_changes_the_screen_and_closing_it_restores_it' }
-  'a' { "-method $g" } 'b' { "-method ${g}_in_the_second_group" } 'c' { "-method ${g}_in_the_third_group" } 'd' { "-method ${g}_in_the_fourth_group" }
-}
+if ($Parte -eq 'antes') { Copy-Item "$aqui\antes\*" "$aqui\pruebas" -Force }
+$que = if ($Parte -eq 'isla') { '-method Fluira.Tests.SwitcherScreenTests.The_island_comes_to_rest_without_a_jump' } else { '-method Fluira.Tests.SwitcherScreenTests.A_window_arrives_where_it_stays' }
 "RESULTADO $Parte"
 $p = Start-Process .\xunit.console.exe -ArgumentList "Fluira.Tests.dll -parallel none -nologo -xml $salida\r.xml $que" -PassThru -NoNewWindow -RedirectStandardOutput "$env:TEMP\dice.txt"
 $null = $p.Handle; if (-not $p.WaitForExit(400000)) { 'PARADO'; Stop-Process -Id $p.Id -Force }
