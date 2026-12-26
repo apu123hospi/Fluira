@@ -23,6 +23,12 @@ if ($que -like '*fondo') {
   Start-Sleep 4
   Get-Content "$salida\fondo.txt" | Out-Host
 }
+if ($que -in 'salir', 'salirvieja') {
+  if ($que -eq 'salirvieja') { Copy-Item "$aqui\vieja\Fluira.exe" "$aqui\pruebas\Fluira.exe" -Force }
+  $env:TIRONES = 'todo salir'; Set-Location "$aqui\pruebas"
+  1..14 | ForEach-Object { $todo = & .\xunit.console.exe Fluira.Tests.dll -parallel none -nologo -method Fluira.Tests.StallTests.Where_the_window_stutters 2>&1; "RESULTADO $_ sale con $LASTEXITCODE $(($todo | Select-String 'Unhandled|at MS') -join ' ')" }
+  exit 0
+}
 $barra = 'Fluira.Tests.BarWindowsTests'; $zonas = 'Fluira.Tests.BarZoneTests'; $todo = 'Fluira.Tests.DesktopTests'
 $cuales = switch ($que) {
   'clics' { "$zonas.Every_button_answers_in_its_whole_place"; 'a_full_bar', 'a_dock', 'a_floating_bar', 'islands', 'pills' | ForEach-Object { "$zonas.Clicks_count_up_to_the_edges_of_$_" } }
