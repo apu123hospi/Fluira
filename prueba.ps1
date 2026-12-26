@@ -34,12 +34,21 @@ if ($que -like 'saltos*' -or $que -like 'salir*') {
     New-ItemProperty $ifeo GlobalFlag -Value 0x02000000 -PropertyType DWord -Force | Out-Null; New-ItemProperty $ifeo PageHeapFlags -Value 3 -PropertyType DWord -Force | Out-Null
   }
   Set-Location "$aqui\pruebas"
-  $veces = if ($que -like 'salir*') { 4 } else { 2 }
-  1..$veces | ForEach-Object {
-    $todo = & .\xunit.console.exe Fluira.Tests.dll -parallel none -nologo -method Fluira.Tests.StallTests.Where_the_window_stutters 2>&1; "RESULTADO $_ sale con $LASTEXITCODE"
-    $todo | Select-String 'Unhandled|^\s+at ' | Select-Object -First 14 | ForEach-Object { "  $_" }
+  $registros = { Get-ChildItem $env:LOCALAPPDATA, $env:TEMP, $aqui -Recurse -Filter error.log -ErrorAction Ignore | ForEach-Object { "== $($_.FullName)"; Get-Content $_.FullName -Encoding UTF8 -TotalCount 70; Remove-Item $_.FullName } }
+  $cdb = 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\cdb.exe'
+  1..3 | ForEach-Object {
+    $p = Start-Process .\xunit.console.exe -ArgumentList 'Fluira.Tests.dll -parallel none -nologo -method Fluira.Tests.StallTests.Where_the_window_stutters' -PassThru -NoNewWindow -RedirectStandardOutput "$env:TEMP\dice.txt" -RedirectStandardError "$env:TEMP\dice2.txt"
+    $null = $p.Handle
+    if ($p.WaitForExit(115000)) { "RESULTADO $_ sale con $($p.ExitCode)" }
+    else {
+      "RESULTADO $_ PARADO"
+      if (Test-Path $cdb) { & $cdb -p $p.Id -pv -c '.loadby sos clr; ~*e !clrstack; q' 2>&1 | Select-Object -First 200 }
+      Stop-Process -Id $p.Id -Force
+    }
+    Get-Content "$env:TEMP\dice.txt", "$env:TEMP\dice2.txt" -ErrorAction Ignore | Select-Object -Last 16 | ForEach-Object { "  $_" }
     Get-Content "$salida\tirones.txt" -ErrorAction Ignore | Select-Object -Last 3 | ForEach-Object { "  $_" }
     Remove-Item "$salida\tirones.txt" -ErrorAction Ignore
+    & $registros
   }
   Get-ChildItem $env:LOCALAPPDATA -Recurse -Filter error.log -ErrorAction Ignore | ForEach-Object { "== $_"; Get-Content $_.FullName -TotalCount 60 }
   $cdb = Get-ChildItem 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\cdb.exe' -ErrorAction Ignore

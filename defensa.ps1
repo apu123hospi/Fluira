@@ -1,30 +1,19 @@
-﻿# Pasa el antivirus de Windows, puesto como en un equipo normal, a la versión anterior y a la publicada, y actualiza de una a otra.
+﻿# Pasa el antivirus de Windows a la versión anterior y a la publicada.
 $ErrorActionPreference = 'Continue'
 $mp = "$env:ProgramFiles\Windows Defender\MpCmdRun.exe"
-$p = Get-MpPreference
-"exclusiones de este equipo: $($p.ExclusionPath -join ' ')"
-foreach ($x in $p.ExclusionPath) { Remove-MpPreference -ExclusionPath $x }
-Set-MpPreference -DisableRealtimeMonitoring $false -DisableBehaviorMonitoring $false -DisableIOAVProtection $false -DisableScriptScanning $false -MAPSReporting Advanced -SubmitSamplesConsent NeverSend -PUAProtection Enabled -DisableBlockAtFirstSeen $false
-Start-Sleep 10
-foreach ($i in 1..4) { try { Update-MpSignature -ErrorAction Stop; "definiciones al día"; break } catch { "definiciones: $_"; Start-Sleep 15 } }
-$e = Get-MpComputerStatus
-"antivirus $($e.AntivirusEnabled), en directo $($e.RealTimeProtectionEnabled), comportamiento $($e.BehaviorMonitorEnabled), definiciones $($e.AntivirusSignatureVersion) de $($e.AntivirusSignatureLastUpdated)"
-& $mp -ValidateMapsConnection
-$sitio = "$env:USERPROFILE\Downloads\Fluira"; New-Item -ItemType Directory -Force $sitio | Out-Null
-$raw = 'https://raw.githubusercontent.com/apu123hospi/Fluira/main'
-Invoke-WebRequest "$raw/versiones/Fluira-3.14.2.exe" -OutFile "$sitio\publicada.exe"
-Invoke-WebRequest "$raw/Fluira.zip" -OutFile "$sitio\Fluira.zip"
-Copy-Item vieja\Fluira.exe "$sitio\anterior.exe"
-Start-Sleep 5
-foreach ($f in 'anterior.exe', 'publicada.exe', 'Fluira.zip') {
-  "== $f existe $(Test-Path "$sitio\$f") $((Get-FileHash "$sitio\$f" -ErrorAction SilentlyContinue).Hash)"
-  & $mp -Scan -ScanType 3 -File "$sitio\$f" -DisableRemediation; "RESULTADO $f sale con $LASTEXITCODE (0 limpio, 2 amenaza)"
+function Corre($nombre, $con, $segundos) {
+  $p = Start-Process $mp -ArgumentList $con -PassThru -NoNewWindow -RedirectStandardOutput "$env:TEMP\mp.txt"; $null = $p.Handle
+  if ($p.WaitForExit($segundos * 1000)) { "RESULTADO $nombre sale con $($p.ExitCode)" } else { "RESULTADO $nombre NO ACABA"; Stop-Process -Id $p.Id -Force }
+  Get-Content "$env:TEMP\mp.txt" | Select-Object -Last 14 | ForEach-Object { "  $_" }
 }
-"== actualizar con el antivirus en marcha"
-try { ./arranque.ps1 vieja/Fluira.exe -Nueva nueva/Fluira.exe } catch { "FALLO $_" }
-Start-Sleep 20
-"== lo que ha detectado"
-Get-MpThreatDetection | Format-List ThreatID, ProcessName, Resources, InitialDetectionTime, ActionSuccess
-Get-MpThreat | Format-List ThreatName, SeverityID, Resources
-Get-WinEvent -FilterHashtable @{ LogName = 'Microsoft-Windows-Windows Defender/Operational'; Id = 1006,1007,1015,1116,1117,1121,1123,1127 } -ErrorAction SilentlyContinue | Select-Object -First 10 | Format-List TimeCreated, Id, Message
-"FIN"; exit 0
+Get-Date
+Corre 'definiciones' '-SignatureUpdate -MMPC' 150
+Get-MpComputerStatus | Format-List AMRunningMode, AntivirusEnabled, RealTimeProtectionEnabled, AntivirusSignatureVersion, AntivirusSignatureLastUpdated
+$sitio = "$env:TEMP\mirar"; New-Item -ItemType Directory -Force $sitio | Out-Null
+Copy-Item vieja\Fluira.exe "$sitio\anterior.exe"; Copy-Item nueva\Fluira.exe "$sitio\publicada.exe"
+Set-Content "$sitio\eicar.txt" ('X5O!P%@AP[4\PZX54(P^)7CC)7}$' + 'EICAR-STANDARD-ANTIVIRUS-TEST-FILE!$H+H*') -NoNewline # La muestra de siempre para saber si el antivirus mira de verdad. No hace nada.
+Corre 'eicar (tiene que avisar)' "-Scan -ScanType 3 -File $sitio\eicar.txt -DisableRemediation" 60
+Corre 'anterior' "-Scan -ScanType 3 -File $sitio\anterior.exe -DisableRemediation" 90
+Corre 'publicada' "-Scan -ScanType 3 -File $sitio\publicada.exe -DisableRemediation" 90
+Get-Date
+exit 0
