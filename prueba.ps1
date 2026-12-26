@@ -23,10 +23,32 @@ if ($que -like '*fondo') {
   Start-Sleep 4
   Get-Content "$salida\fondo.txt" | Out-Host
 }
-if ($que -in 'salir', 'salirvieja') {
-  if ($que -eq 'salirvieja') { Copy-Item "$aqui\vieja\Fluira.exe" "$aqui\pruebas\Fluira.exe" -Force }
-  $env:TIRONES = 'todo salir'; Set-Location "$aqui\pruebas"
-  1..14 | ForEach-Object { $todo = & .\xunit.console.exe Fluira.Tests.dll -parallel none -nologo -method Fluira.Tests.StallTests.Where_the_window_stutters 2>&1; "RESULTADO $_ sale con $LASTEXITCODE $(($todo | Select-String 'Unhandled|at MS') -join ' ')" }
+if ($que -like 'saltos*' -or $que -like 'salir*') {
+  if ($que -like '*vieja') { Copy-Item "$aqui\vieja\Fluira.exe" "$aqui\pruebas\Fluira.exe" -Force }
+  $env:TIRONES = if ($que -like 'salir*') { 'todo salir' } elseif ($que -like '*blando*') { 'todo sin tarjeta alternar' } else { 'todo alternar' }
+  $volcados = "$env:TEMP\volcados"; New-Item -ItemType Directory -Force $volcados | Out-Null
+  $wer = 'HKLM:\SOFTWARE\Microsoft\Windows\Windows Error Reporting\LocalDumps'; New-Item -Force $wer | Out-Null
+  New-ItemProperty $wer DumpFolder -Value $volcados -PropertyType ExpandString -Force | Out-Null; New-ItemProperty $wer DumpType -Value 2 -PropertyType DWord -Force | Out-Null
+  if ($que -like '*pila*') { # Cada trozo de memoria, con guarda: lo que se salga falla en el acto, y no después.
+    $ifeo = 'HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Image File Execution Options\xunit.console.exe'; New-Item -Force $ifeo | Out-Null
+    New-ItemProperty $ifeo GlobalFlag -Value 0x02000000 -PropertyType DWord -Force | Out-Null; New-ItemProperty $ifeo PageHeapFlags -Value 3 -PropertyType DWord -Force | Out-Null
+  }
+  Set-Location "$aqui\pruebas"
+  $veces = if ($que -like 'salir*') { 4 } else { 2 }
+  1..$veces | ForEach-Object {
+    $todo = & .\xunit.console.exe Fluira.Tests.dll -parallel none -nologo -method Fluira.Tests.StallTests.Where_the_window_stutters 2>&1; "RESULTADO $_ sale con $LASTEXITCODE"
+    $todo | Select-String 'Unhandled|^\s+at ' | Select-Object -First 14 | ForEach-Object { "  $_" }
+    Get-Content "$salida\tirones.txt" -ErrorAction Ignore | Select-Object -Last 3 | ForEach-Object { "  $_" }
+    Remove-Item "$salida\tirones.txt" -ErrorAction Ignore
+  }
+  Get-ChildItem $env:LOCALAPPDATA -Recurse -Filter error.log -ErrorAction Ignore | ForEach-Object { "== $_"; Get-Content $_.FullName -TotalCount 60 }
+  $cdb = Get-ChildItem 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\cdb.exe' -ErrorAction Ignore
+  "depurador: $cdb; volcados: $((Get-ChildItem $volcados).Name -join ' ')"
+  if ($cdb) { Get-ChildItem $volcados | Select-Object -First 2 | ForEach-Object {
+    "== volcado $($_.Name)"
+    $loc = '.loadby sos clr; .lastevent; .ecxr; k 40; !pe; !clrstack; ~*k 12; q'
+    & $cdb -z $_.FullName -y 'srv*C:\simbolos*https://msdl.microsoft.com/download/symbols' -c $loc 2>&1 | Select-Object -First 260
+  } }
   exit 0
 }
 $barra = 'Fluira.Tests.BarWindowsTests'; $zonas = 'Fluira.Tests.BarZoneTests'; $todo = 'Fluira.Tests.DesktopTests'

@@ -1,11 +1,12 @@
-# Pasa el antivirus de Windows, puesto como en un equipo normal, a la versión anterior y a la publicada, y actualiza de una a otra.
+﻿# Pasa el antivirus de Windows, puesto como en un equipo normal, a la versión anterior y a la publicada, y actualiza de una a otra.
 $ErrorActionPreference = 'Continue'
 $mp = "$env:ProgramFiles\Windows Defender\MpCmdRun.exe"
 $p = Get-MpPreference
 "exclusiones de este equipo: $($p.ExclusionPath -join ' ')"
 foreach ($x in $p.ExclusionPath) { Remove-MpPreference -ExclusionPath $x }
 Set-MpPreference -DisableRealtimeMonitoring $false -DisableBehaviorMonitoring $false -DisableIOAVProtection $false -DisableScriptScanning $false -MAPSReporting Advanced -SubmitSamplesConsent NeverSend -PUAProtection Enabled -DisableBlockAtFirstSeen $false
-Update-MpSignature
+Start-Sleep 10
+foreach ($i in 1..4) { try { Update-MpSignature -ErrorAction Stop; "definiciones al día"; break } catch { "definiciones: $_"; Start-Sleep 15 } }
 $e = Get-MpComputerStatus
 "antivirus $($e.AntivirusEnabled), en directo $($e.RealTimeProtectionEnabled), comportamiento $($e.BehaviorMonitorEnabled), definiciones $($e.AntivirusSignatureVersion) de $($e.AntivirusSignatureLastUpdated)"
 & $mp -ValidateMapsConnection
