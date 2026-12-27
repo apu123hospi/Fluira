@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        parte: [pantalla, max]
+        parte: [pantalla, max, todas, ventana]
         en: [windows-2025]
         include:
           - { parte: pantalla, en: windows-2022 }
