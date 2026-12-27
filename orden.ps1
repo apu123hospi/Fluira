@@ -31,6 +31,7 @@ switch -Wildcard ($Parte) {
   'paneles' { $a = "-class $N.BarPagesTests -class $N.GlassCanvasTests -class $N.GlassTests" }
   'barra*'  { $a = "-class $N.BarWindowsTests" }
   'isla*' { $a = '-method Fluira.Tests.DesktopTests.The_island_opens_under_the_mouse_and_does_not_get_in_the_way'; $veces = 3 }
+  'concierto*' { $a = "-class $N.ConcertTests" }
   'menus*' { $a = "-class $N.MenusTests -class $N.MenuDrawingTests -class $N.BarPagesTests" }
   'claras' { $a = "-class $N.ClearWindowTests" }
   'letra-hz*' { $a = "-method $N.SpeedTests.Lyrics_on_the_screen_move_with_the_monitor" }
