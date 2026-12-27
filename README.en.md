@@ -175,7 +175,13 @@ The pictures are from the app, with sample data. The lettering may look slightly
 
 ## What's new
 
-### 3.15.0, the latest
+### 3.16.0, the latest
+
+- For each game with its own resolution you choose when the normal one comes back: when it closes, so you can Alt + Tab without waiting for the screen to change, also each time you leave it, or never.
+- The weather in the island now comes from the Norwegian Meteorological Institute. Your city is searched inside Fluira, so the name you type no longer leaves your computer.
+- The Alt + Tab design thumbnails show what each one looks like again.
+
+### 3.15.0
 
 - Each page is split into sections with their own icon: color, shape, animation, position… You only see the one you choose, so there's no longer a very long list on the right.
 - The taskbar page has eight sections across its whole width, with the preview always at the top.
@@ -424,7 +430,7 @@ The result has to match the `sha256` in [version.json](version.json), ignoring u
 | Measuring ping | Cloudflare (`1.1.1.1`) | Nothing of yours |
 | Running a network test | Cloudflare or LibreSpeed servers | Filler data, to measure the speed |
 | If you turn on lyrics | [LRCLIB](https://lrclib.net) | The song's title, artist, album and length |
-| If you choose a city for the weather | [Open-Meteo](https://open-meteo.com) | The name you search for and the rough coordinates of that city. It doesn't use your location |
+| If you pick a city to see the weather | The [Norwegian Meteorological Institute](https://docs.api.met.no/doc/TermsOfService) | The approximate coordinates of that city. The name you search for never leaves your PC. It doesn't use your location |
 | If you connect Discord | Discord | The permission you give it, and what you press: mute, camera, going live, hanging up, someone's volume or your voice settings. For the camera and going live it asks for another permission the first time |
 
 As with any connection, those services see your IP address. [PRIVACIDAD.md](PRIVACIDAD.md#privacy-in-fluira) has everything it looks at, stores and sends.

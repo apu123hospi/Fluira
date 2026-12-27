@@ -1,26 +1,18 @@
 {
-  "version": "3.15.0",
-  "minimum": "3.15.0",
-  "file": "versiones/Fluira-3.15.0.exe",
-  "size": 6188544,
-  "sha256": "78df6c2918a5b3d3c7238dd9f3d7f7008452e4b6f64e05891dcce060a4818ca5",
+  "version": "3.16.0",
+  "minimum": "3.16.0",
+  "file": "versiones/Fluira-3.16.0.exe",
+  "size": 7597056,
+  "sha256": "8767cc567211abb87580f5a804c16d4ced65f009d8f468574bffcbde408193d9",
   "date": "2026-12-27",
   "notes": [
-    "Cada página está repartida en apartados con su icono: color, forma, animación, sitio… Solo se ve el que elijas, así que ya no hay una lista larguísima a la derecha.",
-    "La página de la barra de tareas tiene ocho apartados a lo ancho, con la vista previa siempre arriba.",
-    "Fluira se acuerda del apartado por el que ibas en cada página mientras está abierta.",
-    "La resolución que elijas se queda puesta de verdad, también al cerrar Fluira y al reiniciar. La que escribes a mano ya no vuelve a la de antes después de decir que se ve bien.",
-    "La resolución de un juego ya no se pierde cuando el juego toca la pantalla. Al cerrarlo vuelve la tuya, también si el ordenador se apagó a medias. Si le quitas «Volver a la normal al cerrarlo», se queda.",
-    "En Pantalla puedes elegir qué hacer si la resolución no llena el monitor: estirarla o centrarla. Depende de tu tarjeta gráfica.",
-    "Al cambiar de ventana, la que llega ya no se corre unos píxeles y vuelve a su sitio al final de la animación. En la isla, lo de dentro ya no da un saltito al terminar de abrirse."
+    "En cada juego con su propia resolución eliges cuándo vuelve la normal: al cerrarlo, y así haces Alt + Tab sin esperar a que cambie la pantalla, también cada vez que sales de él, o nunca.",
+    "El tiempo de la isla lo da ahora el Instituto Meteorológico de Noruega. Tu ciudad se busca dentro de Fluira, así que el nombre que escribes ya no sale de tu ordenador.",
+    "Las miniaturas de los diseños de Alt + Tab vuelven a enseñar cómo es cada uno."
   ],
   "notes_en": [
-    "Each page is split into sections with their own icon: color, shape, animation, position… You only see the one you choose, so there's no longer a very long list on the right.",
-    "The taskbar page has eight sections across its whole width, with the preview always at the top.",
-    "While it's open, Fluira remembers which section you were in on each page.",
-    "The resolution you choose now really stays, even after closing Fluira and after restarting. One you type in no longer goes back to the previous one after you say it looks good.",
-    "The resolution of a game is no longer lost when the game touches the screen. When you close it yours comes back, even if the computer was turned off halfway. If you turn off \"Go back to normal when it closes\", it stays.",
-    "On the Display page you can choose what to do when the resolution doesn't fill the monitor: stretch it or center it. It depends on your graphics card.",
-    "When switching windows, the one arriving no longer shifts a few pixels and goes back into place at the end of the animation. In the island, what's inside no longer makes a small jump when it finishes opening."
+    "For each game with its own resolution you choose when the normal one comes back: when it closes, so you can Alt + Tab without waiting for the screen to change, also each time you leave it, or never.",
+    "The weather in the island now comes from the Norwegian Meteorological Institute. Your city is searched inside Fluira, so the name you type no longer leaves your computer.",
+    "The Alt + Tab design thumbnails show what each one looks like again."
   ]
 }

@@ -176,7 +176,13 @@ Las fotos son de la aplicación, con datos de ejemplo. En tu equipo la letra pue
 
 ## Novedades
 
-### 3.15.0, la última
+### 3.16.0, la última
+
+- En cada juego con su propia resolución eliges cuándo vuelve la normal: al cerrarlo, y así haces Alt + Tab sin esperar a que cambie la pantalla, también cada vez que sales de él, o nunca.
+- El tiempo de la isla lo da ahora el Instituto Meteorológico de Noruega. Tu ciudad se busca dentro de Fluira, así que el nombre que escribes ya no sale de tu ordenador.
+- Las miniaturas de los diseños de Alt + Tab vuelven a enseñar cómo es cada uno.
+
+### 3.15.0
 
 - Cada página está repartida en apartados con su icono: color, forma, animación, sitio… Solo se ve el que elijas, así que ya no hay una lista larguísima a la derecha.
 - La página de la barra de tareas tiene ocho apartados a lo ancho, con la vista previa siempre arriba.
@@ -448,7 +454,7 @@ El resultado tiene que ser igual que el `sha256` de [version.json](version.json)
 | Al medir el ping | Cloudflare (`1.1.1.1`) | Nada tuyo |
 | Al hacer un test de red | Cloudflare o servidores de LibreSpeed | Datos de relleno, para medir la velocidad |
 | Si enciendes la letra | [LRCLIB](https://lrclib.net) | El título, el artista, el álbum y la duración de la canción |
-| Si eliges una ciudad para ver el tiempo | [Open-Meteo](https://open-meteo.com) | El nombre que buscas y las coordenadas aproximadas de esa ciudad. No usa tu ubicación |
+| Si eliges una ciudad para ver el tiempo | El [Instituto Meteorológico de Noruega](https://docs.api.met.no/doc/TermsOfService) | Las coordenadas aproximadas de esa ciudad. El nombre que buscas no sale de tu equipo. No usa tu ubicación |
 | Si conectas Discord | Discord | El permiso que le das, y lo que pulses: silenciarte, la cámara, transmitir, colgar, el volumen de alguien o tus ajustes de voz. Para la cámara y transmitir te pide otro permiso la primera vez |
 
 Como en cualquier conexión, esos servicios ven tu dirección IP. En [PRIVACIDAD.md](PRIVACIDAD.md) está todo lo que mira, guarda y manda.
