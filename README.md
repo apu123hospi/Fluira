@@ -195,7 +195,11 @@ Las fotos son de la aplicación, con datos de ejemplo. En tu equipo la letra pue
 
 ## Novedades
 
-### 3.19.0, la última
+### 3.19.1, la última
+
+- Fluira ya no se cierra con un error al quitarse «Letra en grande» o el fondo animado, por ejemplo al parar la música o al entrar en un juego.
+
+### 3.19.0
 
 - El Explorador se puede hacer mucho más transparente. En «Aspecto de Windows», en «Fondo», eliges cuánto deja ver: un poco, mucho o del todo. Con Windows en modo oscuro llega a la ventana entera, con sus archivos.
 - La franja de las pestañas y los botones de la ventana también es de cristal. Antes era siempre lisa.

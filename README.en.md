@@ -195,7 +195,11 @@ The pictures are from the app, with sample data. The lettering may look slightly
 
 ## What's new
 
-### 3.19.0, the latest
+### 3.19.1, the latest
+
+- Fluira no longer closes with an error when "Big lyrics" or the live wallpaper goes away, for example when the music stops or a game starts.
+
+### 3.19.0
 
 - File Explorer can be much more see-through. In "Windows' look", under "Background", you choose how see-through it is: a little, a lot, or completely. With Windows in dark mode it covers the whole window, files included.
 - The strip with the tabs and the window buttons is glass too. It used to be a plain color.

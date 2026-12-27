@@ -1,22 +1,14 @@
 {
-  "version": "3.19.0",
-  "minimum": "3.19.0",
-  "file": "versiones/Fluira-3.19.0.exe",
-  "size": 8768000,
-  "sha256": "d685addb6276dbf45c46ede33c026cb30bce9291cce5246993c6593a79956100",
+  "version": "3.19.1",
+  "minimum": "3.19.1",
+  "file": "versiones/Fluira-3.19.1.exe",
+  "size": 8768512,
+  "sha256": "1f95fcfdde98e74abede48ecb7e792a317e79d31a199e097de45f686705be5dc",
   "date": "2026-12-27",
   "notes": [
-    "El Explorador se puede hacer mucho más transparente. En «Aspecto de Windows», en «Fondo», eliges cuánto deja ver: un poco, mucho o del todo. Con Windows en modo oscuro llega a la ventana entera, con sus archivos.",
-    "La franja de las pestañas y los botones de la ventana también es de cristal. Antes era siempre lisa.",
-    "Lo mismo para el menú Inicio, el buscador y las notificaciones.",
-    "Cuatro modelos nuevos: Cristal claro, Transparente, Humo y Ciruela.",
-    "«Letra en grande»: en las canciones rápidas las palabras ya no se cortan ni vuelven hacia atrás. También va más fina la letra de la barra, de la isla y de los widgets."
+    "Fluira ya no se cierra con un error al quitarse «Letra en grande» o el fondo animado, por ejemplo al parar la música o al entrar en un juego."
   ],
   "notes_en": [
-    "File Explorer can be much more see-through. In \"Windows' look\", under \"Background\", you choose how see-through it is: a little, a lot, or completely. With Windows in dark mode it covers the whole window, files included.",
-    "The strip with the tabs and the window buttons is glass too. It used to be a plain color.",
-    "The same goes for the Start menu, search and notifications.",
-    "Four new designs: Light glass, See-through, Smoke and Plum.",
-    "\"Big lyrics\": in fast songs, words no longer get cut off or jump back. Lyrics in the taskbar, the island and the widgets are smoother too."
+    "Fluira no longer closes with an error when \"Big lyrics\" or the live wallpaper goes away, for example when the music stops or a game starts."
   ]
 }
