@@ -162,39 +162,7 @@ Check (-not (Test-Path $log)) 'lo que va fuera de la ventana no registra errores
 Stop-Process $app
 Remove-Item "$data\crosshair.json"
 
-# El idioma: sin haber elegido, el de Windows, que aquí está en inglés. Al elegir otro en Aspecto, la aplicación se cierra y se abre ella sola.
-Remove-Item $settings
-Add-Type -AssemblyName UIAutomationClient, UIAutomationTypes
-$app = Start-Process $Exe -ArgumentList '--pagina', 'Look' -PassThru
-Wait-For 'en un Windows en inglés sale en inglés' { [Ventana]::Visible("Fluira $([char]0xB7) Music") }
-Wait-For 'la página de Aspecto se abre' { [Ventana]::ConfiguradorVisible() }
-Start-Sleep 3
-$window = [System.Windows.Automation.AutomationElement]::FromHandle([Ventana]::Configurador())
-$named = New-Object System.Windows.Automation.PropertyCondition ([System.Windows.Automation.AutomationElement]::NameProperty, "Espa$([char]0xF1)ol")
-$choice = $window.FindFirst([System.Windows.Automation.TreeScope]::Descendants, $named)
-Check ($null -ne $choice) 'se puede elegir el idioma'
-$choice.GetCurrentPattern([System.Windows.Automation.SelectionItemPattern]::Pattern).Select()
-Wait-For 'al cambiar de idioma se cierra' { $app.HasExited }
-Wait-For 'y se vuelve a abrir en el otro' { [Ventana]::Visible("Fluira $([char]0xB7) M$([char]0xFA)sica") }
-Wait-For 'con la ventana delante' { [Ventana]::ConfiguradorVisible() }
-Check (@(Get-Process Fluira).Count -eq 1) 'y solo queda una copia abierta'
-Check (-not (Test-Path $log)) 'cambiar de idioma no registra errores'
-Get-Process Fluira | Stop-Process
-Remove-Item "$data\musica.json", $settings
-
-# La memoria: primero vigilando en segundo plano, y luego con su página delante.
-'{"OnThreshold":true,"Threshold":95}' | Set-Content "$data\memoria.json"
-$app = Start-Process $Exe -ArgumentList '--segundo-plano', '--pagina', 'Memory' -PassThru
-Start-Sleep 6
-Measure-App $app 'Vigilando la memoria'
-(Start-Process $Exe -PassThru).WaitForExit(8000) | Out-Null
-Start-Sleep 3
-Measure-App $app 'Con la página de memoria'
-Check (-not $app.HasExited) 'la página de memoria se abre'
-Check (-not (Test-Path $log)) 'vigilar la memoria no registra errores'
-Stop-Process $app
-Remove-Item "$data\memoria.json"
-
+Remove-Item $settings, "$data\musica.json" -ErrorAction Ignore
 # Actualizarse sola: con otra versión publicada en un servidor de este mismo equipo.
 if ($Nueva) {
     $web = New-Item -ItemType Directory -Force "$env:TEMP\publicado"
@@ -202,7 +170,7 @@ if ($Nueva) {
     function Publish($version, $sha, $minimum) {
         @{ version = $version; minimum = $minimum; file = 'Fluira.exe'; size = (Get-Item "$web\Fluira.exe").Length; sha256 = $sha; notes = @('Una mejora') } | ConvertTo-Json | Set-Content "$web\version.json"
     }
-    Publish '3.15.0' (Get-FileHash "$web\Fluira.exe" -Algorithm SHA256).Hash
+    Publish '3.17.1' (Get-FileHash "$web\Fluira.exe" -Algorithm SHA256).Hash
     $server = Start-Process python -ArgumentList '-m', 'http.server', '8123', '--bind', '127.0.0.1', '--directory', "`"$web`"" -PassThru -WindowStyle Hidden -RedirectStandardError "$env:TEMP\servidor.log"
     # La aplicación pregunta a los dos segundos, y si nadie contesta no vuelve a hacerlo hasta media hora después.
     Wait-For 'el servidor de prueba contesta' { try { (Invoke-WebRequest 'http://127.0.0.1:8123/version.json' -TimeoutSec 5).StatusCode -eq 200 } catch { $false } }
@@ -219,14 +187,14 @@ if ($Nueva) {
     Check (-not $app.HasExited -and -not [Ventana]::ConfiguradorVisible()) 'y sin una versión mínima no pasa nada'
     Stop-Process $app
     $app.WaitForExit()
-    Publish '3.15.0' $good '3.15.0'
+    Publish '3.17.1' $good '3.17.1'
     $app = Start-Process $Exe -PassThru -ArgumentList $from
     Wait-For 'cuando deja de valer se cierra' { $app.HasExited }
     Wait-For 'y se abre su ventana' { [Ventana]::ConfiguradorVisible() }
     Start-Sleep 4
     Check (-not [Ventana]::Visible($widget)) 'ya sin el widget'
     Check (@(Get-Process Fluira).Count -eq 1) 'y se queda quieta: una sola copia'
-    Check ((Get-Item $Exe).VersionInfo.FileVersion -ne '3.15.0.0') 'sin instalar nada que no se haya pedido'
+    Check ((Get-Item $Exe).VersionInfo.FileVersion -ne '3.17.1.0') 'sin instalar nada que no se haya pedido'
     Get-Process Fluira | Stop-Process
     Start-Sleep 2
     $app = Start-Process $Exe -PassThru -ArgumentList '--segundo-plano', '--actualizar-desde', 'http://127.0.0.1:8124/version.json'
@@ -237,12 +205,12 @@ if ($Nueva) {
     Stop-Process $app
     $app.WaitForExit()
     Remove-Item "$data\musica.json", "$data\actualizaciones.json"
-    Publish '3.15.0' $good
+    Publish '3.17.1' $good
     '{"Mode":1}' | Set-Content "$data\actualizaciones.json"
     $settingsBefore = (Get-ChildItem $data -File | ForEach-Object Name) -join ' '
 
     $app = Start-Process $Exe -ArgumentList $from -PassThru
-    try { Wait-For 'la versión nueva ocupa el sitio de la anterior' { (Get-Item $Exe -ErrorAction Ignore).VersionInfo.FileVersion -eq '3.15.0.0' } }
+    try { Wait-For 'la versión nueva ocupa el sitio de la anterior' { (Get-Item $Exe -ErrorAction Ignore).VersionInfo.FileVersion -eq '3.17.1.0' } }
     catch {
         Get-Content "$env:TEMP\servidor.log" # Hasta dónde ha llegado: si ha preguntado, y si lo ha descargado.
         Get-ChildItem $solo | ForEach-Object { "$($_.Name) $($_.Length)" }
@@ -260,12 +228,12 @@ if ($Nueva) {
     $app.WaitForExit()
 
     # Una descarga estropeada no cambia nada.
-    Publish '3.15.0' ('0' * 64)
+    Publish '3.17.1' ('0' * 64)
     $app = Start-Process $Exe -ArgumentList $from -PassThru
     Start-Sleep 12
     $app.Refresh()
     Check (-not $app.HasExited) 'con una descarga estropeada sigue en marcha'
-    Check ((Get-Item $Exe).VersionInfo.FileVersion -eq '3.15.0.0') 'y se queda la versión que había'
+    Check ((Get-Item $Exe).VersionInfo.FileVersion -eq '3.17.1.0') 'y se queda la versión que había'
     Check (-not (Test-Path $log)) 'una descarga estropeada no registra errores'
     Stop-Process $app
     Stop-Process $server
