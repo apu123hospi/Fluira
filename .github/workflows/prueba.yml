@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        parte: [lab-vuelve, def-barra, def-adornos, def-windows, def-musica]
+        parte: [lab-vuelve, cambio, desk1, desk2, barra, paneles]
         en: [windows-2025, windows-2022]
     name: ${{ matrix.parte }}-${{ matrix.en }}
     runs-on: ${{ matrix.en }}
