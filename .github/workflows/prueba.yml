@@ -12,8 +12,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        parte: [lab-pasa]
-        en: [windows-2025, windows-2022]
+        parte: [lab-ciego-c]
+        en: [windows-2025]
     name: ${{ matrix.parte }}-${{ matrix.en }}
     runs-on: ${{ matrix.en }}
     timeout-minutes: 12
