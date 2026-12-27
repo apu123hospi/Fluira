@@ -32,7 +32,7 @@ $cosas = @{
   musica = @{ 'musica.json' = $si; 'letra.json' = '{"Enabled":true,"Finds":true}'; 'letra-fondo.json' = '{"Enabled":true,"HasStarted":true}'; 'fondo.json' = $si; 'volumen.json' = $si }
 }
 foreach ($grupo in $cosas.Keys) { if ($Que -eq 'todo' -or $Que -eq $grupo) { foreach ($f in $cosas[$grupo].Keys) { [IO.File]::WriteAllText("$data\$f", $cosas[$grupo][$f]) } } }
-Copy-Item "$PSScriptRoot\variantes\r-4.1.0.exe" $a
+Copy-Item "$PSScriptRoot\variantes\r-4.2.0.exe" $a
 Set-Content -Path $a -Stream Zone.Identifier -Value "[ZoneTransfer]`r`nZoneId=3" -ErrorAction SilentlyContinue
 Start-Sleep 5
 }
