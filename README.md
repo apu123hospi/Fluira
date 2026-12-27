@@ -16,8 +16,8 @@ Enciende solo lo que te guste. Lo demás se queda apagado.
 
 ### [⬇ Descargar Fluira](https://github.com/apu123hospi/Fluira/raw/main/Fluira.zip)
 
-Gratis y sin instalar nada: descomprime el zip y abre `Fluira.exe`. En español y en inglés: sale en el idioma de tu Windows, y se cambia arriba
-del todo en **Aspecto**.
+Gratis y sin instalar nada: descomprime el zip y abre `Fluira.exe`. En doce idiomas: sale en el de tu Windows, y se cambia en **Aspecto**, en
+**Idioma**.
 
 ### Muy pronto en Microsoft Store
 
@@ -195,7 +195,14 @@ Las fotos son de la aplicación, con datos de ejemplo. En tu equipo la letra pue
 
 ## Novedades
 
-### 3.19.1, la última
+### 4.0.0, la última
+
+- Fluira habla diez idiomas más: portugués, francés, alemán, italiano, polaco, turco, ruso, chino simplificado, japonés y coreano. Con el
+  español y el inglés, ya son doce.
+- Sale en el idioma de tu Windows. Si prefieres otro, elígelo en «Aspecto», en «Idioma».
+- Las fechas y el reloj con palabras se escriben como en cada idioma, y el buscador de Fluira también funciona en todos.
+
+### 3.19.1
 
 - Fluira ya no se cierra con un error al quitarse «Letra en grande» o el fondo animado, por ejemplo al parar la música o al entrar en un juego.
 
@@ -429,11 +436,14 @@ Las fotos son de la aplicación, con datos de ejemplo. En tu equipo la letra pue
 
 ## Idiomas
 
-**Ya disponibles:** español e inglés.
+![Fluira en japonés, alemán, francés, ruso, coreano, chino, italiano, turco y polaco](imagenes/idiomas.jpg)
 
-**Próximamente:** alemán, árabe, catalán, checo, chino simplificado, chino tradicional, cingalés, coreano, croata, eslovaco, finés, francés,
-hebreo, hindi, húngaro, indonesio, italiano, japonés, neerlandés, polaco, portugués de Brasil, ruso, tailandés, tamil, turco, ucraniano y
-vietnamita.
+**Ya disponibles:** español, inglés, portugués de Brasil, francés, alemán, italiano, polaco, turco, ruso, chino simplificado, japonés y coreano.
+
+**Próximamente:** árabe, catalán, checo, chino tradicional, cingalés, croata, eslovaco, finés, hebreo, hindi, húngaro, indonesio, neerlandés,
+tailandés, tamil, ucraniano y vietnamita.
+
+¿Has visto una palabra mal traducida? Dínoslo en [Issues](https://github.com/apu123hospi/Fluira/issues).
 
 ## Cómo funciona
 

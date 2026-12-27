@@ -15,8 +15,8 @@ Turn on only what you like. The rest stays off.
 
 ### [⬇ Download Fluira](https://github.com/apu123hospi/Fluira/raw/main/Fluira.zip)
 
-Free, with nothing to install: unzip it and open `Fluira.exe`. It starts out in the language of your Windows, and you can change it at the top of
-**Appearance**.
+Free, with nothing to install: unzip it and open `Fluira.exe`. It speaks twelve languages: it starts out in the one of your Windows, and
+you can change it in **Appearance**, under **Language**.
 
 ### Coming soon to Microsoft Store
 
@@ -195,7 +195,14 @@ The pictures are from the app, with sample data. The lettering may look slightly
 
 ## What's new
 
-### 3.19.1, the latest
+### 4.0.0, the latest
+
+- Fluira speaks ten more languages: Portuguese, French, German, Italian, Polish, Turkish, Russian, Simplified Chinese, Japanese and Korean.
+  With Spanish and English, that makes twelve.
+- It starts out in the language of your Windows. If you prefer another one, choose it in "Appearance", under "Language".
+- Dates and the clock in words are written the way each language does it, and Fluira's search works in all of them.
+
+### 3.19.1
 
 - Fluira no longer closes with an error when "Big lyrics" or the live wallpaper goes away, for example when the music stops or a game starts.
 
@@ -405,11 +412,14 @@ The pictures are from the app, with sample data. The lettering may look slightly
 
 ## Languages
 
-**Available now:** Spanish and English.
+![Fluira in Japanese, German, French, Russian, Korean, Chinese, Italian, Turkish and Polish](imagenes/idiomas.en.jpg)
 
-**Coming soon:** Arabic, Brazilian Portuguese, Catalan, Croatian, Czech, Dutch, Finnish, French, German, Hebrew, Hindi, Hungarian, Indonesian,
-Italian, Japanese, Korean, Polish, Russian, Simplified Chinese, Sinhala, Slovak, Tamil, Thai, Traditional Chinese, Turkish, Ukrainian and
-Vietnamese.
+**Available now:** Spanish, English, Brazilian Portuguese, French, German, Italian, Polish, Turkish, Russian, Simplified Chinese, Japanese and Korean.
+
+**Coming soon:** Arabic, Catalan, Croatian, Czech, Dutch, Finnish, Hebrew, Hindi, Hungarian, Indonesian, Sinhala, Slovak, Tamil, Thai,
+Traditional Chinese, Ukrainian and Vietnamese.
+
+Seen a word that is badly translated? Tell us in [Issues](https://github.com/apu123hospi/Fluira/issues).
 
 ## How it works
 
