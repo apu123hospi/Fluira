@@ -6,6 +6,7 @@ if ($Parte -match '^(desk|barra|paneles|dentro|iman|fondo|cambio|ritmo|previa|ca
 Set-Location "$aqui\$(if ($Parte -like '*vieja') { 'pruebas316' } else { 'pruebas' })"
 $mt = Get-ChildItem 'C:\Program Files (x86)\Windows Kits\10\bin\*\x64\mt.exe' | Select-Object -Last 1
 if ($Parte -like 'mando*') { & $mt.FullName -nologo -manifest "$aqui\fluira.manifest" '-outputresource:xunit.console.exe;#1' }
+if ($Parte -like 'menus-indice') { Set-Service WSearch -StartupType Manual; Start-Service WSearch; Get-Service WSearch | Out-String }
 $N = 'Fluira.Tests'
 $veces = 1
 if ($Parte -like 'motor*') { # Un fondo dibujado por la grafica, colgado del escritorio, como los de Wallpaper Engine.
