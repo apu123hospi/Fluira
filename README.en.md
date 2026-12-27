@@ -75,10 +75,11 @@ You turn on each thing separately, and see it before you apply it. Almost everyt
 
 ### Windows' look
 
-![File Explorer, Search, Start and the notifications of a real Windows, and the 13 presets](imagenes/windows.en.jpg)
+![File Explorer, Search, Start and the notifications of a real Windows, and the 17 presets](imagenes/windows.en.jpg)
 
-- **File Explorer, Search, the Start menu and the notifications,** in glass or in any color you like. With 13 presets, the same for everything or one for
+- **File Explorer, Search, the Start menu and the notifications,** in glass or in any color you like. With 17 presets, the same for everything or one for
   each part.
+- **How see-through the glass is:** a little, a lot or completely, with any color you like on top.
 - **Every detail your way:** the background, the lettering, the border, the corners and the boxes. The Start button can get another drawing too.
 - **Notifications** somewhere else on the screen, or only on the island.
 - **Turn it off and everything goes back to how it was.** It doesn't change any Windows file. And if that part of Windows ever fails, Fluira removes it by
@@ -86,7 +87,9 @@ You turn on each thing separately, and see it before you apply it. Almost everyt
 - **This is experimental,** and made for Windows 11 in dark mode: in light mode, only the top of File Explorer changes. On Windows 10, Start, Search and the
   notifications change. If something can't be changed on your Windows, its page tells you.
 
-The four big pictures are from a real Windows.
+![File Explorer on a real Windows with the three kinds of glass: a little, a lot and completely](imagenes/explorador.en.jpg)
+
+The big pictures are from a real Windows.
 
 ### Pets on your desktop
 
@@ -192,7 +195,15 @@ The pictures are from the app, with sample data. The lettering may look slightly
 
 ## What's new
 
-### 3.18.0, the latest
+### 3.19.0, the latest
+
+- File Explorer can be much more see-through. In "Windows' look", under "Background", you choose how see-through it is: a little, a lot, or completely. With Windows in dark mode it covers the whole window, files included.
+- The strip with the tabs and the window buttons is glass too. It used to be a plain color.
+- The same goes for the Start menu, search and notifications.
+- Four new designs: Light glass, See-through, Smoke and Plum.
+- "Big lyrics": in fast songs, words no longer get cut off or jump back. Lyrics in the taskbar, the island and the widgets are smoother too.
+
+### 3.18.0
 
 - "Big lyrics": the lyrics of what's playing fill your desktop background, behind the icons, with huge words that come in as they're sung. Each song gets its own design, in the colors of its cover. It's in Music, under "Big".
 - When the music stops, your wallpaper comes back, including the animated one from Fluira. It pauses while the desktop is covered or you're playing a game.

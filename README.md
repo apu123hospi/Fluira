@@ -77,17 +77,20 @@ Cada cosa se enciende por separado y se ve antes de ponerla. Casi todo trae dise
 
 ### El aspecto de Windows
 
-![El Explorador, el buscador, Inicio y las notificaciones de un Windows de verdad, y los 13 modelos](imagenes/windows.jpg)
+![El Explorador, el buscador, Inicio y las notificaciones de un Windows de verdad, y los 17 modelos](imagenes/windows.jpg)
 
-- **El Explorador de archivos, el buscador, el menú Inicio y las notificaciones,** de cristal o del color que quieras. Con 13 modelos, el mismo para todo
+- **El Explorador de archivos, el buscador, el menú Inicio y las notificaciones,** de cristal o del color que quieras. Con 17 modelos, el mismo para todo
   o uno para cada parte.
+- **Cuánto deja ver el cristal:** un poco, mucho o del todo, con el color que quieras encima.
 - **Cada cosa a tu gusto:** el fondo, las letras, el borde, las esquinas y los cuadros. El botón de Inicio también cambia de dibujo.
 - **Las notificaciones,** en otro sitio de la pantalla, o solo en la isla.
 - **Al apagarlo todo vuelve a ser como era.** No cambia ningún archivo de Windows. Y si esa parte de Windows fallara, Fluira lo quita sola.
 - **Está en pruebas,** y pensado para Windows 11 en modo oscuro: en claro, del Explorador solo cambia la parte de arriba. En Windows 10 cambian Inicio, el
   buscador y las notificaciones. Si en tu Windows algo no se puede cambiar, su página te lo dice.
 
-Las cuatro fotos grandes son de un Windows de verdad.
+![El Explorador de un Windows de verdad con los tres cristales: un poco, mucho y del todo](imagenes/explorador.jpg)
+
+Las fotos grandes son de un Windows de verdad.
 
 ### Mascotas en el escritorio
 
@@ -192,7 +195,15 @@ Las fotos son de la aplicación, con datos de ejemplo. En tu equipo la letra pue
 
 ## Novedades
 
-### 3.18.0, la última
+### 3.19.0, la última
+
+- El Explorador se puede hacer mucho más transparente. En «Aspecto de Windows», en «Fondo», eliges cuánto deja ver: un poco, mucho o del todo. Con Windows en modo oscuro llega a la ventana entera, con sus archivos.
+- La franja de las pestañas y los botones de la ventana también es de cristal. Antes era siempre lisa.
+- Lo mismo para el menú Inicio, el buscador y las notificaciones.
+- Cuatro modelos nuevos: Cristal claro, Transparente, Humo y Ciruela.
+- «Letra en grande»: en las canciones rápidas las palabras ya no se cortan ni vuelven hacia atrás. También va más fina la letra de la barra, de la isla y de los widgets.
+
+### 3.18.0
 
 - «Letra en grande»: la letra de lo que suena llena el fondo de tu escritorio, detrás de los iconos, con palabras enormes que entran según se cantan. Cada canción sale con su diseño y con los colores de su carátula. Está en Música, en «En grande».
 - Al parar la música vuelve tu fondo, también el animado de Fluira. Con el escritorio tapado o jugando, se para.

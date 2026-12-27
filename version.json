@@ -1,24 +1,22 @@
 {
-  "version": "3.18.0",
-  "minimum": "3.18.0",
-  "file": "versiones/Fluira-3.18.0.exe",
-  "size": 8753664,
-  "sha256": "79b8634c570c4837b6df51bc8016f298421c1d3e0b2ea7104378df0482639e01",
+  "version": "3.19.0",
+  "minimum": "3.19.0",
+  "file": "versiones/Fluira-3.19.0.exe",
+  "size": 8768000,
+  "sha256": "d685addb6276dbf45c46ede33c026cb30bce9291cce5246993c6593a79956100",
   "date": "2026-12-27",
   "notes": [
-    "«Letra en grande»: la letra de lo que suena llena el fondo de tu escritorio, detrás de los iconos, con palabras enormes que entran según se cantan. Cada canción sale con su diseño y con los colores de su carátula. Está en Música, en «En grande».",
-    "Al parar la música vuelve tu fondo, también el animado de Fluira. Con el escritorio tapado o jugando, se para.",
-    "Personalizar da para mucho más: más diseños, más formas y animaciones, más widgets y mascotas a la vez, y los colores que quieras.",
-    "De cada cosa puedes guardar tus propios diseños.",
-    "Dos estilos completos nuevos en «Mi escritorio»: Burbujas y Muelle.",
-    "Los widgets que pegas al borde de abajo vuelven a quedar en su sitio después de quitar la barra de Fluira."
+    "El Explorador se puede hacer mucho más transparente. En «Aspecto de Windows», en «Fondo», eliges cuánto deja ver: un poco, mucho o del todo. Con Windows en modo oscuro llega a la ventana entera, con sus archivos.",
+    "La franja de las pestañas y los botones de la ventana también es de cristal. Antes era siempre lisa.",
+    "Lo mismo para el menú Inicio, el buscador y las notificaciones.",
+    "Cuatro modelos nuevos: Cristal claro, Transparente, Humo y Ciruela.",
+    "«Letra en grande»: en las canciones rápidas las palabras ya no se cortan ni vuelven hacia atrás. También va más fina la letra de la barra, de la isla y de los widgets."
   ],
   "notes_en": [
-    "\"Big lyrics\": the lyrics of what's playing fill your desktop background, behind the icons, with huge words that come in as they're sung. Each song gets its own design, in the colors of its cover. It's in Music, under \"Big\".",
-    "When the music stops, your wallpaper comes back, including the animated one from Fluira. It pauses while the desktop is covered or you're playing a game.",
-    "There's a lot more to customize: more designs, more shapes and animations, more widgets and pets at once, and any colors you like.",
-    "You can save your own designs for each thing.",
-    "Two new whole styles in \"My desktop\": Bubbles and Dock.",
-    "Widgets you snap to the bottom edge sit where they should again after you turn off the Fluira taskbar."
+    "File Explorer can be much more see-through. In \"Windows' look\", under \"Background\", you choose how see-through it is: a little, a lot, or completely. With Windows in dark mode it covers the whole window, files included.",
+    "The strip with the tabs and the window buttons is glass too. It used to be a plain color.",
+    "The same goes for the Start menu, search and notifications.",
+    "Four new designs: Light glass, See-through, Smoke and Plum.",
+    "\"Big lyrics\": in fast songs, words no longer get cut off or jump back. Lyrics in the taskbar, the island and the widgets are smoother too."
   ]
 }
