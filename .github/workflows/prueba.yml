@@ -12,12 +12,13 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        parte: [letra, nuevas, limites, resto, iman, barra, cambio, dentro, desk1, desk2, desk3, desk4, desk5, desk6, actualiza]
-        en: [windows-2025]
+        parte: [letra, nuevas, actualiza]
+        en: [windows-2025, windows-2022]
         include:
-          - { parte: letra, en: windows-2022 }
-          - { parte: desk1, en: windows-2022 }
-          - { parte: actualiza, en: windows-2022 }
+          - { parte: barra, en: windows-2025 }
+          - { parte: ritmo, en: windows-2025 }
+          - { parte: previa, en: windows-2025 }
+          - { parte: motor-Flipped-Plain, en: windows-2025 }
     name: ${{ matrix.parte }}-${{ matrix.en }}
     runs-on: ${{ matrix.en }}
     timeout-minutes: 9

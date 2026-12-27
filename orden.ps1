@@ -45,6 +45,7 @@ foreach ($vez in 1..$veces) {
 $p = Start-Process .\xunit.console.exe -ArgumentList "Fluira.Tests.dll -parallel none -nologo -xml $env:TEMP\r.xml $a" -PassThru -NoNewWindow -RedirectStandardOutput "$env:TEMP\dice.txt" -RedirectStandardError "$env:TEMP\mal.txt"
 $null = $p.Handle; if (-not $p.WaitForExit(400000)) { 'PARADO'; Stop-Process -Id $p.Id -Force }
 'RESULTADO'
+Get-Content "$env:LOCALAPPDATA\Fluira\error.log" -Encoding UTF8 -ErrorAction Ignore | Select-Object -Last 60
 Get-Content "$env:TEMP\dice.txt" -Encoding UTF8 | Select-Object -Last 60
 ([xml](Get-Content "$env:TEMP\r.xml" -Raw -Encoding UTF8 -ErrorAction Ignore)).SelectNodes('//output') | ForEach-Object { $_.InnerText }
 Get-Content "$salida\medidas.txt" -Encoding UTF8 -ErrorAction Ignore | ForEach-Object { "MEDIDA $_" }
