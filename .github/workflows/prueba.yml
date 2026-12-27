@@ -12,16 +12,16 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        parte: [r1, r2, r3, actualiza, idioma]
-        en: [windows-2025, windows-2022]
+        parte: [tema-Steampunk, tema-Clay, tema-Collage, tema-Blueprint, tema-Notebook, tema-CutPaper, temas, paginas, toque]
+        en: [windows-2025]
     name: ${{ matrix.parte }}-${{ matrix.en }}
     runs-on: ${{ matrix.en }}
     timeout-minutes: 9
     steps:
       - uses: actions/checkout@v4
       - shell: pwsh
-        if: startsWith(matrix.parte, 'r')
-        run: ./nube.ps1 Default ('${{ matrix.parte }}'.Substring(0, 1) + '-*')
+        if: matrix.parte != 'actualiza' && matrix.parte != 'idioma'
+        run: ./orden.ps1 ${{ matrix.parte }}
       - shell: pwsh
         if: matrix.parte == 'actualiza'
         run: ./efectos.ps1; ./arranque.ps1 vieja/Fluira.exe -Nueva nueva/Fluira.exe

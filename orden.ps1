@@ -20,6 +20,10 @@ switch -Wildcard ($Parte) {
   'mando*'  { $a = '-method Fluira.Tests.DesktopTests.The_pad_for_viewers_is_always_behind_its_cover'; $veces = 3 }
   'iman*'   { $a = '-method Fluira.Tests.DesktopTests.Music_widget_follows_the_hand_without_jumps'; $veces = 3 }
   'ritmo*'  { $a = '-method Fluira.Tests.SwitcherScreenTests.Windows_move_at_the_pace_of_the_monitor'; $veces = 2 }
+  'tema-*'  { $env:TEMAS = ($Parte -split '-')[1]; $a = "-method $N.ThemeTests.Every_page_reads_well -method $N.ThemeTests.Every_piece_can_be_drawn_at_any_size" }
+  'temas'   { $a = "-method $N.ThemeTests.The_previews_of_the_desktop_stay_the_same -method $N.ThemeTests.Only_the_main_window_wears_the_theme -method $N.ThemeTests.A_released_window_takes_its_theme_with_it -method $N.ThemeTests.Changing_the_theme_leaves_nothing_of_the_last_one -method $N.ThemeTests.Every_key_of_a_theme_replaces_a_usual_one" }
+  'paginas' { $a = "-method $N.ScreenshotTests.Every_customizable_page_renders" }
+  'toque'   { $a = "-class $N.TouchTests" }
   'captura*' { $a = '-method Fluira.Tests.BarWindowsTests.A_capture_does_not_hide_the_bar'; $veces = 3 }
   'previa*' { $a = '-method Fluira.Tests.BarWindowsTests.The_preview_is_not_left_behind_start -method Fluira.Tests.BarWindowsTests.The_preview_of_several_windows_is_not_left_behind_start'; $veces = 3 }
   'fondo'   { $a = '-method Fluira.Tests.DesktopTests.The_wallpaper_plays_behind_everything -method Fluira.Tests.DesktopTests.A_file_that_is_not_a_video_is_explained' }
