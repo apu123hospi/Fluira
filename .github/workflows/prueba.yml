@@ -12,25 +12,34 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
+        parte: [r1, r2, r3, actualiza, idioma, resto, limites, letra]
+        en: [windows-2025, windows-2022]
         include:
-          - { parte: barra1, en: windows-2025, vivo: '1' }
-          - { parte: barra1, en: windows-2022, vivo: '1' }
-          - { parte: barra1, en: windows-2025, vivo: '' }
-          - { parte: barra2, en: windows-2025, vivo: '' }
-          - { parte: barra1, en: windows-2022, vivo: '' }
-          - { parte: desk5, en: windows-2022, vivo: '1' }
-          - { parte: desk5a, en: windows-2022, vivo: '1' }
-          - { parte: desk5b, en: windows-2022, vivo: '' }
-          - { parte: letra, en: windows-2025, vivo: '' }
-          - { parte: letra, en: windows-2022, vivo: '' }
-          - { parte: fondo, en: windows-2025, vivo: '' }
-          - { parte: motor1, en: windows-2025, vivo: '' }
-          - { parte: desk1, en: windows-2025, vivo: '' }
-          - { parte: desk4, en: windows-2025, vivo: '' }
-          - { parte: desk6, en: windows-2025, vivo: '' }
-          - { parte: iman1, en: windows-2022, vivo: '' }
-    name: ${{ matrix.parte }}${{ matrix.vivo }}-${{ matrix.en }}
-    env: { FLUIRA_CRISTAL: '${{ matrix.vivo }}' }
+          - { parte: temas, en: windows-2025 }
+          - { parte: tema-Steampunk, en: windows-2025 }
+          - { parte: tema-Clay, en: windows-2025 }
+          - { parte: tema-Collage, en: windows-2025 }
+          - { parte: tema-Blueprint, en: windows-2025 }
+          - { parte: tema-Notebook, en: windows-2025 }
+          - { parte: tema-CutPaper, en: windows-2025 }
+          - { parte: paginas, en: windows-2025 }
+          - { parte: toque, en: windows-2025 }
+          - { parte: nuevas, en: windows-2025 }
+          - { parte: fondo, en: windows-2025 }
+          - { parte: barra1, en: windows-2025 }
+          - { parte: captura1, en: windows-2025 }
+          - { parte: iman1, en: windows-2025 }
+          - { parte: mando1, en: windows-2025 }
+          - { parte: cambio1, en: windows-2025 }
+          - { parte: desk1, en: windows-2025 }
+          - { parte: desk3, en: windows-2025 }
+          - { parte: desk4, en: windows-2025 }
+          - { parte: desk5, en: windows-2025 }
+          - { parte: desk5, en: windows-2022 }
+          - { parte: desk6, en: windows-2025 }
+          - { parte: dentro, en: windows-2025 }
+          - { parte: apagar, en: windows-2025 }
+    name: ${{ matrix.parte }}-${{ matrix.en }}
     runs-on: ${{ matrix.en }}
     timeout-minutes: 9
     steps:
@@ -50,6 +59,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: ${{ matrix.parte }}${{ matrix.vivo }}-${{ matrix.en }}
+          name: ${{ matrix.parte }}-${{ matrix.en }}
           if-no-files-found: ignore
           path: salida
