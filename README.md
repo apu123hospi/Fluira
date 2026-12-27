@@ -186,7 +186,12 @@ Las fotos son de la aplicación, con datos de ejemplo. En tu equipo la letra pue
 
 ## Novedades
 
-### 3.17.0, la última
+### 3.17.1, la última
+
+- «Mi escritorio» enseña también el fondo de Wallpaper Engine y de otros programas parecidos. Antes salía el de Windows.
+- En la fila de arriba, el color de la página elegida ya no se queda más abajo que su botón.
+
+### 3.17.0
 
 - Fluira tiene otra cara: al abrirla salen tus juegos y aplicaciones, con su carátula, y el menú va por grupos, con los iconos más grandes y las páginas de cada grupo arriba.
 - «Mi escritorio» te enseña en pequeño lo que tienes encendido, en su sitio: pulsa el reloj, la isla o la barra y vas a su página. Ahí mismo enciendes y apagas cada cosa.

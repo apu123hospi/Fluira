@@ -185,7 +185,12 @@ The pictures are from the app, with sample data. The lettering may look slightly
 
 ## What's new
 
-### 3.17.0, the latest
+### 3.17.1, the latest
+
+- "My desktop" also shows the wallpaper from Wallpaper Engine and similar programs. Before, it showed the one from Windows.
+- In the top row, the color of the chosen page no longer stays lower than its button.
+
+### 3.17.0
 
 - Fluira has a new look: it opens on your games and apps, with their covers, and the menu is arranged in groups, with bigger icons and each group's pages at the top.
 - "My desktop" shows you a small version of what you have on, where it really is: click the clock, the island or the taskbar and you go to its page. You can turn each thing on and off right there.
