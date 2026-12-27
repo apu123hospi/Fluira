@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        parte: [r1, r2, r3, actualiza, idioma, def-c-barra, def-c-musica, def-c-adornos, def-c-windows, def-c-nada]
+        parte: [lab-ciego-c, lab-ciego-d]
         en: [windows-2025, windows-2022]
     name: ${{ matrix.parte }}-${{ matrix.en }}
     runs-on: ${{ matrix.en }}
