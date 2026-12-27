@@ -1,20 +1,26 @@
 {
-  "version": "4.1.0",
-  "minimum": "4.1.0",
-  "file": "versiones/Fluira-4.1.0.exe",
-  "size": 9180160,
-  "sha256": "09194709203d2d1bcb465327b6a115b8d0f55ee3b9cb837709ce1537a71e6bd3",
+  "version": "4.2.0",
+  "minimum": "4.2.0",
+  "file": "versiones/Fluira-4.2.0.exe",
+  "size": 9254912,
+  "sha256": "99df35ce905b0bb968ba3ee1c1b450d3d3fea332e15f35d33275748e865adcb6",
   "date": "2026-12-27",
   "notes": [
-    "Cristal vivo: la barra, la isla y el reloj de cristal los dibuja ahora la tarjeta gráfica, y no el procesador, a los hercios de tu monitor.",
-    "Se ve en directo lo que tienen detrás: tu fondo animado y las ventanas que pasan por debajo. Y siguen saliendo en las capturas de pantalla.",
-    "La barra de cristal se hincha bajo el cursor, como una gota, y su borde ondea con la música.",
-    "Se apaga donde eliges cada cristal, en «Cristal vivo». En Windows 10, lo de detrás se mira menos veces por segundo."
+    "La barra abre paneles de cristal: al pulsar el volumen, el reloj, la música o los datos del equipo sale el suyo, con el sonido de cada programa, el calendario y la hora de otras ciudades, o lo que gasta tu ordenador.",
+    "Cosas nuevas para poner en la barra: el tiempo, los controles rápidos, el temporizador, el historial del portapapeles y el hueco para archivos.",
+    "La línea del borde sigue la forma del cristal: el bulto del cursor y las ondas de la música.",
+    "La rueda sobre el icono de un programa cambia su volumen. Y puedes elegir la hora de 12 o 24, cómo sale la fecha, apagar los iconos de lo minimizado y esconder la barra con una ventana maximizada.",
+    "Al volver a abrir una ventana minimizada ya no parpadea en negro, y el cristal de la barra tampoco.",
+    "Si Windows no deja leer un fondo animado, el cristal lo copia de otra forma, en vez de verse negro.",
+    "Si tu antivirus quita la pieza de «Aspecto de Windows», Fluira ya no la vuelve a poner, y te lo dice en su página. Y abre cada programa una sola vez para saber cómo se llama: así, si tienes uno que el antivirus da por malo, no avisa de él sin parar."
   ],
   "notes_en": [
-    "Live glass: the glass bar, island and clock are now drawn by the graphics card, not the processor, at your monitor's refresh rate.",
-    "You see live what's behind them: your animated wallpaper and the windows passing underneath. And they still show up in screenshots.",
-    "The glass bar swells under the cursor, like a drop, and its edge ripples with the music.",
-    "You can turn it off where you choose each glass, in \"Live glass\". On Windows 10, what's behind is refreshed fewer times per second."
+    "The taskbar opens glass panels: click the volume, the clock, the music or the system readings to get theirs, with the sound of each app, the calendar and the time in other cities, or what your computer is using.",
+    "New things to put on the bar: the weather, quick controls, the timer, the clipboard history and the shelf for files.",
+    "The line around the edge follows the shape of the glass: the swell under the cursor and the ripples of the music.",
+    "The wheel over an app's icon changes its volume. You can also choose a 12 or 24-hour clock and how the date looks, dim the icons of minimized apps, and hide the bar with a maximized window.",
+    "Reopening a minimized window no longer flashes black, and neither does the glass of the bar.",
+    "If Windows won't let an animated wallpaper be read, the glass copies it another way instead of turning black.",
+    "If your antivirus removes the piece of \"Windows' look\", Fluira no longer puts it back, and tells you on its page. And it opens each app only once to find out its name: that way, if your antivirus considers one of them bad, it doesn't keep warning about it."
   ]
 }

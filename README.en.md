@@ -63,13 +63,22 @@ You turn on each thing separately, and see it before you apply it. Almost everyt
 - **The Start button, your way:** with seven drawings, or a picture of yours. And Search, as a magnifying glass or with its box.
 - **Other programs' icons**, inside the arrow or in sight. Rest the mouse on an app to see its window.
 
+### Panels on the taskbar
+
+![Nine taskbar panels: sound, the clock with the calendar, the computer, the weather, music, controls, the timer, what you copied and the shelf for files](imagenes/paneles.en.jpg)
+
+- **Click the volume, the clock, the music or the system readings** and its glass panel opens above the taskbar.
+- **The sound of each app,** where it plays and which microphone is in use. The calendar with your notes and the time in three other cities. And what is using your computer the most.
+- **Also on the taskbar, if you like:** the weather, quick controls, the timer, the clipboard history and a shelf for files. The island doesn't need to be on.
+- **The wheel over an app's icon changes its volume.**
+
 ### Live glass
 
 ![The glass taskbar, swollen under the cursor, and with a moving wallpaper and a window behind it](imagenes/cristal.en.jpg)
 
 - **Your graphics card draws the glass taskbar, island and clock,** at your monitor's refresh rate. It only works while something moves.
 - **You see live what's behind them,** bent: your animated wallpaper and the windows passing underneath.
-- **The taskbar swells under the cursor,** like a drop, and its edge ripples with the music. Each can be turned off separately.
+- **The taskbar swells under the cursor,** like a drop, and its edge ripples with the music, along with the line around it. Each can be turned off separately.
 
 ### Your Alt + Tab
 
@@ -203,7 +212,17 @@ The pictures are from the app, with sample data. The lettering may look slightly
 
 ## What's new
 
-### 4.1.0, the latest
+### 4.2.0, the latest
+
+- The taskbar opens glass panels: click the volume, the clock, the music or the system readings to get theirs, with the sound of each app, the calendar and the time in other cities, or what your computer is using.
+- New things to put on the bar: the weather, quick controls, the timer, the clipboard history and the shelf for files.
+- The line around the edge follows the shape of the glass: the swell under the cursor and the ripples of the music.
+- The wheel over an app's icon changes its volume. You can also choose a 12 or 24-hour clock and how the date looks, dim the icons of minimized apps, and hide the bar with a maximized window.
+- Reopening a minimized window no longer flashes black, and neither does the glass of the bar.
+- If Windows won't let an animated wallpaper be read, the glass copies it another way instead of turning black.
+- If your antivirus removes the piece of "Windows' look", Fluira no longer puts it back, and tells you on its page. And it opens each app only once to find out its name: that way, if your antivirus considers one of them bad, it doesn't keep warning about it.
+
+### 4.1.0
 
 - Live glass: the glass taskbar, island and clock are now drawn by the graphics card, not the processor, at your monitor's refresh rate.
 - You see live what's behind them: your animated wallpaper and the windows passing underneath. And they still show up in screenshots.
@@ -483,8 +502,8 @@ The result has to match the `sha256` in [version.json](version.json), ignoring u
 - It doesn't store your notifications or send them anywhere. It only reads them if you put that part on the island and allow it in Windows.
 - The pets don't watch what you do. To climb onto your windows they only see where each one is, not what's inside, and to fall asleep, how long it's been
   since you touched the mouse or keyboard.
-- It doesn't look at your screen, with three exceptions that stay on your PC: glass, to bend, live, what is behind it (your wallpaper and the windows passing underneath),
-  Fluira's Alt + Tab, to blur it while it is open, and the live wallpaper, which looks at the screen for an instant, reduced to 48 × 27 squares, to know whether the video can be seen. None of that is
+- It doesn't look at your screen, with four exceptions that stay on your PC: glass, to bend, live, what is behind it (your wallpaper and the windows passing underneath),
+  Fluira's Alt + Tab, to blur it while it is open, the animation when switching windows, which holds for an instant the last picture of the one coming back from minimized, and the live wallpaper, which looks at the screen for an instant, reduced to 48 × 27 squares, to know whether the video can be seen. None of that is
   stored or sent.
 - It doesn't record what is playing or listen to the microphone. For the waves on the taskbar it measures how loud the low, middle and high tones are on
   your speakers, only while there is a song on, and it stores nothing.

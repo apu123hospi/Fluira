@@ -21,7 +21,7 @@ Cada cosa, solo si enciendes la función que la necesita:
 
 - **Música.** El título, el artista, la carátula y por dónde va la canción, para enseñarlos.
 - **Sonido.** Con las olas al ritmo de la música, lo fuerte que suenan los graves, los medios y los agudos por tus altavoces. No graba nada y no usa el micrófono.
-- **Pantalla.** El cristal mira lo que tiene detrás para curvarlo, el Alt + Tab de Fluira para desenfocarlo mientras está abierto, y el fondo animado comprueba un
+- **Pantalla.** El cristal mira lo que tiene detrás para curvarlo, el Alt + Tab de Fluira para desenfocarlo mientras está abierto, la animación al cambiar de ventana tiene un instante la última imagen de la que estaba minimizada, y el fondo animado comprueba un
   instante que el vídeo se ve.
 - **Teclado.** Con el Alt + Tab de Fluira, ve pasar las teclas para reconocer las suyas: Alt, Tab y las que sirven para elegir. Las demás siguen su camino, y no
   apunta ninguna.
@@ -76,7 +76,7 @@ Each one, only if you turn on the feature that needs it:
 
 - **Music.** The title, artist, cover and position of the song, to show them.
 - **Sound.** With the waves that move to the music, how loud the low, middle and high tones are on your speakers. It records nothing and does not use the microphone.
-- **Screen.** The glass looks at what is behind it so it can bend it, Fluira's Alt + Tab does to blur it while it is open, and the live wallpaper checks for an
+- **Screen.** The glass looks at what is behind it so it can bend it, Fluira's Alt + Tab does to blur it while it is open, the animation when switching windows holds for an instant the last picture of the minimized one, and the live wallpaper checks for an
   instant that the video can be seen.
 - **Keyboard.** With Fluira's Alt + Tab, it sees keys go by to recognize its own: Alt, Tab and the ones used to choose. The rest go on their way, and it writes
   none of them down.

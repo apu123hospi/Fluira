@@ -65,13 +65,22 @@ Cada cosa se enciende por separado y se ve antes de ponerla. Casi todo trae dise
 - **El botón de Inicio, como quieras:** con siete dibujos, o con una imagen tuya. Y el buscador, con una lupa o con su cuadro.
 - **Los iconos de los demás programas**, dentro de la flecha o a la vista. Al pasar por una aplicación ves cómo está su ventana.
 
+### Paneles en la barra
+
+![Nueve paneles de la barra: el sonido, el reloj con el calendario, el equipo, el tiempo, la música, los controles, el temporizador, lo copiado y el hueco para archivos](imagenes/paneles.jpg)
+
+- **Pulsa el volumen, el reloj, la música o los datos del equipo** y se abre su panel de cristal encima de la barra.
+- **El sonido de cada programa,** por dónde suena y qué micrófono se usa. El calendario con tus notas y la hora de otras tres ciudades. Y qué gasta más en tu ordenador.
+- **También en la barra, si quieres:** el tiempo, los controles rápidos, el temporizador, el historial del portapapeles y un hueco para archivos. No hace falta tener la isla encendida.
+- **La rueda sobre el icono de un programa cambia su volumen.**
+
 ### Cristal vivo
 
 ![La barra de cristal, hinchada bajo el cursor, y con un fondo que se mueve y una ventana detrás](imagenes/cristal.jpg)
 
 - **La barra, la isla y el reloj de cristal los dibuja tu tarjeta gráfica,** a los hercios de tu monitor. Solo trabaja mientras algo se mueve.
 - **Se ve en directo lo que tienen detrás,** curvado: tu fondo animado y las ventanas que pasan por debajo.
-- **La barra se hincha bajo el cursor,** como una gota, y su borde ondea con la música. Cada cosa se apaga por separado.
+- **La barra se hincha bajo el cursor,** como una gota, y su borde ondea con la música, con la línea que lo rodea. Cada cosa se apaga por separado.
 
 ### Tu Alt + Tab
 
@@ -203,7 +212,17 @@ Las fotos son de la aplicación, con datos de ejemplo. En tu equipo la letra pue
 
 ## Novedades
 
-### 4.1.0, la última
+### 4.2.0, la última
+
+- La barra abre paneles de cristal: al pulsar el volumen, el reloj, la música o los datos del equipo sale el suyo, con el sonido de cada programa, el calendario y la hora de otras ciudades, o lo que gasta tu ordenador.
+- Cosas nuevas para poner en la barra: el tiempo, los controles rápidos, el temporizador, el historial del portapapeles y el hueco para archivos.
+- La línea del borde sigue la forma del cristal: el bulto del cursor y las ondas de la música.
+- La rueda sobre el icono de un programa cambia su volumen. Y puedes elegir la hora de 12 o 24, cómo sale la fecha, apagar los iconos de lo minimizado y esconder la barra con una ventana maximizada.
+- Al volver a abrir una ventana minimizada ya no parpadea en negro, y el cristal de la barra tampoco.
+- Si Windows no deja leer un fondo animado, el cristal lo copia de otra forma, en vez de verse negro.
+- Si tu antivirus quita la pieza de «Aspecto de Windows», Fluira ya no la vuelve a poner, y te lo dice en su página. Y abre cada programa una sola vez para saber cómo se llama: así, si tienes uno que el antivirus da por malo, no avisa de él sin parar.
+
+### 4.1.0
 
 - Cristal vivo: la barra, la isla y el reloj de cristal los dibuja ahora la tarjeta gráfica, y no el procesador, a los hercios de tu monitor.
 - Se ve en directo lo que tienen detrás: tu fondo animado y las ventanas que pasan por debajo. Y siguen saliendo en las capturas de pantalla.
@@ -507,8 +526,8 @@ El resultado tiene que ser igual que el `sha256` de [version.json](version.json)
 - No guarda tus notificaciones ni las manda a ningún sitio. Solo las lee si pones esa parte en la isla y le das permiso a Windows.
 - Las mascotas no miran lo que haces. Para subirse a tus ventanas solo ven dónde está cada una, no lo que hay dentro, y para dormirse, cuánto hace que
   no tocas el ratón ni el teclado.
-- No mira tu pantalla, con tres excepciones que se quedan en tu equipo: el cristal, para curvar en directo lo que tiene detrás (tu fondo
-  de pantalla y las ventanas que pasen por debajo), el Alt + Tab de Fluira, para desenfocarla mientras está abierto, y el fondo animado, que la mira un instante reducida a 48 × 27 cuadros para saber si el vídeo se ve. Nada de eso se guarda ni se manda.
+- No mira tu pantalla, con cuatro excepciones que se quedan en tu equipo: el cristal, para curvar en directo lo que tiene detrás (tu fondo
+  de pantalla y las ventanas que pasen por debajo), el Alt + Tab de Fluira, para desenfocarla mientras está abierto, la animación al cambiar de ventana, que tiene un instante la última imagen de la que vuelve de estar minimizada, y el fondo animado, que mira la pantalla un instante reducida a 48 × 27 cuadros para saber si el vídeo se ve. Nada de eso se guarda ni se manda.
 - No graba lo que suena ni escucha el micrófono. Para las olas de la barra mide cuánto suenan los graves, los medios y los agudos por tus altavoces,
   solo mientras hay una canción puesta, y no guarda nada.
 - No manda informes. Si algo no te funciona, en las páginas del fondo animado y del aspecto de Windows puedes copiar uno: lo ves tú, y no lleva
