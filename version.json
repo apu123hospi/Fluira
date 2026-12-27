@@ -1,26 +1,18 @@
 {
-  "version": "4.2.0",
-  "minimum": "4.2.0",
-  "file": "versiones/Fluira-4.2.0.exe",
-  "size": 9254912,
-  "sha256": "99df35ce905b0bb968ba3ee1c1b450d3d3fea332e15f35d33275748e865adcb6",
+  "version": "4.2.1",
+  "minimum": "4.2.1",
+  "file": "versiones/Fluira-4.2.1.exe",
+  "size": 9278976,
+  "sha256": "4b13ed1e82b640a28387cfc11548d60855e4be98a21fbcaf013a481001190afb",
   "date": "2026-12-27",
   "notes": [
-    "La barra abre paneles de cristal: al pulsar el volumen, el reloj, la música o los datos del equipo sale el suyo, con el sonido de cada programa, el calendario y la hora de otras ciudades, o lo que gasta tu ordenador.",
-    "Cosas nuevas para poner en la barra: el tiempo, los controles rápidos, el temporizador, el historial del portapapeles y el hueco para archivos.",
-    "La línea del borde sigue la forma del cristal: el bulto del cursor y las ondas de la música.",
-    "La rueda sobre el icono de un programa cambia su volumen. Y puedes elegir la hora de 12 o 24, cómo sale la fecha, apagar los iconos de lo minimizado y esconder la barra con una ventana maximizada.",
-    "Al volver a abrir una ventana minimizada ya no parpadea en negro, y el cristal de la barra tampoco.",
-    "Si Windows no deja leer un fondo animado, el cristal lo copia de otra forma, en vez de verse negro.",
-    "Si tu antivirus quita la pieza de «Aspecto de Windows», Fluira ya no la vuelve a poner, y te lo dice en su página. Y abre cada programa una sola vez para saber cómo se llama: así, si tienes uno que el antivirus da por malo, no avisa de él sin parar."
+    "El borde del cristal ya no se queda negro cuando hay una ventana tocando la barra. Fluira mira ahora por separado el fondo y cada ventana, y si Windows le da alguno en negro sin serlo, pone en su sitio lo que se ve de verdad.",
+    "La barra, la isla, los avisos y la letra en pantalla se mueven con menos trabajo: Windows ya no tiene que copiar cada imagen para enseñarla. Y los clics siguen pasando por donde no hay nada.",
+    "«Copiar informe», en Ayuda, dice de dónde saca el cristal lo que enseña, por si algo se ve mal."
   ],
   "notes_en": [
-    "The taskbar opens glass panels: click the volume, the clock, the music or the system readings to get theirs, with the sound of each app, the calendar and the time in other cities, or what your computer is using.",
-    "New things to put on the bar: the weather, quick controls, the timer, the clipboard history and the shelf for files.",
-    "The line around the edge follows the shape of the glass: the swell under the cursor and the ripples of the music.",
-    "The wheel over an app's icon changes its volume. You can also choose a 12 or 24-hour clock and how the date looks, dim the icons of minimized apps, and hide the bar with a maximized window.",
-    "Reopening a minimized window no longer flashes black, and neither does the glass of the bar.",
-    "If Windows won't let an animated wallpaper be read, the glass copies it another way instead of turning black.",
-    "If your antivirus removes the piece of \"Windows' look\", Fluira no longer puts it back, and tells you on its page. And it opens each app only once to find out its name: that way, if your antivirus considers one of them bad, it doesn't keep warning about it."
+    "The edge of the glass no longer stays black when a window touches the bar. Fluira now looks at the wallpaper and each window separately, and if Windows hands it one in black when it isn't, it puts what is really on screen in its place.",
+    "The taskbar, the island, the notices and the on-screen lyrics move with less work: Windows no longer has to copy every frame to show it. And clicks still go through wherever there is nothing.",
+    "\"Copy report\", in Help, says where the glass gets what it shows, in case something looks wrong."
   ]
 }

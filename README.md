@@ -212,7 +212,13 @@ Las fotos son de la aplicación, con datos de ejemplo. En tu equipo la letra pue
 
 ## Novedades
 
-### 4.2.0, la última
+### 4.2.1, la última
+
+- El borde del cristal ya no se queda negro cuando hay una ventana tocando la barra. Fluira mira ahora por separado el fondo y cada ventana, y si Windows le da alguno en negro sin serlo, pone en su sitio lo que se ve de verdad.
+- La barra, la isla, los avisos y la letra en pantalla se mueven con menos trabajo: Windows ya no tiene que copiar cada imagen para enseñarla. Y los clics siguen pasando por donde no hay nada.
+- «Copiar informe», en Ayuda, dice de dónde saca el cristal lo que enseña, por si algo se ve mal.
+
+### 4.2.0
 
 - La barra abre paneles de cristal: al pulsar el volumen, el reloj, la música o los datos del equipo sale el suyo, con el sonido de cada programa, el calendario y la hora de otras ciudades, o lo que gasta tu ordenador.
 - Cosas nuevas para poner en la barra: el tiempo, los controles rápidos, el temporizador, el historial del portapapeles y el hueco para archivos.

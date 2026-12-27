@@ -212,7 +212,13 @@ The pictures are from the app, with sample data. The lettering may look slightly
 
 ## What's new
 
-### 4.2.0, the latest
+### 4.2.1, the latest
+
+- The edge of the glass no longer stays black when a window touches the bar. Fluira now looks at the wallpaper and each window separately, and if Windows hands it one in black when it isn't, it puts what is really on screen in its place.
+- The taskbar, the island, the notices and the on-screen lyrics move with less work: Windows no longer has to copy every frame to show it. And clicks still go through wherever there is nothing.
+- "Copy report", in Help, says where the glass gets what it shows, in case something looks wrong.
+
+### 4.2.0
 
 - The taskbar opens glass panels: click the volume, the clock, the music or the system readings to get theirs, with the sound of each app, the calendar and the time in other cities, or what your computer is using.
 - New things to put on the bar: the weather, quick controls, the timer, the clipboard history and the shelf for files.
