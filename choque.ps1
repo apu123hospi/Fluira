@@ -8,9 +8,9 @@ public static class Choque {
       var p = new Process { StartInfo = new ProcessStartInfo("findstr.exe", "zzz") { UseShellExecute = false, CreateNoWindow = true, RedirectStandardInput = true, RedirectStandardOutput = true } };
       p.Start(); p.BeginOutputReadLine();
       var to = new StreamWriter(p.StandardInput.BaseStream, new UTF8Encoding(false)) { AutoFlush = true };
-      var turno = new object(); bool cerrado = false; string linea = new string('x', 900 + i % 700);
-      Action escribe = () => { for (int k = 0; k < 400; k++) { if (turnos) lock (turno) { if (cerrado) return; to.WriteLine(linea); } else to.WriteLine(linea); } };
-      Action cierra = () => { Thread.SpinWait(2000 + (i * 7919) % 60000); if (turnos) lock (turno) { cerrado = true; to.Dispose(); } else to.Dispose(); };
+      var turno = new object(); bool cerrado = false; string linea = new string('x', 60000 + (i * 7919) % 90000);
+      Action escribe = () => { for (int k = 0; k < 6; k++) { if (turnos) lock (turno) { if (cerrado) return; to.WriteLine(linea); } else to.WriteLine(linea); } };
+      Action cierra = () => { Thread.SpinWait((i * 104729) % 40000); if (turnos) lock (turno) { cerrado = true; to.Dispose(); } else to.Dispose(); };
       var a = Task.Run(escribe); var b = Task.Run(cierra);
       foreach (var t in new[] { a, b }) try { t.Wait(); } catch (AggregateException e) { var x = e.InnerException; if (x is IOException || x is ObjectDisposedException) continue; string m = x.GetType().Name + ": " + x.Message; int n; fallos.TryGetValue(m, out n); fallos[m] = n + 1; }
       if (!p.WaitForExit(3000)) p.Kill(); p.Dispose();
@@ -20,5 +20,7 @@ public static class Choque {
   }
 }
 "@
-"ANTES (sin turnos): " + [Choque]::Prueba(400, $false)
-"AHORA (con turnos): " + [Choque]::Prueba(400, $true)
+$fin = (Get-Date).AddSeconds(40); $n = 0; $visto = @{}
+while ((Get-Date) -lt $fin) { $n += 200; foreach ($l in [Choque]::Prueba(200, $false) -split "`n") { if ($l.Trim() -match '^\d+ x (.*)$') { $visto[$Matches[1]]++ } } }
+"ANTES (sin turnos), $n veces:"; $visto.Keys
+"AHORA (con turnos), $n veces: " + [Choque]::Prueba($n, $true)
