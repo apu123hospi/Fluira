@@ -10,4 +10,5 @@ if ($Lengua -eq 'es') {
   Stop-Process -Name explorer, StartMenuExperienceHost, SearchHost, ShellExperienceHost, ShellHost, RuntimeBroker -Force -ErrorAction SilentlyContinue
   Start-Sleep 9; & $s esconde
 }
+Stop-Process -Name SystemPropertiesPerformance, SystemPropertiesAdvanced -Force -ErrorAction SilentlyContinue
 Start-Sleep 2; & $s cristales $salida "$aqui\retratos" $Lengua

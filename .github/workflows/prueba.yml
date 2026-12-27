@@ -5,29 +5,22 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: defender
+  group: arreglos
   cancel-in-progress: true
 jobs:
   orden:
     strategy:
       fail-fast: false
       matrix:
-        parte: [r1, r2, r3, actualiza, idioma]
-        en: [windows-2025, windows-2022]
+        parte: [foto-es, foto-en]
+        en: [windows-2025]
     name: ${{ matrix.parte }}-${{ matrix.en }}
     runs-on: ${{ matrix.en }}
-    timeout-minutes: 9
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - shell: pwsh
-        if: startsWith(matrix.parte, 'r')
-        run: ./nube.ps1 Default ('${{ matrix.parte }}'.Substring(0, 1) + '-*')
-      - shell: pwsh
-        if: matrix.parte == 'actualiza'
-        run: ./efectos.ps1; ./arranque.ps1 vieja/Fluira.exe -Nueva nueva/Fluira.exe
-      - shell: pwsh
-        if: matrix.parte == 'idioma'
-        run: ./efectos.ps1; ./idioma.ps1 nueva/Fluira.exe
+        run: ./foto.ps1 ('${{ matrix.parte }}' -replace 'foto-', '')
       - uses: actions/upload-artifact@v4
         if: always()
         with:
