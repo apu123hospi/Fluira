@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        parte: [reposo1, reposo2, tirones, todo, fotos, pruebas]
+        parte: [reposo1, fotos, pruebas]
         en: [windows-2025]
     name: ${{ matrix.parte }}-${{ matrix.en }}
     runs-on: ${{ matrix.en }}

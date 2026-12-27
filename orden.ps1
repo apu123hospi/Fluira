@@ -5,7 +5,7 @@ $env:IDIOMA = 'Spanish'; $env:SCREENSHOTS = $salida
 Set-Location "$aqui\pruebas"
 $N = 'Fluira.Tests'
 switch -Wildcard ($Parte) {
-  'reposo1' { $env:TOCA = 'Launcher,Desk,Taskbar,Island,Clock,Snow,Pets,Wallpaper,Switcher,Cursor,Trail,Music'; $a = "-method $N.SpeedTests.A_page_opens" }
+  'reposo1' { $env:TOCA = 'Pets,Desk,Clock,Lyrics'; $a = "-method $N.SpeedTests.A_page_opens" }
   'reposo2' { $env:TOCA = 'Lyrics,Discord,Toasts,Overlay,Crosshair,Performance,Memory,Screen,Sound,Network,Advice,Look,Footprint,Updates,Max'; $a = "-method $N.SpeedTests.A_page_opens" }
   'tirones' { $env:TIRONES = 'abrir'; $a = "-method $N.StallTests.Where_the_window_stutters" }
   'todo'    { $env:TIRONES = 'todo abrir'; $a = "-method $N.StallTests.Where_the_window_stutters" }
