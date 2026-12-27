@@ -29,6 +29,8 @@ switch -Wildcard ($Parte) {
   'fondo'   { $a = '-method Fluira.Tests.DesktopTests.The_wallpaper_plays_behind_everything -method Fluira.Tests.DesktopTests.A_file_that_is_not_a_video_is_explained' }
   'paneles' { $a = "-class $N.BarPagesTests -class $N.GlassCanvasTests -class $N.GlassTests" }
   'barra*'  { $a = "-class $N.BarWindowsTests" }
+  'claras' { $a = "-class $N.ClearWindowTests" }
+  'letra-hz*' { $a = "-method $N.SpeedTests.Lyrics_on_the_screen_move_with_the_monitor" }
   'chico' { $a = '-method Fluira.Tests.SwitcherScreenTests.A_small_window_comes_back_where_it_stays -method Fluira.Tests.SwitcherScreenTests.A_minimized_window_comes_with_one_animation_only' }
   'cambio*' { $a = "-class $N.SwitcherScreenTests" }
   'desk1'  { $a = '-method Fluira.Tests.DesktopTests.A_pet_lives_on_the_desktop -method Fluira.Tests.DesktopTests.The_preview_has_snowballs_too -method Fluira.Tests.DesktopTests.Turning_it_off_for_a_moment_leaves_windows_as_it_was -method Fluira.Tests.DesktopTests.Opening_start_is_noticed_without_the_keyboard -method Fluira.Tests.DesktopTests.Music_widget_keeps_the_mouse_with_a_transparent_background -method Fluira.Tests.DesktopTests.The_island_tells_things_instead_of_the_toast -method Fluira.Tests.DesktopTests.Only_solid_windows_cover_the_desktop -method Fluira.Tests.DesktopTests.Cursors_are_installed_and_given_back' }
