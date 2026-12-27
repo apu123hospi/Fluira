@@ -2,7 +2,7 @@
 [Console]::OutputEncoding = [Text.Encoding]::UTF8
 $aqui = $PSScriptRoot; $salida = "$aqui\salida"; New-Item -ItemType Directory -Force $salida | Out-Null
 $env:IDIOMA = 'Spanish'; $env:SCREENSHOTS = $salida
-if ($Parte -match '^(desk|barra|dentro|iman|fondo|cambio|ritmo|previa|captura|nuevas|letra)') { & "$aqui\efectos.ps1" | Out-Null; & "$aqui\sonda\Fluira.Tests.exe" esconde }
+if ($Parte -match '^(desk|barra|paneles|dentro|iman|fondo|cambio|ritmo|previa|captura|nuevas|letra)') { & "$aqui\efectos.ps1" | Out-Null; & "$aqui\sonda\Fluira.Tests.exe" esconde }
 Set-Location "$aqui\$(if ($Parte -like '*vieja') { 'pruebas316' } else { 'pruebas' })"
 $mt = Get-ChildItem 'C:\Program Files (x86)\Windows Kits\10\bin\*\x64\mt.exe' | Select-Object -Last 1
 if ($Parte -like 'mando*') { & $mt.FullName -nologo -manifest "$aqui\fluira.manifest" '-outputresource:xunit.console.exe;#1' }
@@ -27,6 +27,7 @@ switch -Wildcard ($Parte) {
   'captura*' { $a = '-method Fluira.Tests.BarWindowsTests.A_capture_does_not_hide_the_bar'; $veces = 3 }
   'previa*' { $a = '-method Fluira.Tests.BarWindowsTests.The_preview_is_not_left_behind_start -method Fluira.Tests.BarWindowsTests.The_preview_of_several_windows_is_not_left_behind_start'; $veces = 3 }
   'fondo'   { $a = '-method Fluira.Tests.DesktopTests.The_wallpaper_plays_behind_everything -method Fluira.Tests.DesktopTests.A_file_that_is_not_a_video_is_explained' }
+  'paneles' { $a = "-class $N.BarPagesTests -class $N.GlassCanvasTests -class $N.GlassTests" }
   'barra*'  { $a = "-class $N.BarWindowsTests" }
   'cambio*' { $a = "-class $N.SwitcherScreenTests" }
   'desk1'  { $a = '-method Fluira.Tests.DesktopTests.A_pet_lives_on_the_desktop -method Fluira.Tests.DesktopTests.The_preview_has_snowballs_too -method Fluira.Tests.DesktopTests.Turning_it_off_for_a_moment_leaves_windows_as_it_was -method Fluira.Tests.DesktopTests.Opening_start_is_noticed_without_the_keyboard -method Fluira.Tests.DesktopTests.Music_widget_keeps_the_mouse_with_a_transparent_background -method Fluira.Tests.DesktopTests.The_island_tells_things_instead_of_the_toast -method Fluira.Tests.DesktopTests.Only_solid_windows_cover_the_desktop -method Fluira.Tests.DesktopTests.Cursors_are_installed_and_given_back' }

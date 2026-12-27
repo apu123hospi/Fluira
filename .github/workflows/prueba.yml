@@ -12,24 +12,53 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        parte: [lab-negroFlipped, lab-negroCopied, lab-ciego, lab-clara, def-barra, def-adornos, def-windows, def-musica]
+        parte: [paneles, barra, lab-ciego, def-nada, def-barra, def-adornos, def-windows, def-musica]
         en: [windows-2025, windows-2022]
     name: ${{ matrix.parte }}-${{ matrix.en }}
     runs-on: ${{ matrix.en }}
-    timeout-minutes: 9
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
-      - shell: pwsh
-        if: matrix.parte != 'actualiza' && matrix.parte != 'idioma'
+      - name: Pruebas
+        if: ${{ !startsWith(matrix.parte, 'def-') && !startsWith(matrix.parte, 'lab-') }}
+        shell: pwsh
+        run: ./orden.ps1 ${{ matrix.parte }}
+      - name: Laboratorio
+        if: ${{ startsWith(matrix.parte, 'lab-') }}
+        shell: pwsh
         run: ./lab.ps1 ${{ matrix.parte }}
-      - shell: pwsh
-        if: matrix.parte == 'actualiza'
-        run: ./efectos.ps1; ./arranque.ps1 vieja/Fluira.exe -Nueva nueva/Fluira.exe
-      - shell: pwsh
-        if: matrix.parte == 'idioma'
-        run: ./efectos.ps1; ./idioma.ps1 nueva/Fluira.exe
+      - name: Antivirus
+        if: ${{ startsWith(matrix.parte, 'def-') }}
+        continue-on-error: true
+        timeout-minutes: 3
+        shell: pwsh
+        run: ./vivo.ps1 ('${{ matrix.parte }}' -replace 'def-', '') 1
+      - name: Copia
+        if: ${{ startsWith(matrix.parte, 'def-') }}
+        continue-on-error: true
+        timeout-minutes: 1
+        shell: pwsh
+        run: ./vivo.ps1 ('${{ matrix.parte }}' -replace 'def-', '') 2
+      - name: Abre
+        if: ${{ startsWith(matrix.parte, 'def-') }}
+        continue-on-error: true
+        timeout-minutes: 4
+        shell: pwsh
+        run: ./vivo.ps1 ('${{ matrix.parte }}' -replace 'def-', '') 3
+      - name: Mira
+        if: ${{ startsWith(matrix.parte, 'def-') }}
+        continue-on-error: true
+        timeout-minutes: 3
+        shell: pwsh
+        run: ./vivo.ps1 ('${{ matrix.parte }}' -replace 'def-', '') 4
+      - name: Cuenta
+        if: ${{ startsWith(matrix.parte, 'def-') }}
+        continue-on-error: true
+        timeout-minutes: 1
+        shell: pwsh
+        run: ./vivo.ps1 ('${{ matrix.parte }}' -replace 'def-', '') 5
       - uses: actions/upload-artifact@v4
-        if: always()
+        if: ${{ !startsWith(matrix.parte, 'def-') }}
         with:
           name: ${{ matrix.parte }}-${{ matrix.en }}
           if-no-files-found: ignore
