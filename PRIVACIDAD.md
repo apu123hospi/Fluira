@@ -37,7 +37,7 @@ Cada cosa, solo si enciendes la función que la necesita:
 |---|---|---|
 | Al medir el ping | Cloudflare (`1.1.1.1`) | Nada tuyo |
 | Al hacer un test de red | Cloudflare o servidores de LibreSpeed | Datos de relleno, para medir la velocidad |
-| Si enciendes la letra | [LRCLIB](https://lrclib.net) | El título, el artista, el álbum y la duración de la canción |
+| Si enciendes la letra, también en grande | [LRCLIB](https://lrclib.net) | El título, el artista, el álbum y la duración de la canción |
 | Si eliges una ciudad para ver el tiempo | El [Instituto Meteorológico de Noruega](https://docs.api.met.no/doc/TermsOfService) | Las coordenadas aproximadas de esa ciudad. El nombre que buscas no sale de tu equipo |
 | Si conectas Discord | Discord | El permiso que le das, y lo que pulses: silenciarte, la cámara, transmitir, colgar, el volumen de alguien o tus ajustes de voz |
 | Al buscar actualizaciones, solo en la de GitHub | GitHub | Nada tuyo |
@@ -92,7 +92,7 @@ Each one, only if you turn on the feature that needs it:
 |---|---|---|
 | When measuring ping | Cloudflare (`1.1.1.1`) | Nothing of yours |
 | When running a network test | Cloudflare or LibreSpeed servers | Filler data, to measure speed |
-| If you turn on lyrics | [LRCLIB](https://lrclib.net) | The title, artist, album and length of the song |
+| If you turn on lyrics, big ones included | [LRCLIB](https://lrclib.net) | The title, artist, album and length of the song |
 | If you pick a city to see the weather | The [Norwegian Meteorological Institute](https://docs.api.met.no/doc/TermsOfService) | The approximate coordinates of that city. The name you search for never leaves your PC |
 | If you connect Discord | Discord | The permission you grant, and what you press: mute, camera, screen sharing, hang up, someone's volume or your voice settings |
 | When looking for updates, only in the GitHub edition | GitHub | Nothing of yours |

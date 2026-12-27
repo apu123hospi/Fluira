@@ -156,6 +156,12 @@ Las cuatro fotos grandes son de un Windows de verdad.
   estorba.
 - **Letra.** Al ritmo de la canción, por la pantalla, en el widget o en la barra de tareas. Se mueve a los hercios de tu monitor.
 
+![La letra en grande llenando el fondo del escritorio, con sus cinco diseños](imagenes/letra.jpg)
+
+- **Letra en grande.** Llena el fondo de tu escritorio, detrás de los iconos, con palabras enormes que entran según se cantan. Cada canción sale con su
+  diseño y con los colores de su carátula, o eliges tú los dos.
+- **Solo mientras suena.** Al parar la música vuelve tu fondo, también el animado de Fluira. Con el escritorio tapado o jugando, se para.
+
 ### Cursores y rastros
 
 ![La página de los cursores y los rastros que puede dejar el ratón](imagenes/cursor.jpg)
@@ -186,7 +192,16 @@ Las fotos son de la aplicación, con datos de ejemplo. En tu equipo la letra pue
 
 ## Novedades
 
-### 3.17.1, la última
+### 3.18.0, la última
+
+- «Letra en grande»: la letra de lo que suena llena el fondo de tu escritorio, detrás de los iconos, con palabras enormes que entran según se cantan. Cada canción sale con su diseño y con los colores de su carátula. Está en Música, en «En grande».
+- Al parar la música vuelve tu fondo, también el animado de Fluira. Con el escritorio tapado o jugando, se para.
+- Personalizar da para mucho más: más diseños, más formas y animaciones, más widgets y mascotas a la vez, y los colores que quieras.
+- De cada cosa puedes guardar tus propios diseños.
+- Dos estilos completos nuevos en «Mi escritorio»: Burbujas y Muelle.
+- Los widgets que pegas al borde de abajo vuelven a quedar en su sitio después de quitar la barra de Fluira.
+
+### 3.17.1
 
 - «Mi escritorio» enseña también el fondo de Wallpaper Engine y de otros programas parecidos. Antes salía el de Windows.
 - En la fila de arriba, el color de la página elegida ya no se queda más abajo que su botón.
@@ -478,7 +493,7 @@ El resultado tiene que ser igual que el `sha256` de [version.json](version.json)
 | Al buscar actualizaciones | GitHub, este repositorio | Nada tuyo |
 | Al medir el ping | Cloudflare (`1.1.1.1`) | Nada tuyo |
 | Al hacer un test de red | Cloudflare o servidores de LibreSpeed | Datos de relleno, para medir la velocidad |
-| Si enciendes la letra | [LRCLIB](https://lrclib.net) | El título, el artista, el álbum y la duración de la canción |
+| Si enciendes la letra, también en grande | [LRCLIB](https://lrclib.net) | El título, el artista, el álbum y la duración de la canción |
 | Si eliges una ciudad para ver el tiempo | El [Instituto Meteorológico de Noruega](https://docs.api.met.no/doc/TermsOfService) | Las coordenadas aproximadas de esa ciudad. El nombre que buscas no sale de tu equipo. No usa tu ubicación |
 | Si conectas Discord | Discord | El permiso que le das, y lo que pulses: silenciarte, la cámara, transmitir, colgar, el volumen de alguien o tus ajustes de voz. Para la cámara y transmitir te pide otro permiso la primera vez |
 

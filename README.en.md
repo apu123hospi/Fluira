@@ -155,6 +155,13 @@ The four big pictures are from a real Windows.
   the way.
 - **Lyrics.** In time with the song, on the screen, in the widget or on the taskbar. They move at your monitor's refresh rate.
 
+![Big lyrics filling the desktop background, in all five designs](imagenes/letra.en.jpg)
+
+- **Big lyrics.** They fill your desktop background, behind the icons, with huge words that come in as they're sung. Each song gets its own design, in
+  the colors of its cover, or you choose both.
+- **Only while music plays.** When it stops, your wallpaper comes back, including the animated one from Fluira. It pauses while the desktop is covered or
+  you're playing a game.
+
 ### Cursors and trails
 
 ![The cursor page and the trails the mouse can leave](imagenes/cursor.en.jpg)
@@ -185,7 +192,16 @@ The pictures are from the app, with sample data. The lettering may look slightly
 
 ## What's new
 
-### 3.17.1, the latest
+### 3.18.0, the latest
+
+- "Big lyrics": the lyrics of what's playing fill your desktop background, behind the icons, with huge words that come in as they're sung. Each song gets its own design, in the colors of its cover. It's in Music, under "Big".
+- When the music stops, your wallpaper comes back, including the animated one from Fluira. It pauses while the desktop is covered or you're playing a game.
+- There's a lot more to customize: more designs, more shapes and animations, more widgets and pets at once, and any colors you like.
+- You can save your own designs for each thing.
+- Two new whole styles in "My desktop": Bubbles and Dock.
+- Widgets you snap to the bottom edge sit where they should again after you turn off the Fluira taskbar.
+
+### 3.17.1
 
 - "My desktop" also shows the wallpaper from Wallpaper Engine and similar programs. Before, it showed the one from Windows.
 - In the top row, the color of the chosen page no longer stays lower than its button.
@@ -454,7 +470,7 @@ The result has to match the `sha256` in [version.json](version.json), ignoring u
 | Looking for updates | GitHub, this repository | Nothing of yours |
 | Measuring ping | Cloudflare (`1.1.1.1`) | Nothing of yours |
 | Running a network test | Cloudflare or LibreSpeed servers | Filler data, to measure the speed |
-| If you turn on lyrics | [LRCLIB](https://lrclib.net) | The song's title, artist, album and length |
+| If you turn on lyrics, big ones included | [LRCLIB](https://lrclib.net) | The song's title, artist, album and length |
 | If you pick a city to see the weather | The [Norwegian Meteorological Institute](https://docs.api.met.no/doc/TermsOfService) | The approximate coordinates of that city. The name you search for never leaves your PC. It doesn't use your location |
 | If you connect Discord | Discord | The permission you give it, and what you press: mute, camera, going live, hanging up, someone's volume or your voice settings. For the camera and going live it asks for another permission the first time |
 
