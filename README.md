@@ -65,6 +65,14 @@ Cada cosa se enciende por separado y se ve antes de ponerla. Casi todo trae dise
 - **El botón de Inicio, como quieras:** con siete dibujos, o con una imagen tuya. Y el buscador, con una lupa o con su cuadro.
 - **Los iconos de los demás programas**, dentro de la flecha o a la vista. Al pasar por una aplicación ves cómo está su ventana.
 
+### Cristal vivo
+
+![La barra de cristal, hinchada bajo el cursor, y con un fondo que se mueve y una ventana detrás](imagenes/cristal.jpg)
+
+- **La barra, la isla y el reloj de cristal los dibuja tu tarjeta gráfica,** a los hercios de tu monitor. Solo trabaja mientras algo se mueve.
+- **Se ve en directo lo que tienen detrás,** curvado: tu fondo animado y las ventanas que pasan por debajo.
+- **La barra se hincha bajo el cursor,** como una gota, y su borde ondea con la música. Cada cosa se apaga por separado.
+
 ### Tu Alt + Tab
 
 ![Seis de los diez diseños del Alt + Tab](imagenes/alt-tab.jpg)
@@ -195,7 +203,14 @@ Las fotos son de la aplicación, con datos de ejemplo. En tu equipo la letra pue
 
 ## Novedades
 
-### 4.0.0, la última
+### 4.1.0, la última
+
+- Cristal vivo: la barra, la isla y el reloj de cristal los dibuja ahora la tarjeta gráfica, y no el procesador, a los hercios de tu monitor.
+- Se ve en directo lo que tienen detrás: tu fondo animado y las ventanas que pasan por debajo. Y siguen saliendo en las capturas de pantalla.
+- La barra de cristal se hincha bajo el cursor, como una gota, y su borde ondea con la música.
+- Se apaga donde eliges cada cristal, en «Cristal vivo». En Windows 10, lo de detrás se mira menos veces por segundo.
+
+### 4.0.0
 
 - Fluira habla diez idiomas más: portugués, francés, alemán, italiano, polaco, turco, ruso, chino simplificado, japonés y coreano. Con el
   español y el inglés, ya son doce.
@@ -492,8 +507,8 @@ El resultado tiene que ser igual que el `sha256` de [version.json](version.json)
 - No guarda tus notificaciones ni las manda a ningún sitio. Solo las lee si pones esa parte en la isla y le das permiso a Windows.
 - Las mascotas no miran lo que haces. Para subirse a tus ventanas solo ven dónde está cada una, no lo que hay dentro, y para dormirse, cuánto hace que
   no tocas el ratón ni el teclado.
-- No mira tu pantalla, con tres excepciones que se quedan en tu equipo: el cristal, para curvar lo que tiene detrás (el de la barra, solo tu fondo de
-  pantalla), el Alt + Tab de Fluira, para desenfocarla mientras está abierto, y el fondo animado, que la mira un instante reducida a 48 × 27 cuadros para saber si el vídeo se ve. Nada de eso se guarda ni se manda.
+- No mira tu pantalla, con tres excepciones que se quedan en tu equipo: el cristal, para curvar en directo lo que tiene detrás (tu fondo
+  de pantalla y las ventanas que pasen por debajo), el Alt + Tab de Fluira, para desenfocarla mientras está abierto, y el fondo animado, que la mira un instante reducida a 48 × 27 cuadros para saber si el vídeo se ve. Nada de eso se guarda ni se manda.
 - No graba lo que suena ni escucha el micrófono. Para las olas de la barra mide cuánto suenan los graves, los medios y los agudos por tus altavoces,
   solo mientras hay una canción puesta, y no guarda nada.
 - No manda informes. Si algo no te funciona, en las páginas del fondo animado y del aspecto de Windows puedes copiar uno: lo ves tú, y no lleva

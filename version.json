@@ -1,18 +1,20 @@
 {
-  "version": "4.0.0",
-  "minimum": "4.0.0",
-  "file": "versiones/Fluira-4.0.0.exe",
-  "size": 9103872,
-  "sha256": "64f2b3eb33e2cd1b2a2b92cd3a05f0570642ede2d58e748db386214d284271ae",
+  "version": "4.1.0",
+  "minimum": "4.1.0",
+  "file": "versiones/Fluira-4.1.0.exe",
+  "size": 9180160,
+  "sha256": "09194709203d2d1bcb465327b6a115b8d0f55ee3b9cb837709ce1537a71e6bd3",
   "date": "2026-12-27",
   "notes": [
-    "Fluira habla diez idiomas más: portugués, francés, alemán, italiano, polaco, turco, ruso, chino simplificado, japonés y coreano. Con el español y el inglés, ya son doce.",
-    "Sale en el idioma de tu Windows. Si prefieres otro, elígelo en «Aspecto», en «Idioma».",
-    "Las fechas y el reloj con palabras se escriben como en cada idioma, y el buscador de Fluira también funciona en todos."
+    "Cristal vivo: la barra, la isla y el reloj de cristal los dibuja ahora la tarjeta gráfica, y no el procesador, a los hercios de tu monitor.",
+    "Se ve en directo lo que tienen detrás: tu fondo animado y las ventanas que pasan por debajo. Y siguen saliendo en las capturas de pantalla.",
+    "La barra de cristal se hincha bajo el cursor, como una gota, y su borde ondea con la música.",
+    "Se apaga donde eliges cada cristal, en «Cristal vivo». En Windows 10, lo de detrás se mira menos veces por segundo."
   ],
   "notes_en": [
-    "Fluira speaks ten more languages: Portuguese, French, German, Italian, Polish, Turkish, Russian, Simplified Chinese, Japanese and Korean. With Spanish and English, that makes twelve.",
-    "It starts out in the language of your Windows. If you prefer another one, choose it in \"Appearance\", under \"Language\".",
-    "Dates and the clock in words are written the way each language does it, and Fluira's search works in all of them."
+    "Live glass: the glass bar, island and clock are now drawn by the graphics card, not the processor, at your monitor's refresh rate.",
+    "You see live what's behind them: your animated wallpaper and the windows passing underneath. And they still show up in screenshots.",
+    "The glass bar swells under the cursor, like a drop, and its edge ripples with the music.",
+    "You can turn it off where you choose each glass, in \"Live glass\". On Windows 10, what's behind is refreshed fewer times per second."
   ]
 }

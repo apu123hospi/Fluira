@@ -63,6 +63,14 @@ You turn on each thing separately, and see it before you apply it. Almost everyt
 - **The Start button, your way:** with seven drawings, or a picture of yours. And Search, as a magnifying glass or with its box.
 - **Other programs' icons**, inside the arrow or in sight. Rest the mouse on an app to see its window.
 
+### Live glass
+
+![The glass taskbar, swollen under the cursor, and with a moving wallpaper and a window behind it](imagenes/cristal.en.jpg)
+
+- **Your graphics card draws the glass taskbar, island and clock,** at your monitor's refresh rate. It only works while something moves.
+- **You see live what's behind them,** bent: your animated wallpaper and the windows passing underneath.
+- **The taskbar swells under the cursor,** like a drop, and its edge ripples with the music. Each can be turned off separately.
+
 ### Your Alt + Tab
 
 ![Six of the ten Alt + Tab designs](imagenes/alt-tab.en.jpg)
@@ -195,7 +203,14 @@ The pictures are from the app, with sample data. The lettering may look slightly
 
 ## What's new
 
-### 4.0.0, the latest
+### 4.1.0, the latest
+
+- Live glass: the glass taskbar, island and clock are now drawn by the graphics card, not the processor, at your monitor's refresh rate.
+- You see live what's behind them: your animated wallpaper and the windows passing underneath. And they still show up in screenshots.
+- The glass taskbar swells under the cursor, like a drop, and its edge ripples with the music.
+- You can turn it off where you choose each glass, in "Live glass". On Windows 10, what's behind is refreshed fewer times per second.
+
+### 4.0.0
 
 - Fluira speaks ten more languages: Portuguese, French, German, Italian, Polish, Turkish, Russian, Simplified Chinese, Japanese and Korean.
   With Spanish and English, that makes twelve.
@@ -468,7 +483,7 @@ The result has to match the `sha256` in [version.json](version.json), ignoring u
 - It doesn't store your notifications or send them anywhere. It only reads them if you put that part on the island and allow it in Windows.
 - The pets don't watch what you do. To climb onto your windows they only see where each one is, not what's inside, and to fall asleep, how long it's been
   since you touched the mouse or keyboard.
-- It doesn't look at your screen, with three exceptions that stay on your PC: glass, to bend what is behind it (on the taskbar, only your wallpaper),
+- It doesn't look at your screen, with three exceptions that stay on your PC: glass, to bend, live, what is behind it (your wallpaper and the windows passing underneath),
   Fluira's Alt + Tab, to blur it while it is open, and the live wallpaper, which looks at the screen for an instant, reduced to 48 × 27 squares, to know whether the video can be seen. None of that is
   stored or sent.
 - It doesn't record what is playing or listen to the microphone. For the waves on the taskbar it measures how loud the low, middle and high tones are on
