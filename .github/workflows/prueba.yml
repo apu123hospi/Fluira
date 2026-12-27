@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        parte: [paneles, barra, lab-ciego, def-nada, def-barra, def-adornos, def-windows, def-musica]
+        parte: [def-control, def-nada, sin-nada, lab-ciego, paneles, barra]
         en: [windows-2025, windows-2022]
     name: ${{ matrix.parte }}-${{ matrix.en }}
     runs-on: ${{ matrix.en }}
@@ -32,33 +32,51 @@ jobs:
         continue-on-error: true
         timeout-minutes: 3
         shell: pwsh
-        run: ./vivo.ps1 ('${{ matrix.parte }}' -replace 'def-', '') 1
+        run: ./vivo.ps1 nada 1
       - name: Copia
-        if: ${{ startsWith(matrix.parte, 'def-') }}
+        if: ${{ startsWith(matrix.parte, 'def-') || startsWith(matrix.parte, 'sin-') }}
         continue-on-error: true
         timeout-minutes: 1
         shell: pwsh
-        run: ./vivo.ps1 ('${{ matrix.parte }}' -replace 'def-', '') 2
-      - name: Abre
-        if: ${{ startsWith(matrix.parte, 'def-') }}
+        run: ./vivo.ps1 ('${{ matrix.parte }}' -replace '^(def|sin)-', '') 2
+      - name: Abre10
+        if: ${{ startsWith(matrix.parte, 'def-') || startsWith(matrix.parte, 'sin-') }}
         continue-on-error: true
-        timeout-minutes: 4
+        timeout-minutes: 2
         shell: pwsh
-        run: ./vivo.ps1 ('${{ matrix.parte }}' -replace 'def-', '') 3
+        run: ./abre.ps1 '${{ matrix.parte }}' 10
+      - name: Abre25
+        if: ${{ startsWith(matrix.parte, 'def-') || startsWith(matrix.parte, 'sin-') }}
+        continue-on-error: true
+        timeout-minutes: 2
+        shell: pwsh
+        run: ./abre.ps1 '${{ matrix.parte }}' 25
+      - name: Abre45
+        if: ${{ startsWith(matrix.parte, 'def-') || startsWith(matrix.parte, 'sin-') }}
+        continue-on-error: true
+        timeout-minutes: 2
+        shell: pwsh
+        run: ./abre.ps1 '${{ matrix.parte }}' 45
+      - name: Abre80
+        if: ${{ startsWith(matrix.parte, 'def-') || startsWith(matrix.parte, 'sin-') }}
+        continue-on-error: true
+        timeout-minutes: 2
+        shell: pwsh
+        run: ./abre.ps1 '${{ matrix.parte }}' 80
       - name: Mira
         if: ${{ startsWith(matrix.parte, 'def-') }}
         continue-on-error: true
         timeout-minutes: 3
         shell: pwsh
-        run: ./vivo.ps1 ('${{ matrix.parte }}' -replace 'def-', '') 4
+        run: ./vivo.ps1 nada 4
       - name: Cuenta
         if: ${{ startsWith(matrix.parte, 'def-') }}
         continue-on-error: true
         timeout-minutes: 1
         shell: pwsh
-        run: ./vivo.ps1 ('${{ matrix.parte }}' -replace 'def-', '') 5
+        run: ./vivo.ps1 nada 5
       - uses: actions/upload-artifact@v4
-        if: ${{ !startsWith(matrix.parte, 'def-') }}
+        if: ${{ !startsWith(matrix.parte, 'def-') && !startsWith(matrix.parte, 'sin-') }}
         with:
           name: ${{ matrix.parte }}-${{ matrix.en }}
           if-no-files-found: ignore
