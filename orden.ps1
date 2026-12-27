@@ -29,6 +29,7 @@ switch -Wildcard ($Parte) {
   'fondo'   { $a = '-method Fluira.Tests.DesktopTests.The_wallpaper_plays_behind_everything -method Fluira.Tests.DesktopTests.A_file_that_is_not_a_video_is_explained' }
   'paneles' { $a = "-class $N.BarPagesTests -class $N.GlassCanvasTests -class $N.GlassTests" }
   'barra*'  { $a = "-class $N.BarWindowsTests" }
+  'isla*' { $a = '-method Fluira.Tests.DesktopTests.The_island_opens_under_the_mouse_and_does_not_get_in_the_way'; $veces = 3 }
   'claras' { $a = "-class $N.ClearWindowTests" }
   'letra-hz*' { $a = "-method $N.SpeedTests.Lyrics_on_the_screen_move_with_the_monitor" }
   'chico' { $a = '-method Fluira.Tests.SwitcherScreenTests.A_small_window_comes_back_where_it_stays -method Fluira.Tests.SwitcherScreenTests.A_minimized_window_comes_with_one_animation_only' }

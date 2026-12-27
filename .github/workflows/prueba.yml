@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        parte: [barra2, captura2, previa2, desk2b, paneles, resto]
+        parte: [isla1, desk1, desk2, desk3, desk4, desk6, nuevas]
         en: [windows-2025, windows-2022]
     name: ${{ matrix.parte }}-${{ matrix.en }}
     runs-on: ${{ matrix.en }}
