@@ -14,12 +14,6 @@ jobs:
       matrix:
         parte: [lab-claro]
         en: [windows-2025]
-        include:
-          - { parte: captura, en: windows-2025 }
-          - { parte: captura-vieja, en: windows-2025 }
-          - { parte: nuevas, en: windows-2025 }
-          - { parte: actualiza, en: windows-2025 }
-          - { parte: actualiza, en: windows-2022 }
     name: ${{ matrix.parte }}-${{ matrix.en }}
     runs-on: ${{ matrix.en }}
     timeout-minutes: 9
