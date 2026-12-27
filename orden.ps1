@@ -1,12 +1,12 @@
-param([string] $Parte)
+﻿param([string] $Parte)
 [Console]::OutputEncoding = [Text.Encoding]::UTF8
 $aqui = $PSScriptRoot; $salida = "$aqui\salida"; New-Item -ItemType Directory -Force $salida | Out-Null
 $env:IDIOMA = 'Spanish'
 $que = switch ($Parte) {
   'piezas' { '', '-method Fluira.Tests.SpeedTests.Something_that_moves_spends' }
-  'relojes' { 'Nada,Reloj,Isla,Barra', '-method Fluira.Tests.SpeedTests.Things_on_the_desktop_spend' }
-  'mascotas' { 'Una mascota,Seis mascotas', '-method Fluira.Tests.SpeedTests.Things_on_the_desktop_spend' }
-  'nieve' { 'Nieve,Todo', '-method Fluira.Tests.SpeedTests.Things_on_the_desktop_spend' }
+  'relojes' { 'Seis mascotas', '-method Fluira.Tests.SpeedTests.Things_on_the_desktop_spend' }
+  'mascotas' { 'Una mascota,Una mascota pixelada', '-method Fluira.Tests.SpeedTests.Things_on_the_desktop_spend' }
+  'nieve' { 'Todo,Isla', '-method Fluira.Tests.SpeedTests.Things_on_the_desktop_spend' }
 }
 $env:MIDE = $que[0]
 Copy-Item "$aqui\pruebas" "$aqui\viejas" -Recurse; Copy-Item "$aqui\antes\*" "$aqui\viejas" -Force
