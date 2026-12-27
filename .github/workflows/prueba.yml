@@ -12,8 +12,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        parte: [temas, tema-Steampunk, tema-Clay, tema-Collage, tema-Blueprint, tema-Notebook, tema-CutPaper, paginas, toque, chico, cambio]
-        en: [windows-2025]
+        parte: [barra3, barra4, limites, captura3, previa3]
+        en: [windows-2025, windows-2022]
     name: ${{ matrix.parte }}-${{ matrix.en }}
     runs-on: ${{ matrix.en }}
     timeout-minutes: 12
