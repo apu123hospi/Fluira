@@ -1,0 +1,23 @@
+name: Prueba en Windows
+on:
+  push:
+    branches: [prueba-windows]
+permissions:
+  contents: read
+concurrency:
+  group: arreglos
+  cancel-in-progress: true
+jobs:
+  orden:
+    strategy:
+      fail-fast: false
+      matrix:
+        parte: [todo, barra, adornos, windows, musica]
+        en: [windows-2025, windows-2022]
+    name: ${{ matrix.parte }}-${{ matrix.en }}
+    runs-on: ${{ matrix.en }}
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - shell: pwsh
+        run: ./vivo.ps1 ${{ matrix.parte }}
