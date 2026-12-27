@@ -1,0 +1,40 @@
+name: Prueba en Windows
+on:
+  push:
+    branches: [prueba-windows]
+permissions:
+  contents: read
+concurrency:
+  group: arreglos
+  cancel-in-progress: true
+jobs:
+  orden:
+    strategy:
+      fail-fast: false
+      matrix:
+        parte: [letra, nuevas, limites, resto, iman, barra, cambio, dentro, desk1, desk2, desk3, desk4, desk5, desk6, actualiza]
+        en: [windows-2025]
+        include:
+          - { parte: letra, en: windows-2022 }
+          - { parte: desk1, en: windows-2022 }
+          - { parte: actualiza, en: windows-2022 }
+    name: ${{ matrix.parte }}-${{ matrix.en }}
+    runs-on: ${{ matrix.en }}
+    timeout-minutes: 9
+    steps:
+      - uses: actions/checkout@v4
+      - shell: pwsh
+        if: matrix.parte != 'actualiza' && matrix.parte != 'idioma'
+        run: ./orden.ps1 ${{ matrix.parte }}
+      - shell: pwsh
+        if: matrix.parte == 'actualiza'
+        run: ./efectos.ps1; ./arranque.ps1 vieja/Fluira.exe -Nueva nueva/Fluira.exe
+      - shell: pwsh
+        if: matrix.parte == 'idioma'
+        run: ./efectos.ps1; ./idioma.ps1 nueva/Fluira.exe
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ${{ matrix.parte }}-${{ matrix.en }}
+          if-no-files-found: ignore
+          path: salida
