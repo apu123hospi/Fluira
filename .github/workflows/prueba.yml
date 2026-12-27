@@ -12,8 +12,17 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        parte: [lab-vestir]
+        parte: [letra, resto, limites, dentro, paginas, toque, barra, cambio, desk1, desk3, desk4]
         en: [windows-2025]
+        include:
+          - { parte: letra, en: windows-2022 }
+          - { parte: limites, en: windows-2022 }
+          - { parte: dentro, en: windows-2022 }
+          - { parte: barra, en: windows-2022 }
+          - { parte: temas, en: windows-2025 }
+          - { parte: nuevas, en: windows-2025 }
+          - { parte: actualiza, en: windows-2025 }
+          - { parte: actualiza, en: windows-2022 }
     name: ${{ matrix.parte }}-${{ matrix.en }}
     runs-on: ${{ matrix.en }}
     timeout-minutes: 9
@@ -21,7 +30,7 @@ jobs:
       - uses: actions/checkout@v4
       - shell: pwsh
         if: matrix.parte != 'actualiza' && matrix.parte != 'idioma'
-        run: ./lab.ps1 ${{ matrix.parte }}
+        run: ./orden.ps1 ${{ matrix.parte }}
       - shell: pwsh
         if: matrix.parte == 'actualiza'
         run: ./efectos.ps1; ./arranque.ps1 vieja/Fluira.exe -Nueva nueva/Fluira.exe
