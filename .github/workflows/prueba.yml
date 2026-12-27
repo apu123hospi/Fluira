@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        parte: [desk1, desk2, desk3, desk4, desk5, desk6, barra, dentro, fotos-es, fotos-en, actualiza]
+        parte: [mando-nueva, mando-vieja, iman-nueva, iman-vieja, fondo, barra, cambio, actualiza, idioma]
         en: [windows-2025]
     name: ${{ matrix.parte }}-${{ matrix.en }}
     runs-on: ${{ matrix.en }}
@@ -20,11 +20,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - shell: pwsh
-        if: matrix.parte != 'actualiza'
+        if: matrix.parte != 'actualiza' && matrix.parte != 'idioma'
         run: ./orden.ps1 ${{ matrix.parte }}
       - shell: pwsh
         if: matrix.parte == 'actualiza'
         run: ./efectos.ps1; ./arranque.ps1 vieja/Fluira.exe -Nueva nueva/Fluira.exe
+      - shell: pwsh
+        if: matrix.parte == 'idioma'
+        run: ./efectos.ps1; ./idioma.ps1 nueva/Fluira.exe
       - uses: actions/upload-artifact@v4
         if: always()
         with:
