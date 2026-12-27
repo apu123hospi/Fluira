@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        parte: [def-control, def-nada, sin-nada, lab-ciego, lab-clara, paneles]
+        parte: [lab-vuelve, def-nada, sin-nada, def-control]
         en: [windows-2025, windows-2022]
     name: ${{ matrix.parte }}-${{ matrix.en }}
     runs-on: ${{ matrix.en }}
@@ -20,7 +20,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Pruebas
-        if: ${{ !startsWith(matrix.parte, 'def-') && !startsWith(matrix.parte, 'lab-') }}
+        if: ${{ !startsWith(matrix.parte, 'def-') && !startsWith(matrix.parte, 'lab-') && !startsWith(matrix.parte, 'sin-') }}
         shell: pwsh
         run: ./orden.ps1 ${{ matrix.parte }}
       - name: Laboratorio

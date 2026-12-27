@@ -4,7 +4,7 @@ param([string] $Parte, [int] $Rato)
 $a = "$env:USERPROFILE\Downloads\Fluira\Fluira.exe"
 if ($Parte -like '*control') { $a = "$env:windir\System32\charmap.exe" }
 if (-not (Test-Path $a)) { 'YA NO ESTA'; [Environment]::Exit(0) }
-$como = New-Object Diagnostics.ProcessStartInfo $a; $como.UseShellExecute = $true
+$como = New-Object Diagnostics.ProcessStartInfo $a; $como.UseShellExecute = $false
 $p = [Diagnostics.Process]::Start($como); $antes = 0; $reloj = [Diagnostics.Stopwatch]::StartNew()
 while ($reloj.Elapsed.TotalSeconds -lt $Rato -and -not $p.HasExited) {
   Start-Sleep 2; $p.Refresh()
