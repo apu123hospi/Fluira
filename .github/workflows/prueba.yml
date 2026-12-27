@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        parte: [lab-vuelve, cambio, barra, desk5]
+        parte: [def-c-nada, def-c-barra, def-c-adornos, def-c-windows, def-c-musica]
         en: [windows-2025, windows-2022]
     name: ${{ matrix.parte }}-${{ matrix.en }}
     runs-on: ${{ matrix.en }}
@@ -38,7 +38,7 @@ jobs:
         continue-on-error: true
         timeout-minutes: 1
         shell: pwsh
-        run: ./vivo.ps1 ('${{ matrix.parte }}' -replace '^(def|sin)-', '') 2
+        run: ./vivo.ps1 ('${{ matrix.parte }}' -replace '^(def|sin)-(c-)?', '') 2
       - name: Abre10
         if: ${{ startsWith(matrix.parte, 'def-') || startsWith(matrix.parte, 'sin-') }}
         continue-on-error: true
@@ -52,13 +52,13 @@ jobs:
         shell: pwsh
         run: ./abre.ps1 '${{ matrix.parte }}' 25
       - name: Abre45
-        if: ${{ startsWith(matrix.parte, 'def-') || startsWith(matrix.parte, 'sin-') }}
+        if: ${{ (startsWith(matrix.parte, 'def-') && !startsWith(matrix.parte, 'def-c-')) || startsWith(matrix.parte, 'sin-') }}
         continue-on-error: true
         timeout-minutes: 2
         shell: pwsh
         run: ./abre.ps1 '${{ matrix.parte }}' 45
       - name: Abre80
-        if: ${{ startsWith(matrix.parte, 'def-') || startsWith(matrix.parte, 'sin-') }}
+        if: ${{ (startsWith(matrix.parte, 'def-') && !startsWith(matrix.parte, 'def-c-')) || startsWith(matrix.parte, 'sin-') }}
         continue-on-error: true
         timeout-minutes: 2
         shell: pwsh

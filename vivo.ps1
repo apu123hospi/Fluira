@@ -59,6 +59,9 @@ if ($Paso -in 0, 5) {
 Start-Sleep 10
 Get-MpThreatDetection -ErrorAction SilentlyContinue | ForEach-Object { $d = $_; "DETECTADO $((Get-MpThreat -ThreatID $d.ThreatID -ErrorAction SilentlyContinue).ThreatName) | $($d.ProcessName) | $($d.Resources -join ' ')" }
 Get-WinEvent -FilterHashtable @{ LogName = 'Microsoft-Windows-Windows Defender/Operational'; Id = 1006, 1015, 1116, 1117, 1121, 1122, 1123, 1124, 1127; StartTime = (Get-Item "$env:TEMP\desde.txt").LastWriteTime } -ErrorAction SilentlyContinue | Select-Object -First 10 | ForEach-Object { "AVISO $($_.Id) $(($_.Message -replace '\s+', ' ').Substring(0, [Math]::Min(500, ($_.Message -replace '\s+', ' ').Length)))" }
+Get-WinEvent -LogName 'Microsoft-Windows-Windows Defender/Operational' -MaxEvents 25 -ErrorAction SilentlyContinue | ForEach-Object { "SUCESO $($_.TimeCreated.ToString('HH:mm:ss')) $($_.Id): " + (($_.Message -split "`n")[0..2] -join ' ').Trim() }
+Get-ChildItem "$env:LOCALAPPDATA\Fluira" -File -ErrorAction SilentlyContinue | ForEach-Object { "ARCHIVO $($_.Name) $($_.Length)" }
+Get-NetTCPConnection -State Established -ErrorAction SilentlyContinue | Group-Object OwningProcess | ForEach-Object { "CONEXIONES $((Get-Process -Id $_.Name -ErrorAction SilentlyContinue).ProcessName) $($_.Count)" }
 '== fin'
 
 }
