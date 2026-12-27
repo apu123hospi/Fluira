@@ -31,6 +31,16 @@ Fluira ya está enviada a Microsoft y espera su revisión. Cuando salga, el enla
 
 Cada cosa se enciende por separado y se ve antes de ponerla. Casi todo trae diseños hechos que puedes cambiar y guardar con tu nombre.
 
+### Todo, desde una ventana
+
+![La ventana de Fluira: el lanzador con sus carátulas, y «Mi escritorio» con todo lo que hay puesto](imagenes/ventana.jpg)
+
+- **Se abre con tus juegos y aplicaciones,** con su carátula. Lo demás va por grupos, con sus iconos.
+- **«Mi escritorio»** enseña en pequeño lo que tienes encendido, en su sitio. Pulsa cualquier cosa y vas a su página.
+- **Estilos completos:** la barra, la isla, el reloj, la música, la letra, el rastro y la nieve cambian de una vez y a juego. Se deshace con un clic.
+- **Un buscador** de todo lo que se puede cambiar, con Ctrl + K.
+- **Un botón para apagarla un momento,** junto al logo. Lo quita todo sin cerrarla, y al encenderla vuelve como estaba.
+
 ### Una isla con todo a mano
 
 ![Ocho de las partes de la isla abierta, y cuatro modelos en reposo](imagenes/isla.jpg)
@@ -144,7 +154,7 @@ Las cuatro fotos grandes son de un Windows de verdad.
 
 - **Widget de música.** Lo que suena en Spotify, el navegador o cualquier reproductor. Se arrastra, se pega a los bordes y se oculta unos segundos si te
   estorba.
-- **Letra.** Al ritmo de la canción, por la pantalla, en el widget o en la barra de tareas.
+- **Letra.** Al ritmo de la canción, por la pantalla, en el widget o en la barra de tareas. Se mueve a los hercios de tu monitor.
 
 ### Cursores y rastros
 
@@ -168,7 +178,7 @@ Las cuatro fotos grandes son de un Windows de verdad.
 
 ### Su aspecto
 
-![Los seis temas hechos a mano, en la página Rendimiento](imagenes/temas.jpg)
+![Los seis temas hechos a mano, en «Mi escritorio»](imagenes/temas.jpg)
 
 Siete temas para la ventana de Fluira: el original, claro, oscuro o de cristal, y seis que parecen de latón, de plastilina o de papel.
 
@@ -176,7 +186,17 @@ Las fotos son de la aplicación, con datos de ejemplo. En tu equipo la letra pue
 
 ## Novedades
 
-### 3.16.0, la última
+### 3.17.0, la última
+
+- Fluira tiene otra cara: al abrirla salen tus juegos y aplicaciones, con su carátula, y el menú va por grupos, con los iconos más grandes y las páginas de cada grupo arriba.
+- «Mi escritorio» te enseña en pequeño lo que tienes encendido, en su sitio: pulsa el reloj, la isla o la barra y vas a su página. Ahí mismo enciendes y apagas cada cosa.
+- Estilos completos: la barra, la isla, el reloj, la música, la letra, el rastro y la nieve cambian de una vez y a juego. Si no te gusta, se deshace. «Sorpréndeme» los mezcla al azar.
+- Arriba hay un buscador de todo lo que se puede cambiar. Se abre con Ctrl + K.
+- La letra de las canciones en el escritorio va a los hercios de tu monitor. Antes se quedaba en 30 por segundo.
+- Junto al logo hay un botón para apagar Fluira un momento: lo quita todo sin cerrarla, y al encenderla vuelve como estaba. También está en el menú del icono junto al reloj.
+- Las páginas y los apartados entran por el lado del que vienen, y los iconos dan un saltito al elegirlos.
+
+### 3.16.0
 
 - En cada juego con su propia resolución eliges cuándo vuelve la normal: al cerrarlo, y así haces Alt + Tab sin esperar a que cambie la pantalla, también cada vez que sales de él, o nunca.
 - El tiempo de la isla lo da ahora el Instituto Meteorológico de Noruega. Tu ciudad se busca dentro de Fluira, así que el nombre que escribes ya no sale de tu ordenador.
@@ -473,5 +493,5 @@ Apaga **Iniciar con Windows** y los cursores si los usas, pulsa **Salir** en el 
 
 Aquí solo está la última: las anteriores ya no se ofrecen. Este repositorio solo tiene el programa ya compilado.
 
-Las letras que llevan dentro los temas son libres, con licencia [SIL Open Font 1.1](https://openfontlicense.org): Archivo, Kalam, Vollkorn y una
-basada en Share Tech Mono.
+Las letras que lleva dentro la ventana son libres, con licencia [SIL Open Font 1.1](https://openfontlicense.org): Archivo, Kalam, Vollkorn, una
+basada en Outfit y otra en Share Tech Mono.

@@ -30,6 +30,16 @@ Fluira has been submitted to Microsoft and is waiting for its review. When it's 
 
 You turn on each thing separately, and see it before you apply it. Almost everything comes with presets that you can change and save under your own name.
 
+### Everything from one window
+
+![The Fluira window: the launcher with its covers, and "My desktop" with everything you have on](imagenes/ventana.en.jpg)
+
+- **It opens on your games and apps,** with their covers. Everything else is arranged in groups, with icons.
+- **"My desktop"** shows a small version of what you have on, where it really is. Click anything and you go to its page.
+- **Whole styles:** the taskbar, island, clock, music, lyrics, trail and snow change all at once and match each other. One click undoes it.
+- **A search box** for everything you can change, with Ctrl + K.
+- **A button to turn it off for a moment,** next to the logo. It takes everything away without closing, and brings it back as it was.
+
 ### An island with everything at hand
 
 ![Eight parts of the open island, and four presets at rest](imagenes/isla.en.jpg)
@@ -143,7 +153,7 @@ The four big pictures are from a real Windows.
 
 - **Music widget.** Whatever is playing in Spotify, the browser or any player. Drag it, snap it to the edges, and hide it for a few seconds if it gets in
   the way.
-- **Lyrics.** In time with the song, on the screen, in the widget or on the taskbar.
+- **Lyrics.** In time with the song, on the screen, in the widget or on the taskbar. They move at your monitor's refresh rate.
 
 ### Cursors and trails
 
@@ -167,7 +177,7 @@ The four big pictures are from a real Windows.
 
 ### Its looks
 
-![The six handmade themes, on the Performance page](imagenes/temas.en.jpg)
+![The six handmade themes, in "My desktop"](imagenes/temas.en.jpg)
 
 Seven themes for Fluira's window: the original one, light, dark or glass, and six that look like brass, clay or paper.
 
@@ -175,7 +185,17 @@ The pictures are from the app, with sample data. The lettering may look slightly
 
 ## What's new
 
-### 3.16.0, the latest
+### 3.17.0, the latest
+
+- Fluira has a new look: it opens on your games and apps, with their covers, and the menu is arranged in groups, with bigger icons and each group's pages at the top.
+- "My desktop" shows you a small version of what you have on, where it really is: click the clock, the island or the taskbar and you go to its page. You can turn each thing on and off right there.
+- Whole styles: the taskbar, island, clock, music, lyrics, trail and snow change all at once and match each other. If you don't like it, undo it. "Surprise me" mixes them at random.
+- There's a search box at the top for everything you can change. Open it with Ctrl + K.
+- Song lyrics on the desktop run at your monitor's refresh rate. Before, they were stuck at 30 per second.
+- Next to the logo there's a button to turn Fluira off for a moment: it takes everything away without closing, and brings it back as it was. It's also in the menu of the icon by the clock.
+- Pages and sections slide in from the side they come from, and icons do a little hop when you choose them.
+
+### 3.16.0
 
 - For each game with its own resolution you choose when the normal one comes back: when it closes, so you can Alt + Tab without waiting for the screen to change, also each time you leave it, or never.
 - The weather in the island now comes from the Norwegian Meteorological Institute. Your city is searched inside Fluira, so the name you type no longer leaves your computer.
@@ -449,5 +469,5 @@ Turn off **Start with Windows** and the cursors if you use them, click **Exit** 
 
 Only the latest one is here: earlier ones are no longer offered. This repository only holds the compiled program.
 
-The fonts inside the themes are free, under the [SIL Open Font License 1.1](https://openfontlicense.org): Archivo, Kalam, Vollkorn and one based on
-Share Tech Mono.
+The fonts inside the window are free, under the [SIL Open Font License 1.1](https://openfontlicense.org): Archivo, Kalam, Vollkorn, one based on
+Outfit and another on Share Tech Mono.
