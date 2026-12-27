@@ -12,13 +12,13 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        parte: [letra, nuevas, actualiza]
+        parte: [letra, nuevas]
         en: [windows-2025, windows-2022]
         include:
           - { parte: barra, en: windows-2025 }
+          - { parte: barra-vieja, en: windows-2025 }
           - { parte: ritmo, en: windows-2025 }
-          - { parte: previa, en: windows-2025 }
-          - { parte: motor-Flipped-Plain, en: windows-2025 }
+          - { parte: ritmo-vieja, en: windows-2025 }
     name: ${{ matrix.parte }}-${{ matrix.en }}
     runs-on: ${{ matrix.en }}
     timeout-minutes: 9
