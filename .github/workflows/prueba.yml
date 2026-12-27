@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        parte: [chico, cambio, lab-ciego, lab-vuelve]
+        parte: [r1, r2, r3, actualiza, idioma, def-c-nada, def-c-barra, def-c-adornos, def-c-windows, def-c-musica]
         en: [windows-2025, windows-2022]
     name: ${{ matrix.parte }}-${{ matrix.en }}
     runs-on: ${{ matrix.en }}
@@ -20,9 +20,21 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Pruebas
-        if: ${{ !startsWith(matrix.parte, 'def-') && !startsWith(matrix.parte, 'lab-') && !startsWith(matrix.parte, 'sin-') }}
+        if: ${{ !startsWith(matrix.parte, 'def-') && !startsWith(matrix.parte, 'lab-') && !startsWith(matrix.parte, 'sin-') && matrix.parte != 'r1' && matrix.parte != 'r2' && matrix.parte != 'r3' && matrix.parte != 'actualiza' && matrix.parte != 'idioma' }}
         shell: pwsh
         run: ./orden.ps1 ${{ matrix.parte }}
+      - name: PruebasNube
+        if: ${{ matrix.parte == 'r1' || matrix.parte == 'r2' || matrix.parte == 'r3' }}
+        shell: pwsh
+        run: ./nube.ps1 Default 'r-*'
+      - name: PruebasActualiza
+        if: ${{ matrix.parte == 'actualiza' }}
+        shell: pwsh
+        run: ./efectos.ps1; ./arranque.ps1 vieja/Fluira.exe -Nueva nueva/Fluira.exe
+      - name: PruebasIdioma
+        if: ${{ matrix.parte == 'idioma' }}
+        shell: pwsh
+        run: ./efectos.ps1; ./idioma.ps1 nueva/Fluira.exe
       - name: Laboratorio
         if: ${{ startsWith(matrix.parte, 'lab-') }}
         shell: pwsh
