@@ -2,13 +2,14 @@
 [Console]::OutputEncoding = [Text.Encoding]::UTF8
 $aqui = $PSScriptRoot; $salida = "$aqui\salida"; New-Item -ItemType Directory -Force $salida | Out-Null
 $env:IDIOMA = 'Spanish'; $env:SCREENSHOTS = $salida
-if ($Parte -match '^(desk|barra|dentro|mando|iman|fondo|cambio)') { & "$aqui\efectos.ps1" | Out-Null; & "$aqui\sonda\Fluira.Tests.exe" esconde }
+if ($Parte -match '^(desk|barra|dentro|iman|fondo|cambio|ritmo)') { & "$aqui\efectos.ps1" | Out-Null; & "$aqui\sonda\Fluira.Tests.exe" esconde }
 Set-Location "$aqui\$(if ($Parte -like '*vieja') { 'pruebas316' } else { 'pruebas' })"
 $N = 'Fluira.Tests'
 $veces = 1
 switch -Wildcard ($Parte) {
   'mando*'  { $a = '-method Fluira.Tests.DesktopTests.The_pad_for_viewers_is_always_behind_its_cover'; $veces = 3 }
   'iman*'   { $a = '-method Fluira.Tests.DesktopTests.Music_widget_follows_the_hand_without_jumps'; $veces = 3 }
+  'ritmo*'  { $a = '-method Fluira.Tests.SwitcherScreenTests.Windows_move_at_the_pace_of_the_monitor'; $veces = 2 }
   'fondo'   { $a = '-method Fluira.Tests.DesktopTests.The_wallpaper_plays_behind_everything -method Fluira.Tests.DesktopTests.A_file_that_is_not_a_video_is_explained' }
   'barra'   { $a = "-class $N.BarWindowsTests" }
   'cambio'  { $a = "-class $N.SwitcherScreenTests" }
@@ -30,10 +31,11 @@ switch -Wildcard ($Parte) {
   'pruebas' { $a = "-class $N.HubTests -class $N.PowerTests -class $N.MaxTests -class $N.SketchTests -class $N.LookTests -class $N.LauncherTests" }
 }
 foreach ($vez in 1..$veces) {
-$p = Start-Process .\xunit.console.exe -ArgumentList "Fluira.Tests.dll -parallel none -nologo $a" -PassThru -NoNewWindow -RedirectStandardOutput "$env:TEMP\dice.txt" -RedirectStandardError "$env:TEMP\mal.txt"
+$p = Start-Process .\xunit.console.exe -ArgumentList "Fluira.Tests.dll -parallel none -nologo -xml $env:TEMP\r.xml $a" -PassThru -NoNewWindow -RedirectStandardOutput "$env:TEMP\dice.txt" -RedirectStandardError "$env:TEMP\mal.txt"
 $null = $p.Handle; if (-not $p.WaitForExit(400000)) { 'PARADO'; Stop-Process -Id $p.Id -Force }
 'RESULTADO'
 Get-Content "$env:TEMP\dice.txt" -Encoding UTF8 | Select-Object -Last 60
+([xml](Get-Content "$env:TEMP\r.xml" -Raw -Encoding UTF8 -ErrorAction Ignore)).SelectNodes('//output') | ForEach-Object { $_.InnerText }
 Get-Content "$salida\medidas.txt" -Encoding UTF8 -ErrorAction Ignore | ForEach-Object { "MEDIDA $_" }
 Get-Content "$salida\tirones.txt" -Encoding UTF8 -ErrorAction Ignore | ForEach-Object { "MEDIDA $_" }
 }

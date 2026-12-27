@@ -5,14 +5,14 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: tirones
+  group: comparar
   cancel-in-progress: true
 jobs:
   orden:
     strategy:
       fail-fast: false
       matrix:
-        parte: [mando-nueva, mando-vieja, iman-nueva, iman-vieja, fondo, barra, cambio, actualiza, idioma]
+        parte: [mando-nueva, mando-vieja, ritmo-nueva, ritmo-vieja, desk2, fondo, idioma]
         en: [windows-2025]
     name: ${{ matrix.parte }}-${{ matrix.en }}
     runs-on: ${{ matrix.en }}

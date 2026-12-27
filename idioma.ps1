@@ -62,9 +62,13 @@ Wait-For 'en un Windows en inglés sale en inglés' { [Ventana]::Visible("Fluira
 Wait-For 'la página de Aspecto se abre' { [Ventana]::ConfiguradorVisible() }
 Start-Sleep 8
 $window = [System.Windows.Automation.AutomationElement]::FromHandle([Ventana]::Configurador())
+function Find-Named($name) { $c = New-Object System.Windows.Automation.PropertyCondition ([System.Windows.Automation.AutomationElement]::NameProperty, $name); foreach ($v in 1..15) { $e = $window.FindAll([System.Windows.Automation.TreeScope]::Descendants, $c) | Where-Object { $_.Current.ControlType.ProgrammaticName -like '*RadioButton' } | Select-Object -First 1; if ($e) { return $e }; Start-Sleep 1 } }
+$tab = Find-Named 'Language'
+Check ($null -ne $tab) 'la pestaña del idioma esta'
+$tab.GetCurrentPattern([System.Windows.Automation.SelectionItemPattern]::Pattern).Select()
+Start-Sleep 2
 $named = New-Object System.Windows.Automation.PropertyCondition ([System.Windows.Automation.AutomationElement]::NameProperty, "Espa$([char]0xF1)ol")
-$choice = $null; foreach ($v in 1..15) { $choice = $window.FindFirst([System.Windows.Automation.TreeScope]::Descendants, $named); if ($choice) { break }; Start-Sleep 2 }
-$window.FindAll([System.Windows.Automation.TreeScope]::Descendants, [System.Windows.Automation.Condition]::TrueCondition) | ForEach-Object { "NOMBRE $($_.Current.ControlType.ProgrammaticName) $($_.Current.Name)" } | Select-Object -First 90
+$choice = Find-Named "Espa$([char]0xF1)ol"
 Check ($null -ne $choice) 'se puede elegir el idioma'
 $choice.GetCurrentPattern([System.Windows.Automation.SelectionItemPattern]::Pattern).Select()
 Wait-For 'al cambiar de idioma se cierra' { $app.HasExited }
