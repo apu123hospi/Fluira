@@ -12,12 +12,25 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        parte: [todo, barra, adornos, windows, musica]
+        parte: [lab-negroFlipped, lab-negroCopied, lab-ciego, lab-clara, def-barra, def-adornos, def-windows, def-musica]
         en: [windows-2025, windows-2022]
     name: ${{ matrix.parte }}-${{ matrix.en }}
     runs-on: ${{ matrix.en }}
-    timeout-minutes: 10
+    timeout-minutes: 9
     steps:
       - uses: actions/checkout@v4
       - shell: pwsh
-        run: ./vivo.ps1 ${{ matrix.parte }}
+        if: matrix.parte != 'actualiza' && matrix.parte != 'idioma'
+        run: ./lab.ps1 ${{ matrix.parte }}
+      - shell: pwsh
+        if: matrix.parte == 'actualiza'
+        run: ./efectos.ps1; ./arranque.ps1 vieja/Fluira.exe -Nueva nueva/Fluira.exe
+      - shell: pwsh
+        if: matrix.parte == 'idioma'
+        run: ./efectos.ps1; ./idioma.ps1 nueva/Fluira.exe
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ${{ matrix.parte }}-${{ matrix.en }}
+          if-no-files-found: ignore
+          path: salida
