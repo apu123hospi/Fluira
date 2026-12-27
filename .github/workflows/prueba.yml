@@ -12,16 +12,43 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        parte: [idi-Spanish-a, idi-Spanish-b, idi-Portuguese-a, idi-Portuguese-b, idi-French-a, idi-French-b, idi-German-a, idi-German-b, idi-Italian-a, idi-Italian-b, idi-Polish-a, idi-Polish-b, idi-Turkish-a, idi-Turkish-b, idi-Russian-a, idi-Russian-b, idi-Chinese-a, idi-Chinese-b, idi-Japanese-a, idi-Japanese-b, idi-Korean-a, idi-Korean-b]
-        en: [windows-2025]
+        parte: [r1, r2, r3, actualiza, idioma, resto, limites, letra]
+        en: [windows-2025, windows-2022]
+        include:
+          - { parte: temas, en: windows-2025 }
+          - { parte: tema-Steampunk, en: windows-2025 }
+          - { parte: tema-Clay, en: windows-2025 }
+          - { parte: tema-Collage, en: windows-2025 }
+          - { parte: tema-Blueprint, en: windows-2025 }
+          - { parte: tema-Notebook, en: windows-2025 }
+          - { parte: tema-Paper, en: windows-2025 }
+          - { parte: paginas, en: windows-2025 }
+          - { parte: toque, en: windows-2025 }
+          - { parte: nuevas, en: windows-2025 }
+          - { parte: fondo, en: windows-2025 }
+          - { parte: barra1, en: windows-2025 }
+          - { parte: captura1, en: windows-2025 }
+          - { parte: iman1, en: windows-2025 }
+          - { parte: mando1, en: windows-2025 }
+          - { parte: cambio1, en: windows-2025 }
+          - { parte: desk1, en: windows-2025 }
+          - { parte: desk3, en: windows-2025 }
+          - { parte: desk4, en: windows-2025 }
+          - { parte: desk5, en: windows-2025 }
+          - { parte: desk6, en: windows-2025 }
+          - { parte: dentro, en: windows-2025 }
+          - { parte: apagar, en: windows-2025 }
     name: ${{ matrix.parte }}-${{ matrix.en }}
     runs-on: ${{ matrix.en }}
     timeout-minutes: 9
     steps:
       - uses: actions/checkout@v4
       - shell: pwsh
-        if: matrix.parte != 'actualiza' && matrix.parte != 'idioma'
+        if: matrix.parte != 'r1' && matrix.parte != 'r2' && matrix.parte != 'r3' && matrix.parte != 'actualiza' && matrix.parte != 'idioma'
         run: ./orden.ps1 ${{ matrix.parte }}
+      - shell: pwsh
+        if: matrix.parte == 'r1' || matrix.parte == 'r2' || matrix.parte == 'r3'
+        run: ./nube.ps1 Default ('${{ matrix.parte }}'.Substring(0, 1) + '-*')
       - shell: pwsh
         if: matrix.parte == 'actualiza'
         run: ./efectos.ps1; ./arranque.ps1 vieja/Fluira.exe -Nueva nueva/Fluira.exe

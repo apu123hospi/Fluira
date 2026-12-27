@@ -67,12 +67,12 @@ $tab = Find-Named 'Language'
 Check ($null -ne $tab) 'la pestaña del idioma esta'
 $tab.GetCurrentPattern([System.Windows.Automation.SelectionItemPattern]::Pattern).Select()
 Start-Sleep 2
-$named = New-Object System.Windows.Automation.PropertyCondition ([System.Windows.Automation.AutomationElement]::NameProperty, "Espa$([char]0xF1)ol")
-$choice = Find-Named "Espa$([char]0xF1)ol"
+$named = New-Object System.Windows.Automation.PropertyCondition ([System.Windows.Automation.AutomationElement]::NameProperty, "$([char]0x65E5)$([char]0x672C)$([char]0x8A9E)")
+$choice = Find-Named "$([char]0x65E5)$([char]0x672C)$([char]0x8A9E)"
 Check ($null -ne $choice) 'se puede elegir el idioma'
 $choice.GetCurrentPattern([System.Windows.Automation.SelectionItemPattern]::Pattern).Select()
 Wait-For 'al cambiar de idioma se cierra' { $app.HasExited }
-Wait-For 'y se vuelve a abrir en el otro' { [Ventana]::Visible("Fluira $([char]0xB7) M$([char]0xFA)sica") }
+Wait-For 'y se vuelve a abrir en el otro' { [Ventana]::Visible("Fluira $([char]0xB7) $([char]0x97F3)$([char]0x697D)") }
 Wait-For 'con la ventana delante' { [Ventana]::ConfiguradorVisible() }
 Check (@(Get-Process Fluira).Count -eq 1) 'y solo queda una copia abierta'
 Check (-not (Test-Path $log)) 'cambiar de idioma no registra errores'
