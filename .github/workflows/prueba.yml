@@ -5,31 +5,23 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: arreglos
+  group: laboratorio
   cancel-in-progress: true
 jobs:
   orden:
     strategy:
       fail-fast: false
       matrix:
-        include:
-          - { parte: foto-es, en: windows-2025 }
-          - { parte: foto-en, en: windows-2025 }
-          - { parte: cambio, en: windows-2022 }
-          - { parte: cambio-2, en: windows-2022 }
-          - { parte: idioma, en: windows-2025 }
-          - { parte: idioma, en: windows-2022 }
+        parte: [lab-tinte]
+        en: [windows-2025]
     name: ${{ matrix.parte }}-${{ matrix.en }}
     runs-on: ${{ matrix.en }}
-    timeout-minutes: 30
+    timeout-minutes: 9
     steps:
       - uses: actions/checkout@v4
       - shell: pwsh
-        if: startsWith(matrix.parte, 'cambio')
-        run: ./orden.ps1 ${{ matrix.parte }}
-      - shell: pwsh
-        if: startsWith(matrix.parte, 'foto')
-        run: ./foto.ps1 ('${{ matrix.parte }}' -replace 'foto-', '')
+        if: matrix.parte != 'actualiza' && matrix.parte != 'idioma'
+        run: ./lab.ps1 ${{ matrix.parte }}
       - shell: pwsh
         if: matrix.parte == 'actualiza'
         run: ./efectos.ps1; ./arranque.ps1 vieja/Fluira.exe -Nueva nueva/Fluira.exe
