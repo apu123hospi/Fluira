@@ -5,14 +5,14 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: comparar
+  group: previa
   cancel-in-progress: true
 jobs:
   orden:
     strategy:
       fail-fast: false
       matrix:
-        parte: [mando-nueva, mando-vieja, ritmo-nueva, ritmo-vieja, desk2, fondo, idioma]
+        parte: [previa-nueva, previa-2-nueva, previa-vieja, previa-2-vieja]
         en: [windows-2025]
     name: ${{ matrix.parte }}-${{ matrix.en }}
     runs-on: ${{ matrix.en }}

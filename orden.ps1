@@ -2,7 +2,7 @@
 [Console]::OutputEncoding = [Text.Encoding]::UTF8
 $aqui = $PSScriptRoot; $salida = "$aqui\salida"; New-Item -ItemType Directory -Force $salida | Out-Null
 $env:IDIOMA = 'Spanish'; $env:SCREENSHOTS = $salida
-if ($Parte -match '^(desk|barra|dentro|iman|fondo|cambio|ritmo)') { & "$aqui\efectos.ps1" | Out-Null; & "$aqui\sonda\Fluira.Tests.exe" esconde }
+if ($Parte -match '^(desk|barra|dentro|iman|fondo|cambio|ritmo|previa)') { & "$aqui\efectos.ps1" | Out-Null; & "$aqui\sonda\Fluira.Tests.exe" esconde }
 Set-Location "$aqui\$(if ($Parte -like '*vieja') { 'pruebas316' } else { 'pruebas' })"
 $N = 'Fluira.Tests'
 $veces = 1
@@ -10,6 +10,7 @@ switch -Wildcard ($Parte) {
   'mando*'  { $a = '-method Fluira.Tests.DesktopTests.The_pad_for_viewers_is_always_behind_its_cover'; $veces = 3 }
   'iman*'   { $a = '-method Fluira.Tests.DesktopTests.Music_widget_follows_the_hand_without_jumps'; $veces = 3 }
   'ritmo*'  { $a = '-method Fluira.Tests.SwitcherScreenTests.Windows_move_at_the_pace_of_the_monitor'; $veces = 2 }
+  'previa*' { $a = '-method Fluira.Tests.BarWindowsTests.The_preview_is_not_left_behind_start -method Fluira.Tests.BarWindowsTests.The_preview_of_several_windows_is_not_left_behind_start'; $veces = 3 }
   'fondo'   { $a = '-method Fluira.Tests.DesktopTests.The_wallpaper_plays_behind_everything -method Fluira.Tests.DesktopTests.A_file_that_is_not_a_video_is_explained' }
   'barra'   { $a = "-class $N.BarWindowsTests" }
   'cambio'  { $a = "-class $N.SwitcherScreenTests" }
