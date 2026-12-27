@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        parte: [lab-ciego-c, lab-ciego-d]
+        parte: [resto, limites, letra, dentro, apagar, paneles, barra1, captura1, previa1, desk1, desk2, desk3, desk4, desk5, desk6, fondo, iman1, mando1, nuevas, claras, isla1]
         en: [windows-2025, windows-2022]
     name: ${{ matrix.parte }}-${{ matrix.en }}
     runs-on: ${{ matrix.en }}
