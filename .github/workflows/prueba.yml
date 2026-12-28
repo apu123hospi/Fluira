@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        parte: [temas, tema-Steampunk, tema-Clay, tema-Collage, tema-Blueprint, tema-Notebook, tema-CutPaper, paginas, toque, chico, cambio]
+        parte: [pagina-es, pagina-en]
         en: [windows-2025]
     name: ${{ matrix.parte }}-${{ matrix.en }}
     runs-on: ${{ matrix.en }}

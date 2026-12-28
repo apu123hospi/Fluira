@@ -45,6 +45,8 @@ switch -Wildcard ($Parte) {
   'desk6'  { $a = '-method Fluira.Tests.DesktopTests.A_snowball_is_made_grabbed_and_thrown -method Fluira.Tests.DesktopTests.Caps_lock_shows_a_toast_that_goes_away -method Fluira.Tests.DesktopTests.Windows_are_previewed_from_the_bar -method Fluira.Tests.DesktopTests.Music_widget_hides_from_any_part -method Fluira.Tests.DesktopTests.The_island_opens_under_the_mouse_and_does_not_get_in_the_way -method Fluira.Tests.DesktopTests.A_file_that_is_not_a_video_is_explained -method Fluira.Tests.DesktopTests.Players_can_come_and_go -method Fluira.Tests.DesktopTests.Pill_moves_on_every_frame' }
   'dentro' { $a = "-class $N.InsideTests" }
   'fotos-es' { $a = "-method $N.ScreenshotTests.The_window_for_the_public_page" }
+  'pagina-es' { Set-Culture es-ES; $a = "-method $N.ConcertTests.The_picture_for_the_public_page -method $N.MenuDrawingTests.The_picture_for_the_public_page" }
+  'pagina-en' { $env:IDIOMA = 'English'; $a = "-method $N.ConcertTests.The_picture_for_the_public_page -method $N.MenuDrawingTests.The_picture_for_the_public_page" }
   'fotos-en' { $env:IDIOMA = 'English'; $a = "-method $N.ScreenshotTests.The_window_for_the_public_page" }
   'apagar'  { $a = "-method $N.DesktopTests.Turning_it_off_for_a_moment_leaves_windows_as_it_was -method $N.DesktopTests.The_volume_is_shown_by_windows_or_by_fluira_but_never_by_both" }
   'reposo1' { $env:TOCA = 'Pets,Desk,Clock,Lyrics'; $a = "-method $N.SpeedTests.A_page_opens" }
