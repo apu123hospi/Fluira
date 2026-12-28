@@ -72,6 +72,16 @@ You turn on each thing separately, and see it before you apply it. Almost everyt
 - **Also on the taskbar, if you like:** the weather, quick controls, the timer, the clipboard history and a shelf for files. The island doesn't need to be on.
 - **The wheel over an app's icon changes its volume.**
 
+### Start, search and quick settings
+
+![Fluira's Start, its search, the quick settings, and the notifications with the calendar](imagenes/menus.en.jpg)
+
+- **Four menus of its own, made of glass:** Start, search, notifications and quick settings. Each one has its switch, and any you leave off is still the
+  one from Windows.
+- **With the usual keys:** the Windows key, Windows + S, Windows + N and Windows + A. Or from a button on the taskbar.
+- **The search is small and instant:** it finds your apps, your files and Windows settings, and it does sums.
+- **Start** holds your pinned apps and your latest files.
+
 ### Live glass
 
 ![The glass taskbar, swollen under the cursor, and with a moving wallpaper and a window behind it](imagenes/cristal.en.jpg)
@@ -182,6 +192,13 @@ The big pictures are from a real Windows.
 - **Only while music plays.** When it stops, your wallpaper comes back, including the animated one from Fluira. It pauses while the desktop is covered or
   you're playing a game.
 
+![Music, full screen: the cover and the songs that have played on the left, and the lyrics in large type](imagenes/completa.en.jpg)
+
+- **Full screen.** Big lyrics as they are sung, the cover and the songs that have played on the left, and the controls below. Click a song to go back to it,
+  or a line to jump to that moment.
+- **With the background you want:** the colors of the cover in motion, a fixed one or a video of yours. If you keep your music videos in a folder, the one
+  for the song that is playing shows up by itself.
+
 ### Cursors and trails
 
 ![The cursor page and the trails the mouse can leave](imagenes/cursor.en.jpg)
@@ -212,7 +229,19 @@ The pictures are from the app, with sample data. The lettering may look slightly
 
 ## What's new
 
-### 4.2.1, the latest
+### 4.3.0, the latest
+
+- Music, full screen: big lyrics as they are sung, the cover and the songs that have played on the left, and the controls below. Click a song to go back to it, or a line of the lyrics to jump to that moment.
+- The background moves with the colors of the cover, stays on one color or is a video of yours. If you keep your music videos in a folder, the one named like the song shows up by itself, in time with it.
+- It opens from Music, from the widget's menu, from the island, from the taskbar or with a shortcut.
+- Fluira's own Start, search, notifications and quick settings, made of its glass. Each one has its switch in "Start and search", and any you leave off is still the one from Windows.
+- The search is small and opens with Windows + S: it finds your apps, your files and Windows settings, and it does sums too.
+- When switching windows, the animation no longer goes over the bar, not even for an instant.
+- Right-clicking the taskbar adds and removes things, moves it to the top or the bottom, undoes the last change and quits Fluira.
+- "My desktop" can no longer freeze at certain window heights.
+- Fluira no longer opens the programs running in the background to find out their names: if one was suspicious, the antivirus warned that Fluira had opened it.
+
+### 4.2.1
 
 - The edge of the glass no longer stays black when a window touches the bar. Fluira now looks at the wallpaper and each window separately, and if Windows hands it one in black when it isn't, it puts what is really on screen in its place.
 - The taskbar, the island, the notices and the on-screen lyrics move with less work: Windows no longer has to copy every frame to show it. And clicks still go through wherever there is nothing.
@@ -503,8 +532,11 @@ The result has to match the `sha256` in [version.json](version.json), ignoring u
   Some antivirus programs may warn you about that. When you turn it off, or close Fluira, everything goes back to how it was.
 - From your controller it only reads what you press, to draw it, and only if you turn that part on. If you send it to OBS, it shows it on a page that opens
   from your own PC and nowhere else. It doesn't store it.
-- It doesn't record what you type. Fluira's Alt + Tab sees keys go by to recognize its own, and writes none of them down. If you put the clipboard on the island, what you copy stays in memory while Fluira is open: it isn't saved to disk, never
+- It doesn't record what you type. Fluira's Alt + Tab, and its Start, search, notifications and quick settings, see keys go by to
+  recognize their own, and write none of them down. If you put the clipboard on the island, what you copy stays in memory while Fluira is open: it isn't saved to disk, never
   leaves your PC, and skips anything from password managers.
+- Its search doesn't open your files: it asks the index Windows already keeps, by name. What you type doesn't leave your PC unless you choose to look it up on
+  the internet, and then your browser opens.
 - It doesn't store your notifications or send them anywhere. It only reads them if you put that part on the island and allow it in Windows.
 - The pets don't watch what you do. To climb onto your windows they only see where each one is, not what's inside, and to fall asleep, how long it's been
   since you touched the mouse or keyboard.
@@ -522,6 +554,8 @@ The result has to match the `sha256` in [version.json](version.json), ignoring u
 
 - Your settings, games, pets, history and calendar notes stay on your PC, in `%LOCALAPPDATA%\Fluira`. For your videos and the files you
   leave on the island it only remembers where they are: it doesn't copy or move them.
+- Also the last 40 songs that have played, for the full-screen music, and how many times you open each app from its Start or search, to show the ones you use
+  most first. The songs can be cleared or turned off on their page.
 - If you connect Discord, which is optional, its permission is stored there, encrypted by Windows.
 - It also stores a list of the parts of Fluira itself that are used when you open it, so it runs smoother next time. It says nothing about you.
 - In Windows it only changes what you ask it to, such as starting with Windows, the cursors, the resolution, the color, the volume or its look. With its

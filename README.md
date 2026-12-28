@@ -74,6 +74,16 @@ Cada cosa se enciende por separado y se ve antes de ponerla. Casi todo trae dise
 - **También en la barra, si quieres:** el tiempo, los controles rápidos, el temporizador, el historial del portapapeles y un hueco para archivos. No hace falta tener la isla encendida.
 - **La rueda sobre el icono de un programa cambia su volumen.**
 
+### Inicio, buscador y ajustes rápidos
+
+![El Inicio de Fluira, su buscador, los ajustes rápidos y las notificaciones con el calendario](imagenes/menus.jpg)
+
+- **Cuatro menús propios, de cristal:** Inicio, buscador, notificaciones y ajustes rápidos. Cada uno tiene su interruptor, y el que dejes apagado sigue
+  siendo el de Windows.
+- **Con las teclas de siempre:** la tecla Windows, Windows + S, Windows + N y Windows + A. O desde un botón en la barra.
+- **El buscador es pequeño y va al momento:** encuentra tus programas, tus archivos y los ajustes de Windows, y hace cuentas.
+- **El Inicio** lleva tus programas anclados y tus últimos archivos.
+
 ### Cristal vivo
 
 ![La barra de cristal, hinchada bajo el cursor, y con un fondo que se mueve y una ventana detrás](imagenes/cristal.jpg)
@@ -182,6 +192,13 @@ Las fotos grandes son de un Windows de verdad.
   diseño y con los colores de su carátula, o eliges tú los dos.
 - **Solo mientras suena.** Al parar la música vuelve tu fondo, también el animado de Fluira. Con el escritorio tapado o jugando, se para.
 
+![La música a pantalla completa: la carátula y las canciones que han sonado a la izquierda, y la letra en grande](imagenes/completa.jpg)
+
+- **A pantalla completa.** La letra en grande según se canta, la carátula y las canciones que han sonado a la izquierda, y los mandos abajo. Pulsa una
+  canción para volver a ella, o una línea para ir a ese momento.
+- **Con el fondo que quieras:** los colores de la carátula en movimiento, uno fijo o un vídeo tuyo. Si tienes tus videoclips en una carpeta, sale solo el de
+  la canción que suena.
+
 ### Cursores y rastros
 
 ![La página de los cursores y los rastros que puede dejar el ratón](imagenes/cursor.jpg)
@@ -212,7 +229,19 @@ Las fotos son de la aplicación, con datos de ejemplo. En tu equipo la letra pue
 
 ## Novedades
 
-### 4.2.1, la última
+### 4.3.0, la última
+
+- La música, a pantalla completa: la letra en grande según se canta, la carátula y las canciones que han sonado a la izquierda, y los mandos abajo. Pulsa una canción para volver a ella, o una línea de la letra para ir a ese momento.
+- El fondo se mueve con los colores de la carátula, se queda en un color o es un vídeo tuyo. Si tienes tus videoclips en una carpeta, el que se llame como la canción sale solo, a la vez que ella.
+- Se abre desde Música, desde el menú del widget, desde la isla, desde la barra o con un atajo.
+- Inicio, buscador, notificaciones y ajustes rápidos propios, con el cristal de Fluira. Cada uno tiene su interruptor en «Inicio y buscador», y el que dejes apagado sigue siendo el de Windows.
+- El buscador es pequeño y sale con Windows + S: encuentra tus programas, tus archivos y los ajustes de Windows, y también hace cuentas.
+- Al cambiar de ventana, la animación ya no pasa ni un instante por encima de la barra.
+- El botón derecho en la barra pone y quita cosas, la sube o la baja, deshace el último cambio y cierra Fluira.
+- «Mi escritorio» ya no puede quedarse parada según el alto de la ventana.
+- Fluira ya no abre los programas que hay en marcha de fondo para saber cómo se llaman: si uno era sospechoso, el antivirus avisaba diciendo que lo había abierto Fluira.
+
+### 4.2.1
 
 - El borde del cristal ya no se queda negro cuando hay una ventana tocando la barra. Fluira mira ahora por separado el fondo y cada ventana, y si Windows le da alguno en negro sin serlo, pone en su sitio lo que se ve de verdad.
 - La barra, la isla, los avisos y la letra en pantalla se mueven con menos trabajo: Windows ya no tiene que copiar cada imagen para enseñarla. Y los clics siguen pasando por donde no hay nada.
@@ -527,8 +556,11 @@ El resultado tiene que ser igual que el `sha256` de [version.json](version.json)
   antivirus puede avisar de eso. Al apagarlo, o al cerrar Fluira, todo queda como estaba.
 - Del mando solo lee lo que pulsas, para dibujarlo, y solo si enciendes esa parte. Si lo envías a OBS, lo enseña en una página que se abre desde tu
   propio equipo y desde ningún otro. No lo guarda.
-- No registra lo que escribes. El Alt + Tab de Fluira ve pasar las teclas para reconocer las suyas, y no apunta ninguna. Si pones el portapapeles en la isla, lo que copias se queda en la memoria mientras Fluira está abierta: no se guarda en el
+- No registra lo que escribes. El Alt + Tab de Fluira, y su Inicio, su buscador, sus notificaciones y sus ajustes rápidos, ven pasar las teclas para
+  reconocer las suyas, y no apuntan ninguna. Si pones el portapapeles en la isla, lo que copias se queda en la memoria mientras Fluira está abierta: no se guarda en el
   disco ni sale de tu equipo, y se salta lo de los gestores de contraseñas.
+- Su buscador no abre tus archivos: pregunta por su nombre al índice que ya tiene Windows. Lo que escribes no sale de tu equipo, salvo que elijas buscarlo en
+  internet, y entonces se abre tu navegador.
 - No guarda tus notificaciones ni las manda a ningún sitio. Solo las lee si pones esa parte en la isla y le das permiso a Windows.
 - Las mascotas no miran lo que haces. Para subirse a tus ventanas solo ven dónde está cada una, no lo que hay dentro, y para dormirse, cuánto hace que
   no tocas el ratón ni el teclado.
@@ -545,6 +577,8 @@ El resultado tiene que ser igual que el `sha256` de [version.json](version.json)
 
 - Tus ajustes, tus juegos, tus mascotas, el historial y las notas del calendario se quedan en tu equipo, en `%LOCALAPPDATA%\Fluira`.
   De tus vídeos y de los archivos que dejas en la isla solo recuerda dónde están: no los copia ni los mueve.
+- También las últimas 40 canciones que han sonado, para la música a pantalla completa, y cuántas veces abres cada programa desde su Inicio o su buscador, para
+  ponerte antes los que más usas. Las canciones se borran y se apagan en su página.
 - Si conectas Discord, que es opcional, su permiso se guarda ahí cifrado por Windows.
 - Guarda también una lista de las piezas de la propia Fluira que se usan al abrirla, para que la próxima vez vaya más suelta. No dice nada de ti.
 - En Windows solo cambia lo que tú le pides, como el inicio automático, los cursores, la resolución, el color, el volumen o el aspecto. Con su barra de

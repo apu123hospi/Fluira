@@ -1,18 +1,30 @@
 {
-  "version": "4.2.1",
-  "minimum": "4.2.1",
-  "file": "versiones/Fluira-4.2.1.exe",
-  "size": 9278976,
-  "sha256": "4b13ed1e82b640a28387cfc11548d60855e4be98a21fbcaf013a481001190afb",
-  "date": "2026-12-27",
+  "version": "4.3.0",
+  "minimum": "4.3.0",
+  "file": "versiones/Fluira-4.3.0.exe",
+  "size": 9521664,
+  "sha256": "f74ec884c2f8b17e34058e32dd5c305442b659cac9afc51c45ef7edb443ea075",
+  "date": "2026-12-28",
   "notes": [
-    "El borde del cristal ya no se queda negro cuando hay una ventana tocando la barra. Fluira mira ahora por separado el fondo y cada ventana, y si Windows le da alguno en negro sin serlo, pone en su sitio lo que se ve de verdad.",
-    "La barra, la isla, los avisos y la letra en pantalla se mueven con menos trabajo: Windows ya no tiene que copiar cada imagen para enseñarla. Y los clics siguen pasando por donde no hay nada.",
-    "«Copiar informe», en Ayuda, dice de dónde saca el cristal lo que enseña, por si algo se ve mal."
+    "La música, a pantalla completa: la letra en grande según se canta, la carátula y las canciones que han sonado a la izquierda, y los mandos abajo. Pulsa una canción para volver a ella, o una línea de la letra para ir a ese momento.",
+    "El fondo se mueve con los colores de la carátula, se queda en un color o es un vídeo tuyo. Si tienes tus videoclips en una carpeta, el que se llame como la canción sale solo, a la vez que ella.",
+    "Se abre desde Música, desde el menú del widget, desde la isla, desde la barra o con un atajo.",
+    "Inicio, buscador, notificaciones y ajustes rápidos propios, con el cristal de Fluira. Cada uno tiene su interruptor en «Inicio y buscador», y el que dejes apagado sigue siendo el de Windows.",
+    "El buscador es pequeño y sale con Windows + S: encuentra tus programas, tus archivos y los ajustes de Windows, y también hace cuentas.",
+    "Al cambiar de ventana, la animación ya no pasa ni un instante por encima de la barra.",
+    "El botón derecho en la barra pone y quita cosas, la sube o la baja, deshace el último cambio y cierra Fluira.",
+    "«Mi escritorio» ya no puede quedarse parada según el alto de la ventana.",
+    "Fluira ya no abre los programas que hay en marcha de fondo para saber cómo se llaman: si uno era sospechoso, el antivirus avisaba diciendo que lo había abierto Fluira."
   ],
   "notes_en": [
-    "The edge of the glass no longer stays black when a window touches the bar. Fluira now looks at the wallpaper and each window separately, and if Windows hands it one in black when it isn't, it puts what is really on screen in its place.",
-    "The taskbar, the island, the notices and the on-screen lyrics move with less work: Windows no longer has to copy every frame to show it. And clicks still go through wherever there is nothing.",
-    "\"Copy report\", in Help, says where the glass gets what it shows, in case something looks wrong."
+    "Music, full screen: big lyrics as they are sung, the cover and the songs that have played on the left, and the controls below. Click a song to go back to it, or a line of the lyrics to jump to that moment.",
+    "The background moves with the colors of the cover, stays on one color or is a video of yours. If you keep your music videos in a folder, the one named like the song shows up by itself, in time with it.",
+    "It opens from Music, from the widget's menu, from the island, from the taskbar or with a shortcut.",
+    "Fluira's own Start, search, notifications and quick settings, made of its glass. Each one has its switch in \"Start and search\", and any you leave off is still the one from Windows.",
+    "The search is small and opens with Windows + S: it finds your apps, your files and Windows settings, and it does sums too.",
+    "When switching windows, the animation no longer goes over the bar, not even for an instant.",
+    "Right-clicking the taskbar adds and removes things, moves it to the top or the bottom, undoes the last change and quits Fluira.",
+    "\"My desktop\" can no longer freeze at certain window heights.",
+    "Fluira no longer opens the programs running in the background to find out their names: if one was suspicious, the antivirus warned that Fluira had opened it."
   ]
 }
