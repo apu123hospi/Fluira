@@ -68,7 +68,7 @@ $null = $p.Handle; if (-not $p.WaitForExit(400000)) { 'PARADO'; Stop-Process -Id
 'RESULTADO'
 Get-Content "$env:LOCALAPPDATA\Fluira\error.log" -Encoding UTF8 -ErrorAction Ignore | Select-Object -Last 60
 Get-Content "$env:TEMP\dice.txt" -Encoding UTF8 | Select-Object -Last 60
-([xml](Get-Content "$env:TEMP\r.xml" -Raw -Encoding UTF8 -ErrorAction Ignore)).SelectNodes('//output') | ForEach-Object { $_.InnerText }
+if (Test-Path "$env:TEMP\r.xml") { ([xml](Get-Content "$env:TEMP\r.xml" -Raw -Encoding UTF8 -ErrorAction Ignore)).SelectNodes('//output') | ForEach-Object { $_.InnerText } }
 Get-Content "$salida\medidas.txt" -Encoding UTF8 -ErrorAction Ignore | ForEach-Object { "MEDIDA $_" }
 Get-Content "$salida\tirones.txt" -Encoding UTF8 -ErrorAction Ignore | ForEach-Object { "MEDIDA $_" }
 }
