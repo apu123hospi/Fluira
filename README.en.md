@@ -192,9 +192,9 @@ The big pictures are from a real Windows.
 - **Only while music plays.** When it stops, your wallpaper comes back, including the animated one from Fluira. It pauses while the desktop is covered or
   you're playing a game.
 
-![Music, full screen: the cover and the songs that have played on the left, and the lyrics in large type](imagenes/completa.en.jpg)
+![Music, full screen: the cover, the songs you hear the most and the ones that have played on the left, and the lyrics in large type](imagenes/completa.en.jpg)
 
-- **Full screen.** Big lyrics as they are sung, the cover and the songs that have played on the left, and the controls below. Click a song to go back to it,
+- **Full screen.** Big lyrics as they are sung, the cover and the songs you hear the most on the left, and the controls below. Click a song to go back to it,
   or a line to jump to that moment.
 - **With the background you want:** the colors of the cover in motion, a fixed one or a video of yours. If you keep your music videos in a folder, the one
   for the song that is playing shows up by itself.
@@ -229,7 +229,14 @@ The pictures are from the app, with sample data. The lettering may look slightly
 
 ## What's new
 
-### 4.3.0, the latest
+### 4.3.1, the latest
+
+- The search no longer stops with every letter you type, and Start and the other menus open with fewer hiccups.
+- The full-screen lyrics move more smoothly, above all with "Without the graphics card" on.
+- Full screen finds more lyrics: if one way of searching fails it tries others, and if they still don't show up you can click "Search again". If the search is off, you can turn it on right there.
+- The songs you hear the most also show up on the left. Fluira starts counting them now, only on your PC, so they take a few days to appear. If it's from Spotify and there's no way back to it, clicking it opens it in Spotify's search.
+
+### 4.3.0
 
 - Music, full screen: big lyrics as they are sung, the cover and the songs that have played on the left, and the controls below. Click a song to go back to it, or a line of the lyrics to jump to that moment.
 - The background moves with the colors of the cover, stays on one color or is a video of yours. If you keep your music videos in a folder, the one named like the song shows up by itself, in time with it.
@@ -554,7 +561,7 @@ The result has to match the `sha256` in [version.json](version.json), ignoring u
 
 - Your settings, games, pets, history and calendar notes stay on your PC, in `%LOCALAPPDATA%\Fluira`. For your videos and the files you
   leave on the island it only remembers where they are: it doesn't copy or move them.
-- Also the last 40 songs that have played, for the full-screen music, and how many times you open each app from its Start or search, to show the ones you use
+- Also the latest songs that have played and how often you hear them, for the full-screen music, and how many times you open each app from its Start or search, to show the ones you use
   most first. The songs can be cleared or turned off on their page.
 - If you connect Discord, which is optional, its permission is stored there, encrypted by Windows.
 - It also stores a list of the parts of Fluira itself that are used when you open it, so it runs smoother next time. It says nothing about you.

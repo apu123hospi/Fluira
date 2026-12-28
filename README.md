@@ -192,9 +192,9 @@ Las fotos grandes son de un Windows de verdad.
   diseño y con los colores de su carátula, o eliges tú los dos.
 - **Solo mientras suena.** Al parar la música vuelve tu fondo, también el animado de Fluira. Con el escritorio tapado o jugando, se para.
 
-![La música a pantalla completa: la carátula y las canciones que han sonado a la izquierda, y la letra en grande](imagenes/completa.jpg)
+![La música a pantalla completa: la carátula, las canciones que más oyes y las que han sonado a la izquierda, y la letra en grande](imagenes/completa.jpg)
 
-- **A pantalla completa.** La letra en grande según se canta, la carátula y las canciones que han sonado a la izquierda, y los mandos abajo. Pulsa una
+- **A pantalla completa.** La letra en grande según se canta, la carátula y las canciones que más oyes a la izquierda, y los mandos abajo. Pulsa una
   canción para volver a ella, o una línea para ir a ese momento.
 - **Con el fondo que quieras:** los colores de la carátula en movimiento, uno fijo o un vídeo tuyo. Si tienes tus videoclips en una carpeta, sale solo el de
   la canción que suena.
@@ -229,7 +229,14 @@ Las fotos son de la aplicación, con datos de ejemplo. En tu equipo la letra pue
 
 ## Novedades
 
-### 4.3.0, la última
+### 4.3.1, la última
+
+- El buscador ya no se para con cada letra que escribes, e Inicio y los demás menús se abren con menos tirones.
+- La letra a pantalla completa sube más suelta, sobre todo con «Sin la tarjeta gráfica» puesto.
+- La pantalla completa encuentra más letras: si una forma de buscarla falla, prueba con otras, y si aun así no sale puedes pulsar «Buscar otra vez». Si la búsqueda está apagada, se enciende ahí mismo.
+- A la izquierda salen también las canciones que más oyes. Fluira las cuenta desde ahora, solo en tu ordenador, así que tardan unos días en salir. Si es de Spotify y ya no se puede volver a ella, al pulsarla se abre en su buscador.
+
+### 4.3.0
 
 - La música, a pantalla completa: la letra en grande según se canta, la carátula y las canciones que han sonado a la izquierda, y los mandos abajo. Pulsa una canción para volver a ella, o una línea de la letra para ir a ese momento.
 - El fondo se mueve con los colores de la carátula, se queda en un color o es un vídeo tuyo. Si tienes tus videoclips en una carpeta, el que se llame como la canción sale solo, a la vez que ella.
@@ -577,7 +584,7 @@ El resultado tiene que ser igual que el `sha256` de [version.json](version.json)
 
 - Tus ajustes, tus juegos, tus mascotas, el historial y las notas del calendario se quedan en tu equipo, en `%LOCALAPPDATA%\Fluira`.
   De tus vídeos y de los archivos que dejas en la isla solo recuerda dónde están: no los copia ni los mueve.
-- También las últimas 40 canciones que han sonado, para la música a pantalla completa, y cuántas veces abres cada programa desde su Inicio o su buscador, para
+- También las últimas canciones que han sonado y cuántas veces las oyes, para la música a pantalla completa, y cuántas veces abres cada programa desde su Inicio o su buscador, para
   ponerte antes los que más usas. Las canciones se borran y se apagan en su página.
 - Si conectas Discord, que es opcional, su permiso se guarda ahí cifrado por Windows.
 - Guarda también una lista de las piezas de la propia Fluira que se usan al abrirla, para que la próxima vez vaya más suelta. No dice nada de ti.

@@ -1,30 +1,20 @@
 {
-  "version": "4.3.0",
-  "minimum": "4.3.0",
-  "file": "versiones/Fluira-4.3.0.exe",
-  "size": 9521664,
-  "sha256": "f74ec884c2f8b17e34058e32dd5c305442b659cac9afc51c45ef7edb443ea075",
+  "version": "4.3.1",
+  "minimum": "4.3.1",
+  "file": "versiones/Fluira-4.3.1.exe",
+  "size": 9549312,
+  "sha256": "6166855ab0d403fb25e6ecebb132cf71711e8be7e0817b825453775220a1ed2c",
   "date": "2026-12-28",
   "notes": [
-    "La música, a pantalla completa: la letra en grande según se canta, la carátula y las canciones que han sonado a la izquierda, y los mandos abajo. Pulsa una canción para volver a ella, o una línea de la letra para ir a ese momento.",
-    "El fondo se mueve con los colores de la carátula, se queda en un color o es un vídeo tuyo. Si tienes tus videoclips en una carpeta, el que se llame como la canción sale solo, a la vez que ella.",
-    "Se abre desde Música, desde el menú del widget, desde la isla, desde la barra o con un atajo.",
-    "Inicio, buscador, notificaciones y ajustes rápidos propios, con el cristal de Fluira. Cada uno tiene su interruptor en «Inicio y buscador», y el que dejes apagado sigue siendo el de Windows.",
-    "El buscador es pequeño y sale con Windows + S: encuentra tus programas, tus archivos y los ajustes de Windows, y también hace cuentas.",
-    "Al cambiar de ventana, la animación ya no pasa ni un instante por encima de la barra.",
-    "El botón derecho en la barra pone y quita cosas, la sube o la baja, deshace el último cambio y cierra Fluira.",
-    "«Mi escritorio» ya no puede quedarse parada según el alto de la ventana.",
-    "Fluira ya no abre los programas que hay en marcha de fondo para saber cómo se llaman: si uno era sospechoso, el antivirus avisaba diciendo que lo había abierto Fluira."
+    "El buscador ya no se para con cada letra que escribes, e Inicio y los demás menús se abren con menos tirones.",
+    "La letra a pantalla completa sube más suelta, sobre todo con «Sin la tarjeta gráfica» puesto.",
+    "La pantalla completa encuentra más letras: si una forma de buscarla falla, prueba con otras, y si aun así no sale puedes pulsar «Buscar otra vez». Si la búsqueda está apagada, se enciende ahí mismo.",
+    "A la izquierda salen también las canciones que más oyes. Fluira las cuenta desde ahora, solo en tu ordenador, así que tardan unos días en salir. Si es de Spotify y ya no se puede volver a ella, al pulsarla se abre en su buscador."
   ],
   "notes_en": [
-    "Music, full screen: big lyrics as they are sung, the cover and the songs that have played on the left, and the controls below. Click a song to go back to it, or a line of the lyrics to jump to that moment.",
-    "The background moves with the colors of the cover, stays on one color or is a video of yours. If you keep your music videos in a folder, the one named like the song shows up by itself, in time with it.",
-    "It opens from Music, from the widget's menu, from the island, from the taskbar or with a shortcut.",
-    "Fluira's own Start, search, notifications and quick settings, made of its glass. Each one has its switch in \"Start and search\", and any you leave off is still the one from Windows.",
-    "The search is small and opens with Windows + S: it finds your apps, your files and Windows settings, and it does sums too.",
-    "When switching windows, the animation no longer goes over the bar, not even for an instant.",
-    "Right-clicking the taskbar adds and removes things, moves it to the top or the bottom, undoes the last change and quits Fluira.",
-    "\"My desktop\" can no longer freeze at certain window heights.",
-    "Fluira no longer opens the programs running in the background to find out their names: if one was suspicious, the antivirus warned that Fluira had opened it."
+    "The search no longer stops with every letter you type, and Start and the other menus open with fewer hiccups.",
+    "The full-screen lyrics move more smoothly, above all with \"Without the graphics card\" on.",
+    "Full screen finds more lyrics: if one way of searching fails it tries others, and if they still don't show up you can click \"Search again\". If the search is off, you can turn it on right there.",
+    "The songs you hear the most also show up on the left. Fluira starts counting them now, only on your PC, so they take a few days to appear. If it's from Spotify and there's no way back to it, clicking it opens it in Spotify's search."
   ]
 }

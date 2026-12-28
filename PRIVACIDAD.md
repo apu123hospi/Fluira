@@ -11,7 +11,7 @@
 - Tus ajustes, tus juegos, tus mascotas, los últimos tests de red y las notas del calendario. Están en `%LOCALAPPDATA%\Fluira` y, si la instalas desde
   Microsoft Store, en la carpeta que Windows le da, que se borra al desinstalarla.
 - De tus vídeos y de los archivos que dejas en la isla, solo dónde están.
-- Las últimas 40 canciones que han sonado, para la música a pantalla completa. Se borran y se apagan en su página.
+- Las últimas canciones que han sonado y cuántas veces las oyes, para la música a pantalla completa. Se guardan solo en tu ordenador, y se borran y se apagan en su página.
 - Con el Inicio o el buscador de Fluira, cuántas veces abres cada programa desde ellos, para ponerte antes los que más usas.
 - Si conectas Discord, el permiso que le das, cifrado por Windows.
 - Una lista de las piezas de la propia Fluira que se usan al abrirla, para que la próxima vez vaya más suelta. No dice nada de ti.
@@ -70,7 +70,7 @@ Last reviewed: December 28, 2026. It covers both the Microsoft Store edition and
 - Your settings, games, pets, latest network tests and calendar notes. They are in `%LOCALAPPDATA%\Fluira` or, if you install it from Microsoft Store, in
   the folder Windows gives it, which is deleted when you uninstall it.
 - For your videos and the files you leave in the island, only where they are.
-- The last 40 songs that have played, for the full-screen music. You can clear them or turn this off on its page.
+- The latest songs that have played and how often you hear them, for the full-screen music. They stay on your PC, and you can clear them or turn this off on its page.
 - With Fluira's Start or search, how many times you open each app from them, to show the ones you use most first.
 - If you connect Discord, the permission you grant, encrypted by Windows.
 - A list of the parts of Fluira itself that are used when you open it, so it runs smoother next time. It says nothing about you.
