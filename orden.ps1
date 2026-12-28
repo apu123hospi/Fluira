@@ -22,7 +22,7 @@ switch -Wildcard ($Parte) {
   'iman*'   { $a = '-method Fluira.Tests.DesktopTests.Music_widget_follows_the_hand_without_jumps'; $veces = 3 }
   'ritmo*'  { $a = '-method Fluira.Tests.SwitcherScreenTests.Windows_move_at_the_pace_of_the_monitor'; $veces = 2 }
   'tema-*'  { $env:TEMAS = ($Parte -split '-')[1]; $a = "-method $N.ThemeTests.Every_page_reads_well -method $N.ThemeTests.Every_piece_can_be_drawn_at_any_size" }
-  'temas'   { $a = "-method $N.ThemeTests.The_previews_of_the_desktop_stay_the_same -method $N.ThemeTests.Only_the_main_window_wears_the_theme -method $N.ThemeTests.A_released_window_takes_its_theme_with_it -method $N.ThemeTests.Changing_the_theme_leaves_nothing_of_the_last_one -method $N.ThemeTests.Every_key_of_a_theme_replaces_a_usual_one" }
+  'temas'   { $a = "-method $N.ThemeTests.The_desktop_page_settles_at_any_height -method $N.ThemeTests.The_previews_of_the_desktop_stay_the_same -method $N.ThemeTests.Only_the_main_window_wears_the_theme -method $N.ThemeTests.A_released_window_takes_its_theme_with_it -method $N.ThemeTests.Changing_the_theme_leaves_nothing_of_the_last_one -method $N.ThemeTests.Every_key_of_a_theme_replaces_a_usual_one" }
   'paginas' { $a = "-method $N.ScreenshotTests.Every_customizable_page_renders" }
   'toque'   { $a = "-class $N.TouchTests" }
   'captura*' { $a = '-method Fluira.Tests.BarWindowsTests.A_capture_does_not_hide_the_bar'; $veces = 3 }
@@ -32,7 +32,7 @@ switch -Wildcard ($Parte) {
   'barra*'  { $a = "-class $N.BarWindowsTests" }
   'isla*' { $a = '-method Fluira.Tests.DesktopTests.The_island_opens_under_the_mouse_and_does_not_get_in_the_way'; $veces = 3 }
   'concierto*' { $a = "-class $N.ConcertTests" }
-  'menus*' { $a = "-class $N.MenusTests -class $N.MenuDrawingTests -class $N.BarPagesTests" }
+  'menus*' { $a = "-class $N.MenusTests -class $N.MenuDrawingTests -class $N.BarPagesTests -class $N.BarMenuTests" }
   'claras' { $a = "-class $N.ClearWindowTests" }
   'letra-hz*' { $a = "-method $N.SpeedTests.Lyrics_on_the_screen_move_with_the_monitor" }
   'chico' { $a = '-method Fluira.Tests.SwitcherScreenTests.A_small_window_comes_back_where_it_stays -method Fluira.Tests.SwitcherScreenTests.A_minimized_window_comes_with_one_animation_only' }
