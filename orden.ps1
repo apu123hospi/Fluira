@@ -51,6 +51,7 @@ switch -Wildcard ($Parte) {
   'apagar'  { $a = "-method $N.DesktopTests.Turning_it_off_for_a_moment_leaves_windows_as_it_was -method $N.DesktopTests.The_volume_is_shown_by_windows_or_by_fluira_but_never_by_both" }
   'reposo1' { $env:TOCA = 'Pets,Desk,Clock,Lyrics'; $a = "-method $N.SpeedTests.A_page_opens" }
   'reposo2' { $env:TOCA = 'Lyrics,Discord,Toasts,Overlay,Crosshair,Performance,Memory,Screen,Sound,Network,Advice,Look,Footprint,Updates,Max'; $a = "-method $N.SpeedTests.A_page_opens" }
+  'letras' { $env:LETRAS = 'todo'; $a = "-method $N.LyricsTests.Known_songs_have_their_lyrics" }
   'lag-con' { $env:TIRONES = 'todo nuevas'; $a = "-method $N.StallTests.Where_the_window_stutters" }
   'lag-sin' { $env:TIRONES = 'todo sin tarjeta nuevas'; $a = "-method $N.StallTests.Where_the_window_stutters" }
   'tirones' { $env:TIRONES = 'abrir'; $a = "-method $N.StallTests.Where_the_window_stutters" }
