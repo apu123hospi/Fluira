@@ -1,0 +1,44 @@
+# Pasa un Fluira.exe ya compilado por varios Windows limpios. Aquí no lo ejecuta nadie: va en .github/workflows/ de la rama «prueba-windows» del repositorio público,
+# con el programa en Fluira.exe, y rust/pruebas/, tests/efectos.ps1 y tools/firmar.ps1 en su sitio. LEEME.md dice cómo.
+name: Fluira 5 en Windows
+on:
+  push:
+    branches: [prueba-windows]
+permissions:
+  contents: read
+jobs:
+  defender:
+    strategy:
+      fail-fast: false
+      matrix:
+        en: [windows-2025, windows-2022]
+        vez: [1, 2, 3]
+    runs-on: ${{ matrix.en }}
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - shell: pwsh
+        run: ./rust/pruebas/defensa.ps1 Fluira.exe
+  arranque:
+    strategy:
+      fail-fast: false
+      matrix:
+        en: [windows-2025, windows-2022]
+    runs-on: ${{ matrix.en }}
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: La herramienta de firmar versiones firma lo que debe
+        shell: powershell
+        run: ./rust/pruebas/firma.ps1
+      - name: Encender los efectos
+        shell: pwsh
+        run: ./tests/efectos.ps1
+      - name: Arranca, se ve y se cierra bien
+        shell: pwsh
+        run: ./rust/pruebas/arranque.ps1 Fluira.exe -Capturas capturas
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: capturas-${{ matrix.en }}
+          path: capturas
