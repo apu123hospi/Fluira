@@ -18,8 +18,8 @@ function Foto($nombre) {
 Set-ItemProperty 'HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\AppModelUnlock' AllowAllTrustedApps 1 -Type DWord -Force -ErrorAction SilentlyContinue
 $quien = 'CN=B9FE9B01-2C81-400E-A963-48796D625684'
 $cert = New-SelfSignedCertificate -Type Custom -Subject $quien -KeyUsage DigitalSignature -CertStoreLocation Cert:\CurrentUser\My -TextExtension '2.5.29.37={text}1.3.6.1.5.5.7.3.3', '2.5.29.19={text}'
-Export-Certificate $cert -FilePath cert.cer | Out-Null
-Import-Certificate cert.cer -CertStoreLocation Cert:\LocalMachine\TrustedPeople | Out-Null
+Export-Certificate -Cert $cert -FilePath cert.cer | Out-Null
+Import-Certificate -FilePath cert.cer -CertStoreLocation Cert:\LocalMachine\TrustedPeople | Out-Null
 $firma = Get-ChildItem 'C:\Program Files (x86)\Windows Kits\10\bin\*\x64\signtool.exe' | Sort-Object FullName | Select-Object -Last 1
 function Instala($paquete) {
     & $firma.FullName sign /fd SHA256 /sha1 $cert.Thumbprint $paquete | Out-Null
