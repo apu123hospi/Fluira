@@ -518,6 +518,3 @@ Fluira is free and made by one person in their spare time. If you like it, you c
 
 Only the latest one is here: earlier ones are no longer offered. This repository only has the compiled program. Fluira 4 has been submitted to Microsoft Store and is waiting for its review; version 5
 will follow.
-
-The engine that draws the glass comes from [Lucent Obsidian](https://github.com/Ayoub-Yone/Lucent-Obsidian), by Ayoub-Yone, under the MIT licence. The icons are from [Lucide](https://lucide.dev) and
-the typeface is Hanken Grotesk. All the licences are inside the app, in **Settings**.

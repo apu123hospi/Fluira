@@ -544,6 +544,3 @@ Fluira es gratis y la hace una persona en su tiempo libre. Si te gusta, puedes [
 ## Versiones
 
 Aquí solo está la última: las anteriores ya no se ofrecen. Este repositorio solo tiene el programa ya compilado. Fluira 4 está enviada a Microsoft Store y espera su revisión; la 5 irá después.
-
-El motor que dibuja el cristal sale de [Lucent Obsidian](https://github.com/Ayoub-Yone/Lucent-Obsidian), de Ayoub-Yone, con licencia MIT. Los iconos son de [Lucide](https://lucide.dev) y la
-letra es Hanken Grotesk. Todas las licencias están dentro del programa, en **Ajustes**.
