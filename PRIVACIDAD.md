@@ -2,7 +2,7 @@
 
 *[English below](#privacy-in-fluira)*
 
-Última revisión: 29 de diciembre de 2026. Vale para Fluira 5. Lo que cambia en Fluira 4, que es la que puede haber en Microsoft Store, está [al final](#fluira-4).
+Última revisión: 30 de diciembre de 2026. Vale para Fluira 5. Lo que cambia en Fluira 4, que es la que puede haber en Microsoft Store, está [al final](#fluira-4).
 
 **Lo tuyo se queda en tu equipo.** Fluira no tiene cuentas, anuncios ni estadísticas de uso, y tampoco servidores. No recoge datos personales, no los vende y no los comparte.
 
@@ -34,7 +34,9 @@ Cada cosa, solo si enciendes la función que la necesita:
 - **Música.** El título, el artista, la carátula y por dónde va la canción.
 - **Tus archivos.** El buscador le pregunta por su nombre al índice que ya tiene Windows, e Inicio enseña los últimos que has abierto. No los abre ni mira lo que hay dentro.
 - **Portapapeles.** Lo que copias, mientras Fluira está abierta. Se salta lo de los gestores de contraseñas.
-- **Notificaciones de Windows.** Si las pones en la isla o en los avisos de cristal y le das permiso. No salen de tu equipo ni se guardan.
+- **Notificaciones de Windows.** Si las pones en la isla o en los avisos de cristal y le das permiso. No salen de tu equipo ni se guardan. Si solo cambias dónde salen o cuánto se ven,
+  mueve su ventana desde fuera y no lee lo que dicen.
+- **Carpetas de Windows.** Si cambias su aspecto, dónde están sus ventanas. No mira qué carpeta es ni lo que hay dentro.
 - **Juegos.** Cuántos fotogramas dibuja el que está abierto: lo cuenta Windows. Fluira no entra en ningún juego ni lee su memoria.
 - **Mando.** Lo que pulsas en él, para dibujarlo. Si lo envías a OBS, lo enseña en una página que solo se abre desde tu equipo.
 - **Red.** Lo que baja y sube cada programa, los datos de tu conexión y las Wi-Fi de alrededor. Windows 11 cuenta eso último como ubicación y puede pedirte ese permiso. Fluira no usa tu ubicación.
@@ -82,7 +84,7 @@ Escríbelas en [Issues](https://github.com/apu123hospi/Fluira/issues). Si algo d
 
 # Privacy in Fluira
 
-Last reviewed: December 29, 2026. It covers Fluira 5. What's different in Fluira 4, the one that may be on Microsoft Store, is [at the end](#fluira-4-1).
+Last reviewed: December 30, 2026. It covers Fluira 5. What's different in Fluira 4, the one that may be on Microsoft Store, is [at the end](#fluira-4-1).
 
 **What's yours stays on your PC.** Fluira has no accounts, ads or usage statistics, and no servers either. It does not collect personal data, sell it or share it.
 
@@ -114,7 +116,9 @@ Each one, only if you turn on the feature that needs it:
 - **Music.** The title, artist, cover and position of the song.
 - **Your files.** Search asks the index Windows already keeps, by name, and Start shows the last ones you opened. It does not open them or look at what is inside.
 - **Clipboard.** What you copy, while Fluira is open. It skips what comes from password managers.
-- **Windows notifications.** If you put them in the island or in the glass notices and give permission. They never leave your computer and are not kept.
+- **Windows notifications.** If you put them in the island or in the glass notices and give permission. They never leave your computer and are not kept. If you only change where they
+  show up or how visible they are, it moves their window from outside and doesn't read what they say.
+- **Windows folders.** If you change their look, where their windows are. It doesn't check which folder it is or what is inside.
 - **Games.** How many frames the open one draws: Windows counts them. Fluira does not get inside any game or read its memory.
 - **Controller.** What you press on it, to draw it. If you send it to OBS, it shows it on a page that only opens from your own PC.
 - **Network.** What each app downloads and uploads, the details of your connection and the Wi-Fi networks around you. Windows 11 counts the last one as location and may ask you for that permission. Fluira does not use your location.

@@ -44,6 +44,13 @@ Fluira 5 has been written again from scratch, in Rust. Your graphics card draws 
 - **Widgets inside the bar:** the song with its lyrics, in six ways, the weather, your PC, the timer, the last thing you copied or your AI.
 - **Waves that follow the music,** behind the icons.
 
+### Windows folders and notifications
+
+![The pages that change Windows folders and notifications](imagenes/windows.en.jpg)
+
+- **Folders** that are transparent or made of light, dark or tinted glass, with their border and corners. On Windows 11, version 22H2 or later.
+- **Notifications** where you choose and as see-through as you like. Or Fluira shows them, with its own design.
+
 ### Start, search and menus
 
 ![Start, search, the calendar and the equalizer, coming out of the bar](imagenes/menus.en.jpg)
@@ -85,6 +92,10 @@ Fluira 5 has been written again from scratch, in Rust. Your graphics card draws 
 ![Full-screen music: just the lyrics, with the cover, on a vinyl and with the controls](imagenes/musica.en.jpg)
 
 - **Full screen,** with the lyrics as they are sung and the colours of the cover. Click a line to jump to it.
+- **On the desktop background,** behind the icons: what is being sung, in big letters, with five designs.
+
+![The page for the lyrics on the background, with one of its designs](imagenes/letra.en.jpg)
+
 - **A 10-band equalizer,** with ready-made curves, your own and one for each app. It needs [Equalizer APO](https://sourceforge.net/projects/equalizerapo/), which is free.
 - **The volume of each app,** with mixes that change them all at once.
 
@@ -94,12 +105,13 @@ Fluira 5 has been written again from scratch, in Rust. Your graphics card draws 
 
 - **Launcher.** It finds your Steam, Epic and Riot games. Each one can have its resolution, colours and crosshair: they are set when it opens and removed when it closes.
 - **Meters.** FPS, temperatures and power on top of the game, without blocking clicks.
+- **Custom resolutions,** any you want. Creating one your screen doesn't have needs an NVIDIA or AMD card.
 - **A crosshair** in the middle of the screen. **Your controller,** drawn while you play, for OBS too.
 - **It never gets inside a game:** these are Fluira's own windows, on top.
 
 ![The Discord call on screen, with each person's volume, the channels, the microphone and what you share](imagenes/discord.en.jpg)
 
-- **Your Discord call, without opening Discord.** Who is talking, muting yourself, changing channel or microphone, each person's volume and sharing your screen.
+- **Your Discord call, without going to its window.** Who is talking, muting yourself, changing channel or microphone, each person's volume and sharing your screen.
 
 ### Alt + Tab
 
@@ -119,7 +131,7 @@ Fluira 5 has been written again from scratch, in Rust. Your graphics card draws 
 ![Snow, the live wallpaper, the mouse trail and the cursors](imagenes/adornos.en.jpg)
 
 - **Snow** that piles up on the bar and the clock, and that you can make snowballs with. **Trails** for the mouse. **Cursors** in 28 models.
-- **Live wallpaper:** 33 drawings made by your graphics card, or your videos. It goes away by itself when you play.
+- **Live wallpaper:** 33 drawings made by your graphics card, or your videos, in step with your monitor. It goes away by itself when you play.
 
 ### Your PC
 
@@ -133,7 +145,23 @@ The pictures are from the app, with sample data.
 
 ## What's new
 
-### 5.0.0, the latest
+### 5.1.0, the latest
+
+- The live wallpaper keeps pace with your monitor, at 75, 144 or 165 Hz too, and runs at about 60 frames per second by default: it used to stutter.
+- Big lyrics are back: what is being sung fills the desktop background, behind the icons, with five designs and the colors of the cover.
+- Windows folders, your way: transparent or in light, dark or tinted glass, with their border and corners. On Windows 11, version 22H2 or later.
+- Windows notifications show up where you choose and as see-through as you like. Or Fluira shows them, with its own design.
+- Custom resolutions: type one that isn't listed, like 1440 × 1080. Creating one your screen doesn't have needs an NVIDIA or AMD card.
+- The wave the cursor makes on the bar is bigger, and you choose how much and how many icons it reaches.
+- Share your screen on Discord from Fluira. Discord has to be open and allow it once.
+- The equalizer tells you why it can't be heard and takes you to where it is fixed: Equalizer APO is missing, it isn't set up on that speaker, or Windows has audio enhancements turned off.
+- Window previews go away when the cursor is no longer over them.
+- The window is tidier: long sections are split in a row below the tabs. And there is a button at the bottom to support Fluira on Ko-fi.
+
+<details>
+<summary>Earlier versions</summary>
+
+### 5.0.0
 
 - Fluira has been rebuilt from scratch: it is drawn entirely by the graphics card, opens sooner and barely uses anything while nothing moves. And it is all liquid glass, with a more serious look.
 - Menus come off the bar like a drop: volume, network, calendar, music, your apps. Start and search are new, and each part can be turned off to keep the Windows one.
@@ -148,9 +176,6 @@ The pictures are from the app, with sample data.
 - When a new version comes out, Fluira tells you and you download it from its page: it no longer replaces itself.
 - Your games, calendar notes and language are brought over from version 4. The look has to be chosen again, because nothing is the same as before.
 - Not there yet: the Windows look (its bar, menus and Explorer), the video behind the music and languages other than Spanish or English. Fluira MAX isn't either: for now everything is open to everyone.
-
-<details>
-<summary>Earlier versions</summary>
 
 ### 4.3.1
 
@@ -423,7 +448,7 @@ Because few people have downloaded it yet and it doesn't carry a paid certificat
 
 ### If Microsoft Defender says it is a trojan
 
-With 5.0.0, Defender may say `Trojan:Win32/Bearfoos.A!ml` the first time you open it, and remove the file. We know, and we haven't been able to avoid it yet.
+With 5.1.0, Defender may say `Trojan:Win32/Bearfoos.A!ml` the first time you open it, and remove the file. We know, and we haven't been able to avoid it yet.
 
 - It is an automatic verdict from Microsoft's cloud on new, unsigned programs, not something it found inside. In our tests it gives the same name to an empty program of the same size.
 - With the same file, it shows up about half the time on the newest Windows and almost never on earlier ones. Where it shows up, it stays that way for a few weeks on that computer.
@@ -457,7 +482,7 @@ The result has to match the `sha256` in [version.json](version.json), ignoring u
 ### What it stores and what it changes
 
 - Your settings, games, notes and the rest stay on your PC, in `%LOCALAPPDATA%\Fluira 5`. The keys of your AIs, their conversations and Discord's permission, encrypted by Windows with your account.
-- In Windows it only changes what you ask for: opening at startup, the cursors, the resolution, the colour or the volume. With its bar on it hides the Windows one, and gives it back when it closes.
+- In Windows it only changes what you ask for: opening at startup, the cursors, the resolution, the colour, the volume, or how its folders and notifications look. It does that last part from outside, without reading what they say, and leaves it as it was when it closes. With its bar on it hides the Windows one, and gives it back when it closes.
 
 ### What it connects to
 

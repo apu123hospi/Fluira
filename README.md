@@ -44,6 +44,13 @@ Fluira 5 está escrita otra vez desde cero, en Rust. La dibuja entera tu tarjeta
 - **Widgets dentro de la barra:** la canción con su letra, de seis formas, el tiempo, tu ordenador, el temporizador, lo último que has copiado o tu IA.
 - **Olas al ritmo de la música,** por detrás de los iconos.
 
+### Las carpetas y las notificaciones de Windows
+
+![Las páginas para cambiar las carpetas y las notificaciones de Windows](imagenes/windows.jpg)
+
+- **Carpetas** transparentes, de cristal claro, oscuro o con color, con su borde y sus esquinas. En Windows 11, desde la 22H2.
+- **Notificaciones** en el sitio que elijas y más o menos transparentes. O las enseña Fluira, con su diseño.
+
 ### Inicio, buscador y menús
 
 ![El Inicio, el buscador, el calendario y el ecualizador, saliendo de la barra](imagenes/menus.jpg)
@@ -85,6 +92,10 @@ Fluira 5 está escrita otra vez desde cero, en Rust. La dibuja entera tu tarjeta
 ![La música a pantalla completa: solo la letra, con la carátula, en un vinilo y con los mandos](imagenes/musica.jpg)
 
 - **A pantalla completa,** con la letra según se canta y los colores de la carátula. Pulsa una línea para ir a ese momento.
+- **En el fondo del escritorio,** detrás de los iconos: lo que se canta, en grande, con cinco diseños.
+
+![La página de la letra en el fondo, con uno de sus diseños](imagenes/letra.jpg)
+
 - **Ecualizador de 10 bandas,** con curvas ya hechas, las tuyas y una para cada programa. Necesita [Equalizer APO](https://sourceforge.net/projects/equalizerapo/), que es gratis.
 - **El volumen de cada programa,** con mezclas que los cambian todos de golpe.
 
@@ -94,12 +105,13 @@ Fluira 5 está escrita otra vez desde cero, en Rust. La dibuja entera tu tarjeta
 
 - **Lanzador.** Encuentra tus juegos de Steam, Epic y Riot. Cada uno puede llevar su resolución, sus colores y su mira: se ponen al abrirlo y se quitan al cerrarlo.
 - **Medidores.** FPS, temperaturas y consumo encima del juego, sin tapar los clics.
+- **Resoluciones a mano,** la que quieras. Crear una que tu pantalla no trae necesita una tarjeta NVIDIA o AMD.
 - **Mira,** en el centro de la pantalla. **Tu mando,** dibujado mientras juegas, también para OBS.
 - **No se mete en ningún juego:** son ventanas de Fluira, por encima.
 
 ![La llamada de Discord en pantalla, con el volumen de cada uno, los canales, el micrófono y lo que compartes](imagenes/discord.jpg)
 
-- **La llamada de Discord, sin abrir Discord.** Quién habla, silenciarte, cambiar de canal o de micrófono, el volumen de cada persona y compartir la pantalla.
+- **La llamada de Discord, sin ir a su ventana.** Quién habla, silenciarte, cambiar de canal o de micrófono, el volumen de cada persona y compartir la pantalla.
 
 ### Alt + Tab
 
@@ -119,7 +131,7 @@ Fluira 5 está escrita otra vez desde cero, en Rust. La dibuja entera tu tarjeta
 ![La nieve, el fondo animado, el rastro del ratón y los cursores](imagenes/adornos.jpg)
 
 - **Nieve** que se amontona en la barra y en el reloj, y con la que se hacen bolas. **Rastros** para el ratón. **Cursores** con 28 modelos.
-- **Fondo animado:** 33 dibujos que hace tu tarjeta gráfica, o tus vídeos. Se quita solo al jugar.
+- **Fondo animado:** 33 dibujos que hace tu tarjeta gráfica, o tus vídeos, al paso de tu monitor. Se quita solo al jugar.
 
 ### Tu ordenador
 
@@ -133,7 +145,23 @@ Las fotos son de la aplicación, con datos de ejemplo.
 
 ## Novedades
 
-### 5.0.0, la última
+### 5.1.0, la última
+
+- El fondo animado va al paso de tu monitor, también a 75, 144 o 165 Hz, y por defecto a unas 60 imágenes por segundo: antes daba tirones.
+- Vuelve la letra en grande: lo que se canta llena el fondo del escritorio, detrás de los iconos, con cinco diseños y los colores de la carátula.
+- Las carpetas de Windows, a tu gusto: transparentes, de cristal claro, oscuro o con color, con su borde y sus esquinas. En Windows 11, desde la 22H2.
+- Las notificaciones de Windows salen en el sitio que elijas y más o menos transparentes. O las enseña Fluira, con su diseño.
+- Resoluciones a mano: escribe la que no salga en la lista, como 1440 × 1080. Crear una que tu pantalla no trae necesita una tarjeta NVIDIA o AMD.
+- La ola que hace el cursor en la barra es más grande, y eliges cuánto y hasta cuántos iconos llega.
+- Compartir la pantalla en Discord desde Fluira. Discord tiene que estar abierto y dar permiso una vez.
+- El ecualizador dice por qué no se oye y lleva al sitio donde se arregla: si falta Equalizer APO, si no está puesto en ese altavoz o si Windows tiene apagadas las mejoras de audio.
+- Las vistas previas de las ventanas se van cuando el cursor ya no está encima.
+- La ventana es más ordenada: los apartados largos se reparten en una fila debajo de las pestañas. Y abajo hay un botón para apoyar Fluira en Ko-fi.
+
+<details>
+<summary>Versiones anteriores</summary>
+
+### 5.0.0
 
 - Fluira se ha hecho otra vez desde cero: la dibuja entera la tarjeta gráfica, se abre antes y, si no se mueve nada, apenas gasta. Y es toda de cristal líquido, con un aspecto más serio.
 - Los menús se despegan de la barra como una gota: el volumen, la red, el calendario, la música, tus programas. Inicio y el buscador son nuevos, y cada parte se puede apagar para quedarte con la de Windows.
@@ -148,9 +176,6 @@ Las fotos son de la aplicación, con datos de ejemplo.
 - Cuando sale una versión nueva, Fluira avisa y se descarga de su página: ya no se cambia sola.
 - De la 4 se traen tus juegos, las notas del calendario y el idioma. El aspecto se elige otra vez, porque nada es igual que antes.
 - Todavía no están el aspecto de Windows (su barra, sus menús y el Explorador), el vídeo detrás de la música y los idiomas que no son español o inglés. Fluira MAX tampoco: por ahora está todo abierto para todos.
-
-<details>
-<summary>Versiones anteriores</summary>
 
 ### 4.3.1
 
@@ -448,7 +473,7 @@ Ejecutar de todas formas**.
 
 ### Si Microsoft Defender dice que es un troyano
 
-Con la 5.0.0, Defender puede decir `Trojan:Win32/Bearfoos.A!ml` la primera vez que la abres, y quitar el archivo. Lo sabemos y todavía no hemos podido evitarlo.
+Con la 5.1.0, Defender puede decir `Trojan:Win32/Bearfoos.A!ml` la primera vez que la abres, y quitar el archivo. Lo sabemos y todavía no hemos podido evitarlo.
 
 - Es un juicio automático de la nube de Microsoft sobre programas nuevos y sin firma, no algo que haya encontrado dentro. En nuestras pruebas le pone el mismo nombre a un programa vacío del
   mismo tamaño.
@@ -484,7 +509,7 @@ El resultado tiene que ser igual que el `sha256` de [version.json](version.json)
 
 - Tus ajustes, tus juegos, tus notas y lo demás se quedan en tu equipo, en `%LOCALAPPDATA%\Fluira 5`. Las claves de tus IAs, sus conversaciones y el permiso de Discord, cifrados por Windows con tu
   cuenta.
-- En Windows solo cambia lo que le pides: que se abra al encender, los cursores, la resolución, el color o el volumen. Con su barra puesta esconde la de Windows, y la devuelve al cerrarse.
+- En Windows solo cambia lo que le pides: que se abra al encender, los cursores, la resolución, el color, el volumen, o cómo se ven sus carpetas y sus notificaciones. Eso último lo hace desde fuera, sin leer lo que ponen, y al cerrarse lo deja como estaba. Con su barra puesta esconde la de Windows, y la devuelve al cerrarse.
 
 ### A qué se conecta
 
