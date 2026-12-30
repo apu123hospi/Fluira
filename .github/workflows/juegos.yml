@@ -10,14 +10,15 @@ jobs:
       fail-fast: false
       matrix:
         en: [windows-2025, windows-2022]
+        que: [juegos, paseo]
     runs-on: ${{ matrix.en }}
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
       - shell: powershell
-        run: ./juegos.ps1
+        run: ./${{ matrix.que }}.ps1
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: capturas-${{ matrix.en }}
+          name: capturas-${{ matrix.que }}-${{ matrix.en }}
           path: salida

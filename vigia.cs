@@ -12,6 +12,8 @@ public class Vigia {
   public static void Win() { keybd_event(0x5B, 0, 1, IntPtr.Zero); Thread.Sleep(80); keybd_event(0x5B, 0, 3, IntPtr.Zero); }
   [DllImport("kernel32.dll")] static extern bool SetProcessInformation(IntPtr p, int what, ref int v, int size);
   public static void Memory(int v) { SetProcessInformation(Process.GetCurrentProcess().Handle, 0, ref v, 4); }
+  [DllImport("user32.dll", CharSet = CharSet.Unicode)] static extern IntPtr FindWindowW(string c, string t);
+  public static int[] Window(string c) { R r; GetWindowRect(FindWindowW(c, null), out r); return new[] { r.l, r.t, r.r - r.l, r.b - r.t }; }
   static string Name(IntPtr h) { int pid; GetWindowThreadProcessId(h, out pid); string p = "?"; try { p = Process.GetProcessById(pid).ProcessName; } catch {} var c = new StringBuilder(80); GetClassNameW(h, c, 80); var t = new StringBuilder(40); GetWindowTextW(h, t, 40); return p + "/" + c + "/" + t; }
   static volatile bool on; static Thread thread;
   public static void Start(string file) { on = true; thread = new Thread(() => Watch(file)); thread.IsBackground = true; thread.Start(); }
