@@ -11,23 +11,19 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { en: windows-2025, modo: normal, exe: Fluira.exe, vez: 1 }
-          - { en: windows-2025, modo: normal, exe: Fluira.exe, vez: 2 }
-          - { en: windows-2025, modo: normal, exe: Fluira.exe, vez: 3 }
-          - { en: windows-2025, modo: normal, exe: Fluira.exe, vez: 4 }
-          - { en: windows-2025, modo: normal, exe: hola.exe, vez: 1 }
-          - { en: windows-2025, modo: normal, exe: hola.exe, vez: 2 }
-          - { en: windows-2025, modo: normal, exe: hola.exe, vez: 3 }
-          - { en: windows-2025, modo: normal, exe: hola.exe, vez: 4 }
-          - { en: windows-2025, modo: normal, exe: hola-todo.exe, vez: 1 }
-          - { en: windows-2025, modo: normal, exe: hola-todo.exe, vez: 2 }
-          - { en: windows-2025, modo: normal, exe: hola-todo.exe, vez: 3 }
-          - { en: windows-2025, modo: normal, exe: hola-todo.exe, vez: 4 }
-          - { en: windows-2025, modo: normal, exe: hola-sensibles.exe, vez: 1 }
-          - { en: windows-2025, modo: normal, exe: hola-sensibles.exe, vez: 2 }
-          - { en: windows-2025, modo: normal, exe: hola-sensibles.exe, vez: 3 }
-          - { en: windows-2025, modo: normal, exe: hola-sensibles.exe, vez: 4 }
-    name: ${{ matrix.en }} ${{ matrix.modo }} ${{ matrix.exe }} ${{ matrix.vez }}
+          - { en: windows-2025, modo: normal, exe: Fluira.exe, nombre: vieja, vez: 1 }
+          - { en: windows-2025, modo: normal, exe: Fluira.exe, nombre: vieja, vez: 2 }
+          - { en: windows-2025, modo: normal, exe: Fluira.exe, nombre: vieja, vez: 3 }
+          - { en: windows-2025, modo: normal, exe: Fluira.exe, nombre: vieja, vez: 4 }
+          - { en: windows-2025, modo: normal, exe: Fluira.exe, nombre: vieja, vez: 5 }
+          - { en: windows-2025, modo: normal, exe: Fluira.exe, nombre: vieja, vez: 6 }
+          - { en: windows-2025, modo: normal, exe: nueva/Fluira.exe, nombre: nueva, vez: 1 }
+          - { en: windows-2025, modo: normal, exe: nueva/Fluira.exe, nombre: nueva, vez: 2 }
+          - { en: windows-2025, modo: normal, exe: nueva/Fluira.exe, nombre: nueva, vez: 3 }
+          - { en: windows-2025, modo: normal, exe: nueva/Fluira.exe, nombre: nueva, vez: 4 }
+          - { en: windows-2025, modo: normal, exe: nueva/Fluira.exe, nombre: nueva, vez: 5 }
+          - { en: windows-2025, modo: normal, exe: nueva/Fluira.exe, nombre: nueva, vez: 6 }
+    name: ${{ matrix.en }} ${{ matrix.modo }} ${{ matrix.nombre }} ${{ matrix.vez }}
     runs-on: ${{ matrix.en }}
     timeout-minutes: 15
     steps:
@@ -37,5 +33,5 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: mplog-${{ matrix.en }}-${{ matrix.modo }}-${{ matrix.exe }}-${{ matrix.vez }}
+          name: mplog-${{ matrix.nombre }}-${{ matrix.modo }}-${{ matrix.vez }}
           path: mplog
