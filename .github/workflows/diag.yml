@@ -1,0 +1,37 @@
+# Por qué salta el Defender: el mismo programa, con el Defender puesto de varias maneras, y otro mínimo hecho con las mismas herramientas.
+name: Diagnóstico del Defender
+on:
+  push:
+    branches: [prueba-windows]
+permissions:
+  contents: read
+jobs:
+  diag:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { en: windows-2025, modo: normal, exe: Fluira.exe, vez: 1 }
+          - { en: windows-2025, modo: normal, exe: Fluira.exe, vez: 2 }
+          - { en: windows-2025, modo: normal, exe: Fluira.exe, vez: 3 }
+          - { en: windows-2025, modo: casa, exe: Fluira.exe, vez: 1 }
+          - { en: windows-2025, modo: casa, exe: Fluira.exe, vez: 2 }
+          - { en: windows-2025, modo: casa, exe: Fluira.exe, vez: 3 }
+          - { en: windows-2025, modo: sin-nube, exe: Fluira.exe, vez: 1 }
+          - { en: windows-2025, modo: sin-nube, exe: Fluira.exe, vez: 2 }
+          - { en: windows-2025, modo: normal, exe: hola.exe, vez: 1 }
+          - { en: windows-2025, modo: normal, exe: hola.exe, vez: 2 }
+          - { en: windows-2022, modo: normal, exe: Fluira.exe, vez: 1 }
+          - { en: windows-2022, modo: casa, exe: Fluira.exe, vez: 1 }
+    name: ${{ matrix.en }} ${{ matrix.modo }} ${{ matrix.exe }} ${{ matrix.vez }}
+    runs-on: ${{ matrix.en }}
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - shell: pwsh
+        run: ./diag.ps1 ${{ matrix.exe }} ${{ matrix.modo }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mplog-${{ matrix.en }}-${{ matrix.modo }}-${{ matrix.exe }}-${{ matrix.vez }}
+          path: mplog
