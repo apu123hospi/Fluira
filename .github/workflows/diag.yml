@@ -11,18 +11,22 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { en: windows-2025, modo: normal, exe: Fluira.exe, nombre: vieja, vez: 1 }
-          - { en: windows-2025, modo: normal, exe: Fluira.exe, nombre: vieja, vez: 2 }
-          - { en: windows-2025, modo: normal, exe: Fluira.exe, nombre: vieja, vez: 3 }
-          - { en: windows-2025, modo: normal, exe: Fluira.exe, nombre: vieja, vez: 4 }
-          - { en: windows-2025, modo: normal, exe: Fluira.exe, nombre: vieja, vez: 5 }
-          - { en: windows-2025, modo: normal, exe: Fluira.exe, nombre: vieja, vez: 6 }
           - { en: windows-2025, modo: normal, exe: nueva/Fluira.exe, nombre: nueva, vez: 1 }
           - { en: windows-2025, modo: normal, exe: nueva/Fluira.exe, nombre: nueva, vez: 2 }
           - { en: windows-2025, modo: normal, exe: nueva/Fluira.exe, nombre: nueva, vez: 3 }
           - { en: windows-2025, modo: normal, exe: nueva/Fluira.exe, nombre: nueva, vez: 4 }
-          - { en: windows-2025, modo: normal, exe: nueva/Fluira.exe, nombre: nueva, vez: 5 }
-          - { en: windows-2025, modo: normal, exe: nueva/Fluira.exe, nombre: nueva, vez: 6 }
+          - { en: windows-2025, modo: normal, exe: hola-datos.exe, nombre: datos, vez: 1 }
+          - { en: windows-2025, modo: normal, exe: hola-datos.exe, nombre: datos, vez: 2 }
+          - { en: windows-2025, modo: normal, exe: hola-datos.exe, nombre: datos, vez: 3 }
+          - { en: windows-2025, modo: normal, exe: hola-datos.exe, nombre: datos, vez: 4 }
+          - { en: windows-2025, modo: normal, exe: hola-codigo.exe, nombre: codigo, vez: 1 }
+          - { en: windows-2025, modo: normal, exe: hola-codigo.exe, nombre: codigo, vez: 2 }
+          - { en: windows-2025, modo: normal, exe: hola-codigo.exe, nombre: codigo, vez: 3 }
+          - { en: windows-2025, modo: normal, exe: hola-codigo.exe, nombre: codigo, vez: 4 }
+          - { en: windows-2025, modo: normal, exe: hola-relleno.exe, nombre: relleno, vez: 1 }
+          - { en: windows-2025, modo: normal, exe: hola-relleno.exe, nombre: relleno, vez: 2 }
+          - { en: windows-2025, modo: normal, exe: hola-relleno.exe, nombre: relleno, vez: 3 }
+          - { en: windows-2025, modo: normal, exe: hola-relleno.exe, nombre: relleno, vez: 4 }
     name: ${{ matrix.en }} ${{ matrix.modo }} ${{ matrix.nombre }} ${{ matrix.vez }}
     runs-on: ${{ matrix.en }}
     timeout-minutes: 15
