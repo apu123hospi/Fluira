@@ -1,4 +1,4 @@
-# Por qué salta el Defender: el mismo programa, con el Defender puesto de varias maneras, y otro mínimo hecho con las mismas herramientas.
+# El programa que se quiere publicar, por el Defender de varios Windows limpios, y otro mínimo hecho con las mismas herramientas para saber que la prueba mide bien.
 name: Diagnóstico del Defender
 on:
   push:
@@ -11,22 +11,19 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { en: windows-2025, modo: normal, exe: nueva/Fluira.exe, nombre: nueva, vez: 1 }
-          - { en: windows-2025, modo: normal, exe: nueva/Fluira.exe, nombre: nueva, vez: 2 }
-          - { en: windows-2025, modo: normal, exe: nueva/Fluira.exe, nombre: nueva, vez: 3 }
-          - { en: windows-2025, modo: normal, exe: nueva/Fluira.exe, nombre: nueva, vez: 4 }
-          - { en: windows-2025, modo: normal, exe: hola-datos.exe, nombre: datos, vez: 1 }
-          - { en: windows-2025, modo: normal, exe: hola-datos.exe, nombre: datos, vez: 2 }
-          - { en: windows-2025, modo: normal, exe: hola-datos.exe, nombre: datos, vez: 3 }
-          - { en: windows-2025, modo: normal, exe: hola-datos.exe, nombre: datos, vez: 4 }
-          - { en: windows-2025, modo: normal, exe: hola-codigo.exe, nombre: codigo, vez: 1 }
-          - { en: windows-2025, modo: normal, exe: hola-codigo.exe, nombre: codigo, vez: 2 }
-          - { en: windows-2025, modo: normal, exe: hola-codigo.exe, nombre: codigo, vez: 3 }
-          - { en: windows-2025, modo: normal, exe: hola-codigo.exe, nombre: codigo, vez: 4 }
-          - { en: windows-2025, modo: normal, exe: hola-relleno.exe, nombre: relleno, vez: 1 }
-          - { en: windows-2025, modo: normal, exe: hola-relleno.exe, nombre: relleno, vez: 2 }
-          - { en: windows-2025, modo: normal, exe: hola-relleno.exe, nombre: relleno, vez: 3 }
-          - { en: windows-2025, modo: normal, exe: hola-relleno.exe, nombre: relleno, vez: 4 }
+          - { en: windows-2025, modo: normal, exe: Fluira.exe, nombre: fluira, vez: 1 }
+          - { en: windows-2025, modo: normal, exe: Fluira.exe, nombre: fluira, vez: 2 }
+          - { en: windows-2025, modo: normal, exe: Fluira.exe, nombre: fluira, vez: 3 }
+          - { en: windows-2025, modo: normal, exe: Fluira.exe, nombre: fluira, vez: 4 }
+          - { en: windows-2025, modo: normal, exe: Fluira.exe, nombre: fluira, vez: 5 }
+          - { en: windows-2025, modo: normal, exe: Fluira.exe, nombre: fluira, vez: 6 }
+          - { en: windows-2025, modo: casa, exe: Fluira.exe, nombre: fluira, vez: 1 }
+          - { en: windows-2025, modo: casa, exe: Fluira.exe, nombre: fluira, vez: 2 }
+          - { en: windows-2025, modo: casa, exe: Fluira.exe, nombre: fluira, vez: 3 }
+          - { en: windows-2022, modo: normal, exe: Fluira.exe, nombre: fluira22, vez: 1 }
+          - { en: windows-2022, modo: normal, exe: Fluira.exe, nombre: fluira22, vez: 2 }
+          - { en: windows-2022, modo: casa, exe: Fluira.exe, nombre: fluira22, vez: 1 }
+          - { en: windows-2025, modo: normal, exe: hola.exe, nombre: hola, vez: 1 }
     name: ${{ matrix.en }} ${{ matrix.modo }} ${{ matrix.nombre }} ${{ matrix.vez }}
     runs-on: ${{ matrix.en }}
     timeout-minutes: 15
