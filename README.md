@@ -446,7 +446,18 @@ Las fotos son de la aplicación, con datos de ejemplo.
 Porque todavía la ha descargado poca gente y no lleva un certificado de pago. Ese aviso dice que Windows no la conoce, no que haya encontrado un virus. Para abrirla, pulsa **Más información →
 Ejecutar de todas formas**.
 
-Si tu antivirus te da el nombre de una amenaza, no la abras y cuéntalo en [Issues](https://github.com/apu123hospi/Fluira/issues).
+### Si Microsoft Defender dice que es un troyano
+
+Con la 5.0.0, Defender puede decir `Trojan:Win32/Bearfoos.A!ml` la primera vez que la abres, y quitar el archivo. Lo sabemos y todavía no hemos podido evitarlo.
+
+- Es un juicio automático de la nube de Microsoft sobre programas nuevos y sin firma, no algo que haya encontrado dentro. En nuestras pruebas le pone el mismo nombre a un programa vacío del
+  mismo tamaño.
+- Con el mismo archivo, sale más o menos la mitad de las veces en los Windows más nuevos y casi nunca en los anteriores. Donde sale, se queda así unas semanas en ese equipo.
+- Antes de abrirla, [comprueba tu descarga](#comprueba-tu-descarga): si la huella coincide, es el archivo que hemos publicado.
+- Si prefieres no tocar tu antivirus, espera a una versión en la que ya no salga. Si quieres usarla ya, abre **Seguridad de Windows → Protección antivirus y contra amenazas → Historial de
+  protección**, entra en el aviso y, en **Acciones**, elige **Restaurar** o **Permitir en el dispositivo**.
+
+Si te da otro nombre, o te avisa otro antivirus, no la abras y cuéntalo en [Issues](https://github.com/apu123hospi/Fluira/issues).
 
 ### Comprueba tu descarga
 

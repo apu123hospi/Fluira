@@ -421,7 +421,17 @@ The pictures are from the app, with sample data.
 
 Because few people have downloaded it yet and it doesn't carry a paid certificate. That warning says Windows doesn't know it, not that it found a virus. To open it, press **More info → Run anyway**.
 
-If your antivirus gives you the name of a threat, don't open it and tell us in [Issues](https://github.com/apu123hospi/Fluira/issues).
+### If Microsoft Defender says it is a trojan
+
+With 5.0.0, Defender may say `Trojan:Win32/Bearfoos.A!ml` the first time you open it, and remove the file. We know, and we haven't been able to avoid it yet.
+
+- It is an automatic verdict from Microsoft's cloud on new, unsigned programs, not something it found inside. In our tests it gives the same name to an empty program of the same size.
+- With the same file, it shows up about half the time on the newest Windows and almost never on earlier ones. Where it shows up, it stays that way for a few weeks on that computer.
+- Before you open it, [check your download](#check-your-download): if the hash matches, it is the file we published.
+- If you'd rather not touch your antivirus, wait for a version where it no longer shows up. If you want to use it now, open **Windows Security → Virus & threat protection → Protection
+  history**, open the alert and, under **Actions**, choose **Restore** or **Allow on device**.
+
+If it gives you another name, or another antivirus warns you, don't open it and tell us in [Issues](https://github.com/apu123hospi/Fluira/issues).
 
 ### Check your download
 
