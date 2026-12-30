@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Fluira 5: tu Windows, de cristal</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Fluira cambia tu Windows 10 u 11 sin tocar sus archivos: barra de cristal, isla, widgets, fondos animados, mascotas, música y juegos. Gratis. Pruébala aquí mismo.">
+<meta name="theme-color" content="#0b0b0c">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Fluira 5: tu Windows, de cristal">
+<meta property="og:description" content="Barra de cristal, isla, widgets, fondos animados, mascotas, música y juegos. Gratis para Windows 10 y 11.">
+<meta property="og:image" content="https://apu123hospi.github.io/Fluira/assets/portada.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://apu123hospi.github.io/Fluira/">
+<link rel="alternate" hreflang="es" href="https://apu123hospi.github.io/Fluira/">
+<link rel="alternate" hreflang="en" href="https://apu123hospi.github.io/Fluira/en/">
+<meta property="og:url" content="https://apu123hospi.github.io/Fluira/">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preload" href="assets/hanken.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fluira.css">
+<script type="module" src="js/principal.js"></script>
+</head>
+<body class="en-portada">
+<a class="salto" href="#barra">Saltar el escritorio</a>
+<header class="cabecera">
+  <a class="logo" href="#inicio" aria-label="Fluira"><img src="assets/logo.svg" width="34" height="34" alt=""><span>Fluira</span></a>
+  <nav class="guia" aria-label="Secciones"><button type="button"><b>Fluira</b><i data-i="chevron-up"></i></button><ul></ul></nav>
+  <div class="derecha"><a class="idioma" href="en/index.html" hreflang="en" lang="en"><span>English</span></a><a class="boton chico-b" href="https://github.com/apu123hospi/Fluira/raw/main/Fluira.zip"><i data-i="download"></i><span>Descargar</span></a></div>
+</header>
+
+<main>
+<section id="inicio" class="escena portada" data-nombre="El escritorio">
+  <canvas class="fondo" aria-hidden="true"></canvas>
+  <div class="titular">
+    <h1>Tu Windows,<br>de cristal</h1>
+    <p>Este escritorio funciona. Abre sus menús, mueve los widgets, acaricia al gato.</p>
+    <a class="boton" href="https://github.com/apu123hospi/Fluira/raw/main/Fluira.zip"><i data-i="download"></i><span>Descargar Fluira 5</span></a>
+    <small>Gratis, para Windows 10 y 11. 11 MB, sin instalar nada.</small>
+    <div class="estilos" id="estilos" role="group" aria-label="Estilos completos"></div>
+  </div>
+  <canvas class="frente" aria-hidden="true"></canvas>
+</section>
+
+<section id="barra" class="ancha" data-nombre="La barra">
+  <header class="intro"><h2>Una barra con veinticinco caras</h2><p>Aquí tienes quince: enteras, partidas en islas o en pastillas sueltas. Elige una y mira cómo se funde con la siguiente; luego cambia sus medidas y ya es tuya.</p></header>
+  <div class="escena baja"><canvas class="fondo" aria-hidden="true"></canvas><p class="rotulo-escena"><button type="button" class="boton suave olas"></button></p></div>
+  <div class="ajustes">
+    <div class="modelos" role="group" aria-label="Modelos de barra"></div>
+    <div class="reglas">
+      <label><span>Alto</span><input type="range" data-k="height"></label><label><span>Redondez</span><input type="range" data-k="radius"></label><label><span>Iconos</span><input type="range" data-k="icon"></label><label><span>Margen</span><input type="range" data-k="margin"></label>
+      <div class="fila-realce"><span>Realce</span><div class="realces"></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="gota" class="pantalla" data-nombre="La gota">
+  <div class="escena"><canvas class="fondo" aria-hidden="true"></canvas></div>
+  <header class="intro sobre"><h2>Los menús salen como una gota</h2><p>Arrastra la carta hacia arriba hasta que se suelte de la barra. Luego vuelve a acercarla.</p><p class="gota-cuenta"><span>Gotas rotas:</span> <b>0</b></p></header>
+</section>
+
+<section id="isla" class="ancha invertida" data-nombre="La isla">
+  <div class="escena media"><canvas class="fondo" aria-hidden="true"></canvas><button type="button" class="boton suave cierra"><i data-i="expand"></i><span>Abrir o cerrar</span></button></div>
+  <div class="dos"><header class="intro"><h2>Una isla que sabe qué toca ahora</h2><p>En reposo, la hora y lo que suena. Abierta, tu música, los mandos, el temporizador, el agua, el rendimiento y el tiempo. Aquí funcionan todas las pestañas.</p></header>
+  <div class="modelos" role="group" aria-label="Diseños de isla"></div></div>
+</section>
+
+<section id="musica" class="pantalla" data-nombre="La música">
+  <div class="escena"><canvas class="fondo" aria-hidden="true"></canvas></div>
+  <div class="musica">
+    <div class="toca"><div class="disco"></div><div class="reproduce"><h2>Olas de cristal</h2><p>Marea Alta</p><div class="pista"></div><p class="tiempos"><span class="va">0:00</span><span class="total"></span></p></div></div>
+    <div class="letra-caja"><div class="letra"></div></div>
+    <div class="ecua"><header><h3>Ecualizador de diez bandas</h3><p>Dale a tocar y muévelo: el cambio se oye. En Fluira vale para todo lo que suene en tu equipo, con Equalizer APO, que es gratis.</p></header>
+      <div class="mesa"><canvas class="espectro" aria-hidden="true"></canvas><div class="bandas"></div></div><div class="curvas" role="group" aria-label="Curvas"></div></div>
+  </div>
+</section>
+
+<section id="fondos" class="ancha" data-nombre="Fondos y adornos">
+  <header class="intro"><h2>Fondos que no se están quietos</h2><p>Fluira trae 33, dibujados en el momento por tu tarjeta gráfica. Pasa el ratón por encima, haz que nieve y barre la nieve del reloj.</p></header>
+  <div class="escena alta"><canvas class="fondo" aria-hidden="true"></canvas><div class="gran-reloj"><b></b><small></small></div><p class="nombre-fondo">Seda negra</p></div>
+  <div class="ajustes"><div class="mezclados"><button type="button" class="chapa" data-q="nieve" aria-pressed="false"><i data-i="snowflake"></i><span>Nieve</span></button><div class="estelas" role="group" aria-label="Estela del ratón"></div></div><div class="galeria" role="group" aria-label="Fondos"></div></div>
+</section>
+
+<section id="mascotas" class="ancha" data-nombre="Las mascotas">
+  <div class="dos"><header class="intro"><h2>Alguien vive en tu barra</h2><p>Andan por tus ventanas, se echan la siesta, comen y les encanta que las acaricies. Cógelas y lánzalas; mueve una ventana y mira dónde caen.</p></header><div class="animales" role="group" aria-label="Animales"></div></div>
+  <div class="escena alta"><canvas class="fondo" aria-hidden="true"></canvas><button type="button" class="boton suave comer"><i data-i="utensils"></i><span>Echar una galleta</span></button></div>
+</section>
+
+<section id="juegos" class="ancha" data-nombre="Los juegos">
+  <header class="intro"><h2>Encima del juego, nunca dentro</h2><p>La mira, las medidas y el mando en pantalla, sin tocar un solo archivo del juego. Diseña tu mira y pruébala.</p></header>
+  <div class="escena alta campo"><canvas class="fondo" aria-hidden="true"></canvas>
+    <div class="medidor"><p><b>60</b><small>FPS</small></p><canvas width="240" height="56" aria-hidden="true"></canvas><span class="lat"></span></div><p class="marcador" aria-live="polite"></p>
+    <span class="diana" hidden></span><svg class="mira" viewBox="-50 -50 100 100" width="100" height="100" aria-hidden="true"></svg>
+    <div class="partida"><p class="resultado" aria-live="polite" hidden></p><button type="button" class="boton empieza">Pruébala: 20 segundos</button></div></div>
+  <div class="ajustes tres">
+    <div class="muestra"><svg class="mira-muestra" viewBox="-40 -40 80 80" role="img" aria-label="Tu mira"></svg></div>
+    <div class="reglas"><div class="miras" role="group" aria-label="Forma"></div>
+      <label><span>Largo</span><input type="range" min="0" max="26" data-j="largo"></label><label><span>Hueco</span><input type="range" min="0" max="18" data-j="hueco"></label><label><span>Grosor</span><input type="range" min="1" max="9" step=".5" data-j="grueso"></label>
+      <div class="fila-realce"><span>Color</span><div class="realces"></div></div></div>
+    <div class="mando"><svg viewBox="0 0 240 150" aria-hidden="true"><path class="cuerpo" d="M66 22h108c22 0 34 14 40 42l10 46c4 22-20 34-36 16l-20-24H72l-20 24c-16 18-40 6-36-16l10-46c6-28 18-42 40-42z"/><g class="palanca"><circle cx="72" cy="58" r="19"/><circle data-s="0" class="bola" cx="72" cy="58" r="12"/><circle cx="146" cy="86" r="19"/><circle data-s="1" class="bola" cx="146" cy="86" r="12"/></g><g><circle data-n="3" cx="178" cy="42" r="8"/><circle data-n="1" cx="195" cy="59" r="8"/><circle data-n="0" cx="178" cy="76" r="8"/><circle data-n="2" cx="161" cy="59" r="8"/></g><g><rect data-n="12" x="90" y="71" width="11" height="13" rx="3"/><rect data-n="13" x="90" y="92" width="11" height="13" rx="3"/><rect data-n="14" x="77" y="83" width="13" height="11" rx="3"/><rect data-n="15" x="101" y="83" width="13" height="11" rx="3"/></g><g><rect data-n="8" x="104" y="44" width="11" height="6" rx="3"/><rect data-n="9" x="127" y="44" width="11" height="6" rx="3"/><rect data-n="4" x="50" y="8" width="44" height="9" rx="4.500"/><rect data-n="5" x="146" y="8" width="44" height="9" rx="4.500"/></g></svg><p class="mando-texto"></p></div>
+  </div>
+</section>
+
+<section id="alt" class="ancha" data-nombre="Alt + Tab">
+  <div class="dos"><header class="intro"><h2>Alt + Tab, para mirarlo</h2><p>Once diseños para cambiar de ventana. Aquí tienes seis; usa las flechas del teclado o haz clic.</p></header><div class="modelos" role="group" aria-label="Diseños"></div></div>
+  <div class="alt-caja"><div class="alt"></div><p class="alt-pie"><button type="button" class="redondo antes" aria-label="Anterior"><i data-i="chevron-left"></i></button><b class="alt-nombre" aria-live="polite"></b><button type="button" class="redondo despues" aria-label="Siguiente"><i data-i="chevron-right"></i></button></p></div>
+</section>
+
+<section id="fotos" data-nombre="En fotos">
+  <header class="intro"><h2>Y así es la de verdad</h2><p>Capturas hechas en la aplicación, con datos de ejemplo.</p></header>
+  <div class="carrete" tabindex="0" role="group" aria-label="Capturas">
+    <figure><img src="assets/fotos/ventana.webp" width="1600" height="1034" loading="lazy" decoding="async" alt="La ventana de Fluira con el escritorio en pequeño y los estilos completos"><figcaption>Una sola ventana para todo, con tu escritorio en pequeño.</figcaption></figure>
+    <figure><img src="assets/fotos/widgets.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Una cuadrícula de widgets de cristal ahumado"><figcaption>31 widgets: el tiempo, tareas, sonido, red, juegos…</figcaption></figure>
+    <figure><img src="assets/fotos/equipo.webp" width="1600" height="1038" loading="lazy" decoding="async" alt="Cuatro pantallas de rendimiento, red y sonido"><figcaption>Cómo va tu equipo, y qué puedes mejorar.</figcaption></figure>
+    <figure><img src="assets/fotos/reloj.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Quince relojes de escritorio distintos"><figcaption>17 relojes para el escritorio.</figcaption></figure>
+    <figure><img src="assets/fotos/juegos.webp" width="1600" height="1038" loading="lazy" decoding="async" alt="La biblioteca de juegos, las miras, el mando y los medidores"><figcaption>Tus juegos juntos, con miras, mando y medidas.</figcaption></figure>
+    <figure><img src="assets/fotos/dentro.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Seis barras con música, letra, medidas y el tiempo dentro"><figcaption>En la barra caben la letra de la canción, las medidas o el tiempo.</figcaption></figure>
+    <figure><img src="assets/fotos/discord.webp" width="1600" height="522" loading="lazy" decoding="async" alt="La tarjeta de la llamada con sus menús"><figcaption>Tu llamada a mano: quién habla, el volumen y el micro.</figcaption></figure>
+    <figure><img src="assets/fotos/chat.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Un chat con una IA que sale de la barra"><figcaption>Tus IAs a un clic, con tu propia clave.</figcaption></figure>
+  </div>
+</section>
+
+<section id="seguro" data-nombre="Es de fiar">
+  <h2>Cambia cómo se ve Windows. No cambia Windows.</h2>
+  <div class="promesas">
+    <p><i data-i="shield-check"></i><b>Ni un archivo de Windows</b><span>Se dibuja encima. La cierras y vuelve tu barra de siempre.</span></p>
+    <p><i data-i="lock"></i><b>Sin cuentas ni anuncios</b><span>Tampoco estadísticas. No guarda lo que escribes ni pide permisos de administrador.</span></p>
+    <p><i data-i="zap"></i><b>Ligera</b><span>Escrita en Rust y dibujada por la tarjeta gráfica. Lo que apagas no gasta.</span></p>
+    <p><i data-i="undo-2"></i><b>Siempre hay vuelta atrás</b><span>Pregunta antes de esconder tu barra, y Ctrl + Alt + B la trae cuando quieras.</span></p>
+  </div>
+  <details><summary>Puede que Windows avise al abrirla. ¿Por qué?</summary><div>
+    <p>Fluira la hace una sola persona y no va firmada con un certificado de pago, así que SmartScreen puede decir que no la conoce: elige «Más información» y luego «Ejecutar de todas formas». Defender también la ha marcado por error como <code>Trojan:Win32/Bearfoos.A!ml</code>, una sospecha de su detección automática.</p>
+    <p>Si prefieres comprobarlo, pídele a Windows la huella del archivo y compárala con la publicada. Si no coincide, no la abras.</p>
+    <p class="copia"><code>Get-FileHash .\Fluira.exe</code><button type="button" class="redondo" data-copia="Get-FileHash .\Fluira.exe" aria-label="Copiar la orden"><i data-i="copy"></i></button></p>
+    <p class="huella"><span>Fluira 5.0.0:</span> <code>514e4a63602e3717d1e8f6e94c1d582fd57ffeba772d7c4069886359e735ba43</code></p></div></details>
+</section>
+
+<section id="descarga" class="pantalla" data-nombre="Descargar">
+  <div class="escena"><canvas class="fondo" aria-hidden="true"></canvas></div>
+  <div class="adios">
+  <h2>Ponla en tu escritorio</h2>
+  <a class="boton grande" href="https://github.com/apu123hospi/Fluira/raw/main/Fluira.zip"><i data-i="download"></i><span>Descargar Fluira 5</span></a>
+  <p>Descomprime y abre Fluira.exe. Ya está.</p>
+  <small>Versión 5.0.0, 11 MB. Windows 10 y 11, en español y en inglés.</small>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p><a href="https://github.com/apu123hospi/Fluira">Fluira en GitHub</a><a href="https://github.com/apu123hospi/Fluira/issues">Avisar de un fallo</a><a href="https://github.com/apu123hospi/Fluira/blob/main/PRIVACIDAD.md">Privacidad</a><a href="https://ko-fi.com/apu123hospi">Invítame a un café</a><a href="licencias.txt">Licencias</a></p>
+  <p>El cristal viene de Lucent Obsidian, de Ayoub-Yone. Iconos de Lucide. Letra: Hanken Grotesk. La canción y las mascotas están hechas para Fluira. Windows es una marca de Microsoft; Fluira no tiene relación con ella.</p>
+</footer>
+</body>
+</html>

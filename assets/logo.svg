@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <!-- La isla y la barra, de cristal blanco sobre negro. -->
+  <defs>
+    <radialGradient id="luz" gradientUnits="userSpaceOnUse" cx="70" cy="30" r="215"><stop offset="0" stop-color="#1f1f1f"/><stop offset=".45" stop-color="#121212"/><stop offset="1" stop-color="#080808"/></radialGradient>
+    <linearGradient id="canto" gradientUnits="userSpaceOnUse" x1="30" y1="8" x2="226" y2="248"><stop offset="0" stop-color="#fff" stop-opacity=".50"/><stop offset=".45" stop-color="#fff" stop-opacity=".10"/><stop offset=".6" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#fff" stop-opacity=".46"/></linearGradient>
+    <linearGradient id="isla" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dedede"/><stop offset="1" stop-color="#cbcbcb"/></linearGradient>
+    <linearGradient id="barra" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fcfcfc"/><stop offset="1" stop-color="#dcdcdc"/></linearGradient>
+    <linearGradient id="filo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity=".95"/></linearGradient>
+    <filter id="suave" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="2.8"/></filter>
+    <filter id="halo" x="-40%" y="-90%" width="180%" height="280%"><feGaussianBlur stdDeviation="9"/></filter>
+    <clipPath id="placa"><rect x="8" y="8" width="240" height="240" rx="66"/></clipPath>
+    <clipPath id="enisla"><rect x="90" y="56" width="76" height="36" rx="18"/></clipPath>
+    <clipPath id="enbarra"><rect x="45" y="147" width="166" height="50" rx="25"/></clipPath>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="66" fill="url(#luz)"/>
+  <g clip-path="url(#placa)">
+    <rect x="92" y="62" width="72" height="36" rx="18" fill="#fff" fill-opacity=".16" filter="url(#halo)"/>
+    <rect x="47" y="155" width="162" height="50" rx="25" fill="#fff" fill-opacity=".20" filter="url(#halo)"/>
+  </g>
+  <rect x="8.800" y="8.800" width="238.400" height="238.400" rx="65.200" fill="none" stroke="url(#canto)" stroke-width="1.600"/>
+  <rect x="90" y="56" width="76" height="36" rx="18" fill="url(#isla)"/>
+  <g clip-path="url(#enisla)"><rect x="90" y="56" width="76" height="36" rx="18" fill="none" stroke="#000" stroke-opacity=".58" stroke-width="8" filter="url(#suave)"/></g>
+  <rect x="90.700" y="56.700" width="74.600" height="34.600" rx="17.300" fill="none" stroke="url(#filo)" stroke-width="1.400"/>
+  <rect x="45" y="147" width="166" height="50" rx="25" fill="url(#barra)"/>
+  <g clip-path="url(#enbarra)"><rect x="45" y="147" width="166" height="50" rx="25" fill="none" stroke="#000" stroke-opacity=".60" stroke-width="9" filter="url(#suave)"/></g>
+  <rect x="45.700" y="147.700" width="164.600" height="48.600" rx="24.300" fill="none" stroke="url(#filo)" stroke-width="1.400"/>
+</svg>
