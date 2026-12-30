@@ -2,13 +2,13 @@
 
 *[English below](#privacy-in-fluira)*
 
-Última revisión: 30 de diciembre de 2026. Vale para Fluira 5. Lo que cambia en Fluira 4, que es la que puede haber en Microsoft Store, está [al final](#fluira-4).
+Última revisión: 30 de diciembre de 2026. Vale para Fluira 5, la de esta página y la de Microsoft Store. Lo que cambia en Fluira 4 está [al final](#fluira-4).
 
 **Lo tuyo se queda en tu equipo.** Fluira no tiene cuentas, anuncios ni estadísticas de uso, y tampoco servidores. No recoge datos personales, no los vende y no los comparte.
 
 ## Lo que guarda en tu equipo
 
-En `%LOCALAPPDATA%\Fluira 5`:
+En `%LOCALAPPDATA%\Fluira 5` o, si viene de Microsoft Store, en la carpeta que Windows le da, que se borra al desinstalarla:
 
 - Tus ajustes, tus widgets, lo que escribes en sus notas, tareas y calendario, los programas fijos de la barra y los juegos del lanzador, con las portadas que les pongas y cuándo los abriste por última vez.
 - De los vídeos del fondo, de los archivos que dejas en la isla y de la foto del escritorio, dónde están. De los cursores que elijas, una copia, y también cuáles tenías antes, para devolverlos.
@@ -47,7 +47,7 @@ Cada cosa, solo si enciendes la función que la necesita:
 
 | Cuándo | Con quién | Qué manda |
 |---|---|---|
-| Al mirar si hay una versión nueva | GitHub | Nada tuyo |
+| Al mirar si hay una versión nueva. La de Microsoft Store no lo hace: la actualiza la tienda | GitHub | Nada tuyo |
 | Si hablas con una IA | La que tú elijas (Anthropic, OpenAI, Google, Mistral, DeepSeek, xAI, Perplexity, OpenRouter o Groq). Con Ollama, LM Studio u otra que tengas en casa, nadie más | Lo que le escribes en esa conversación, y tu clave. Lo que hace con ello lo dicen sus normas |
 | Si pones el tiempo | El [Instituto Meteorológico de Noruega](https://docs.api.met.no/doc/TermsOfService) | Las coordenadas de la ciudad que elijas, redondeadas. El nombre que buscas no sale de tu equipo |
 | Si enciendes la letra | [LRCLIB](https://lrclib.net) | El título, el artista, el álbum y la duración de la canción |
@@ -84,13 +84,13 @@ Escríbelas en [Issues](https://github.com/apu123hospi/Fluira/issues). Si algo d
 
 # Privacy in Fluira
 
-Last reviewed: December 30, 2026. It covers Fluira 5. What's different in Fluira 4, the one that may be on Microsoft Store, is [at the end](#fluira-4-1).
+Last reviewed: December 30, 2026. It covers Fluira 5, both the one from this page and the one from Microsoft Store. What's different in Fluira 4 is [at the end](#fluira-4-1).
 
 **What's yours stays on your PC.** Fluira has no accounts, ads or usage statistics, and no servers either. It does not collect personal data, sell it or share it.
 
 ## What it keeps on your PC
 
-In `%LOCALAPPDATA%\Fluira 5`:
+In `%LOCALAPPDATA%\Fluira 5` or, if it comes from Microsoft Store, in the folder Windows gives it, which is deleted when you uninstall it:
 
 - Your settings, your widgets, what you write in their notes, tasks and calendar, the apps pinned to the bar and the launcher's games, with the covers you give them and when you last opened them.
 - For wallpaper videos, the files you leave in the island and the desktop photo, where they are. For the cursors you choose, a copy, and also which ones you had before, to bring them back.
@@ -129,7 +129,7 @@ Each one, only if you turn on the feature that needs it:
 
 | When | Who | What it sends |
 |---|---|---|
-| When checking for a new version | GitHub | Nothing of yours |
+| When checking for a new version. The Microsoft Store one doesn't: the Store updates it | GitHub | Nothing of yours |
 | If you talk to an AI | The one you choose (Anthropic, OpenAI, Google, Mistral, DeepSeek, xAI, Perplexity, OpenRouter or Groq). With Ollama, LM Studio or another one you have at home, nobody else | What you write in that conversation, and your key. Its own rules say what it does with that |
 | If you add the weather | The [Norwegian Meteorological Institute](https://docs.api.met.no/doc/TermsOfService) | The coordinates of the city you choose, rounded. The name you search for never leaves your PC |
 | If you turn on lyrics | [LRCLIB](https://lrclib.net) | The title, artist, album and length of the song |
