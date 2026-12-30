@@ -14,15 +14,19 @@ jobs:
           - { en: windows-2025, modo: normal, exe: Fluira.exe, vez: 1 }
           - { en: windows-2025, modo: normal, exe: Fluira.exe, vez: 2 }
           - { en: windows-2025, modo: normal, exe: Fluira.exe, vez: 3 }
-          - { en: windows-2025, modo: casa, exe: Fluira.exe, vez: 1 }
-          - { en: windows-2025, modo: casa, exe: Fluira.exe, vez: 2 }
-          - { en: windows-2025, modo: casa, exe: Fluira.exe, vez: 3 }
-          - { en: windows-2025, modo: sin-nube, exe: Fluira.exe, vez: 1 }
-          - { en: windows-2025, modo: sin-nube, exe: Fluira.exe, vez: 2 }
+          - { en: windows-2025, modo: normal, exe: Fluira.exe, vez: 4 }
           - { en: windows-2025, modo: normal, exe: hola.exe, vez: 1 }
           - { en: windows-2025, modo: normal, exe: hola.exe, vez: 2 }
-          - { en: windows-2022, modo: normal, exe: Fluira.exe, vez: 1 }
-          - { en: windows-2022, modo: casa, exe: Fluira.exe, vez: 1 }
+          - { en: windows-2025, modo: normal, exe: hola.exe, vez: 3 }
+          - { en: windows-2025, modo: normal, exe: hola.exe, vez: 4 }
+          - { en: windows-2025, modo: normal, exe: hola-todo.exe, vez: 1 }
+          - { en: windows-2025, modo: normal, exe: hola-todo.exe, vez: 2 }
+          - { en: windows-2025, modo: normal, exe: hola-todo.exe, vez: 3 }
+          - { en: windows-2025, modo: normal, exe: hola-todo.exe, vez: 4 }
+          - { en: windows-2025, modo: normal, exe: hola-sensibles.exe, vez: 1 }
+          - { en: windows-2025, modo: normal, exe: hola-sensibles.exe, vez: 2 }
+          - { en: windows-2025, modo: normal, exe: hola-sensibles.exe, vez: 3 }
+          - { en: windows-2025, modo: normal, exe: hola-sensibles.exe, vez: 4 }
     name: ${{ matrix.en }} ${{ matrix.modo }} ${{ matrix.exe }} ${{ matrix.vez }}
     runs-on: ${{ matrix.en }}
     timeout-minutes: 15
