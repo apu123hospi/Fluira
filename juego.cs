@@ -61,9 +61,9 @@ class Juego : Form {
     foreach (int type in new[] { 1, 5 }) { r = D3D11CreateDeviceAndSwapChain(IntPtr.Zero, type, IntPtr.Zero, 0, IntPtr.Zero, 0, 7, ref d, out chain, out device, IntPtr.Zero, out context); if (r == 0) { Say("tarjeta " + type); break; } }
     if (r != 0) { Say("sin Direct3D: " + r.ToString("X")); return; }
     Say("pantalla para él solo: " + At<Set>(chain, 10)(chain, 1, IntPtr.Zero).ToString("X"));
-    Say("nuevo tamaño: " + At<Resize>(chain, 13)(chain, 0, 0, 0, 0, 2).ToString("X"));
+    Say("nuevo tamaño: " + At<Again>(chain, 13)(chain, 0, 0, 0, 0, 2).ToString("X"));
   }
-  delegate int Resize(IntPtr c, int n, int w, int h, int f, int g);
+  delegate int Again(IntPtr c, int n, int w, int h, int f, int g);
   void Draw() {
     if (chain == IntPtr.Zero) return;
     int on; At<Get>(chain, 11)(chain, out on, IntPtr.Zero);

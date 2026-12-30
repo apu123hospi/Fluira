@@ -7,7 +7,7 @@ Add-Type -TypeDefinition (Get-Content vigia.cs -Raw)
 [Vigia]::SetProcessDPIAware() | Out-Null
 $salida = "$PWD\salida"; $casa = 'C:\Pruebas\Falso'
 New-Item -ItemType Directory -Force $salida, $casa | Out-Null
-Add-Type -TypeDefinition (Get-Content juego.cs -Raw) -ReferencedAssemblies System.Windows.Forms, System.Drawing -OutputAssembly "$casa\Juego.exe" -OutputType WindowsApplication
+Add-Type -TypeDefinition (Get-Content juego.cs -Raw) -ReferencedAssemblies System.Windows.Forms, System.Drawing -OutputAssembly "$casa\Juego.exe" -OutputType WindowsApplication -IgnoreWarnings
 try { Set-DisplayResolution -Width 1920 -Height 1080 -Force } catch { "no se cambia la pantalla: $_" }
 Start-Sleep 2
 function Foto($nombre) {
