@@ -1,235 +1,158 @@
-![Fluira: your Windows, your way](imagenes/portada.en.jpg)
+![A desktop with Fluira: the bar and its glass menus, the island on top and some widgets](imagenes/portada.en.jpg)
 
 # Fluira
 
 [Español](README.md) · **English**
 
-**Your Windows 10 or 11, just the way you want it, without touching its files.** Fluira brings together, in a single app that lives next to the clock, what
-usually takes a whole bunch of programs:
+**Your Windows 10 or 11, made of glass and just how you want it, without touching its files.** A new taskbar, island, Start and desktop, with everything that usually takes a whole bunch of
+programs: your games, your music, your Discord call, your AIs and how your PC is doing.
 
-- **A desktop that feels alive:** a dynamic island, a glass taskbar, your own Alt + Tab, pets, snow, your videos as wallpaper and a Mac-style clock.
-- **A new face for Windows:** File Explorer, Start, Search, the notifications and the cursors.
-- **For playing and listening:** an overlay with FPS and temperatures, a crosshair, your Discord call, your controller on screen and music with lyrics.
+Turn on only what you like. What you don't use costs nothing.
 
-Turn on only what you like. The rest stays off.
+### [Download Fluira 5](https://github.com/apu123hospi/Fluira/raw/main/Fluira.zip)
 
-### [⬇ Download Fluira](https://github.com/apu123hospi/Fluira/raw/main/Fluira.zip)
+Free, with nothing to install: unzip it and open `Fluira.exe`. In English and Spanish.
 
-Free, with nothing to install: unzip it and open `Fluira.exe`. It speaks twelve languages: it starts out in the one of your Windows, and
-you can change it in **Appearance**, under **Language**.
-
-### Coming soon to Microsoft Store
-
-![Fluira's logo: coming soon to Microsoft Store](imagenes/tienda.en.jpg)
-
-Fluira has been submitted to Microsoft and is waiting for its review. When it's out, the link will be right here. Until then, get it with the button above.
-
-[What it does](#what-it-does) · [What's new](#whats-new) · [How it works](#how-it-works) · [Security](#security) · [Languages](#languages)
+[What it does](#what-it-does) · [What's new](#whats-new) · [How it works](#how-it-works) · [Security](#security) · [Support it](#support-it)
 
 ## What it does
 
-You turn on each thing separately, and see it before you apply it. Almost everything comes with presets that you can change and save under your own name.
+Fluira 5 has been written again from scratch, in Rust. Your graphics card draws all of it, at your monitor's refresh rate, and when nothing moves it does no work.
 
-### Everything from one window
+### One window for everything
 
-![The Fluira window: the launcher with its covers, and "My desktop" with everything you have on](imagenes/ventana.en.jpg)
+!["My desktop": a small version of yours, the full styles and what turns on and off](imagenes/ventana.en.jpg)
 
-- **It opens on your games and apps,** with their covers. Everything else is arranged in groups, with icons.
-- **"My desktop"** shows a small version of what you have on, where it really is. Click anything and you go to its page.
-- **Whole styles:** the taskbar, island, clock, music, lyrics, trail and snow change all at once and match each other. One click undoes it.
-- **A search box** for everything you can change, with Ctrl + K.
-- **A button to turn it off for a moment,** next to the logo. It takes everything away without closing, and brings it back as it was.
+- **"My desktop"** shows a small version of what you have on. Click anything to get to its settings, and see them as you change them.
+- **Full styles** that change the bar, the island and the clock at once, and are undone with one click. You can save your own.
+- **A search box** for everything that can be changed.
+- **A small Fluira,** from the bar: volume, music, network, your games and what is open, without opening the window.
+- **A welcome** the first time, to pick the language and the basics before you start.
 
-### An island with everything at hand
-
-![Eight parts of the open island, and four presets at rest](imagenes/isla.en.jpg)
-
-- **At rest** it shows what you choose: the time, the song, the temperature, the battery…
-- **Bring the mouse close and it opens** with the parts you want: music, calendar with notes, timer, clipboard history, a place to keep files at hand,
-  glasses of water with a reminder, volume and quick settings, performance, the weather and your notifications, new and earlier ones.
-- **14 presets and seven shapes**, liquid glass included, which really bends what is behind it.
-
-![The 14 island presets at rest](imagenes/islas.en.jpg)
+![The welcome: the language and the basics](imagenes/bienvenida.en.jpg)
 
 ### Your taskbar
 
-![An islands taskbar with waves, three pets on top, and eight more models](imagenes/barra.en.jpg)
+![Fourteen bar models, from floating ones to islands and bubbles](imagenes/barra.en.jpg)
 
-- **24 models** that take the place of the Windows one: islands, dock, bubbles, from other times… and one made of glass, which bends what is behind it.
-- **You choose what goes on it and where:** any app, music, lyrics, volume, network, temperatures, your games and Fluira's shortcuts.
-- **Waves that move to your music,** all along the taskbar and behind the song's lyrics. When nothing is playing, they go away.
-- **Drag the icons to put them in order,** and open apps can always go on the right. The ones next to the clock can have a different size.
-- **It moves like the Windows one:** icons shrink when you press them, hop when their window opens and duck when you hide it.
-- **The Start button, your way:** with seven drawings, or a picture of yours. And Search, as a magnifying glass or with its box.
-- **Other programs' icons**, inside the arrow or in sight. Rest the mouse on an app to see its window.
+- **11 models in 25 colours,** or your own: height, icon size, shape, border and how far it sits from the edge and from your windows.
+- **You decide what goes on it and in which order,** by dragging. Icons grow in a wave as you pass, or stay still.
+- **A preview of every window,** the icons of your other programs and a shortcut to go back to the Windows taskbar for a moment.
 
-### Panels on the taskbar
+![The bar with the song's lyrics, what the PC is using, the weather by the hour and an AI](imagenes/dentro.en.jpg)
 
-![Nine taskbar panels: sound, the clock with the calendar, the computer, the weather, music, controls, the timer, what you copied and the shelf for files](imagenes/paneles.en.jpg)
+- **Widgets inside the bar:** the song with its lyrics, in six ways, the weather, your PC, the timer, the last thing you copied or your AI.
+- **Waves that follow the music,** behind the icons.
 
-- **Click the volume, the clock, the music or the system readings** and its glass panel opens above the taskbar.
-- **The sound of each app,** where it plays and which microphone is in use. The calendar with your notes and the time in three other cities. And what is using your computer the most.
-- **Also on the taskbar, if you like:** the weather, quick controls, the timer, the clipboard history and a shelf for files. The island doesn't need to be on.
-- **The wheel over an app's icon changes its volume.**
+### Start, search and menus
 
-### Start, search and quick settings
+![Start, search, the calendar and the equalizer, coming out of the bar](imagenes/menus.en.jpg)
 
-![Fluira's Start, its search, the quick settings, and the notifications with the calendar](imagenes/menus.en.jpg)
+- **They peel off the bar like a drop.** Volume, network, calendar, music and your apps.
+- **Start** has your apps, your latest files and the weather, in five designs. **Search** finds apps, files and settings, and does sums.
+- **With the usual keys,** and each part turns off on its own: whatever you remove goes back to the Windows one.
 
-- **Four menus of its own, made of glass:** Start, search, notifications and quick settings. Each one has its switch, and any you leave off is still the
-  one from Windows.
-- **With the usual keys:** the Windows key, Windows + S, Windows + N and Windows + A. Or from a button on the taskbar.
-- **The search is small and instant:** it finds your apps, your files and Windows settings, and it does sums.
-- **Start** holds your pinned apps and your latest files.
+### The island
 
-### Live glass
+![Six parts of the open island: home, music, calendar, weather, performance and controls](imagenes/isla.en.jpg)
 
-![The glass taskbar, swollen under the cursor, and with a moving wallpaper and a window behind it](imagenes/cristal.en.jpg)
+- **At rest** it shows what you choose. **Get close and it opens** with its parts: music, controls, calendar with notes, timer, clipboard, a place for files, glasses of water, performance,
+  weather, your notifications and your Discord call.
+- **15 designs,** and each one can be changed.
 
-- **Your graphics card draws the glass taskbar, island and clock,** at your monitor's refresh rate. It only works while something moves.
-- **You see live what's behind them,** bent: your animated wallpaper and the windows passing underneath.
-- **The taskbar swells under the cursor,** like a drop, and its edge ripples with the music, along with the line around it. Each can be turned off separately.
+![The 15 island designs at rest](imagenes/islas.en.jpg)
 
-### Your Alt + Tab
+### Desktop widgets
 
-![Six of the ten Alt + Tab designs](imagenes/alt-tab.en.jpg)
+![More than twenty glass widgets on a desktop](imagenes/widgets.en.jpg)
 
-- **Ten designs in place of the Windows one:** grid, strip, carousel, deck, list, just icons… Change the size, the colors, how the chosen one is marked and
-  how it appears, and save your own.
-- **Eight animations when you go from one window to another:** grow, slide, push, turn like a cube… Also when you click on Fluira's taskbar.
-- **With the keyboard or the mouse:** Tab, the arrow keys or a click to choose, and Delete to close a window.
-- **It stays out of the way when you play.** With a full-screen game or video the Windows one shows, unless you choose otherwise.
+- **31 widgets, in three sizes:** weather, month, tasks, notes, timers, batteries, disks, network, music, volume, your apps, a photo, your latest game…
+- Drag them and they settle into place.
 
-### Windows' look
+![Fifteen clock designs](imagenes/reloj.en.jpg)
 
-![File Explorer, Search, Start and the notifications of a real Windows, and the 17 presets](imagenes/windows.en.jpg)
+- **A clock of its own,** with 17 designs.
 
-- **File Explorer, Search, the Start menu and the notifications,** in glass or in any color you like. With 17 presets, the same for everything or one for
-  each part.
-- **How see-through the glass is:** a little, a lot or completely, with any color you like on top.
-- **Every detail your way:** the background, the lettering, the border, the corners and the boxes. The Start button can get another drawing too.
-- **Notifications** somewhere else on the screen, or only on the island.
-- **Turn it off and everything goes back to how it was.** It doesn't change any Windows file. And if that part of Windows ever fails, Fluira removes it by
-  itself.
-- **This is experimental,** and made for Windows 11 in dark mode: in light mode, only the top of File Explorer changes. On Windows 10, Start, Search and the
-  notifications change. If something can't be changed on your Windows, its page tells you.
+### Your AIs, on the bar
 
-![File Explorer on a real Windows with the three kinds of glass: a little, a lot and completely](imagenes/explorador.en.jpg)
+![The glass chat that comes out of the bar, with a question and its answer](imagenes/chat.en.jpg)
 
-The big pictures are from a real Windows.
-
-### Pets on your desktop
-
-![Drawn and pixel pets, on top of two windows and an islands taskbar](imagenes/mascotas.en.jpg)
-
-- **They live their own lives:** they wander around, climb onto your windows and your taskbar, dance when music is playing and fall asleep when you're away for a while.
-- **Pick them up, throw them, stroke them and feed them,** or play ball with them. Right-click for their menu.
-- **Up to six at once, from 16 animals and 44 presets,** drawn or in pixels. Each one with its own colors, clothes, size, name and personality.
-- **You decide how much they use.** With a full-screen game or video they hide and stop.
-
-![The 44 pet presets](imagenes/modelos.en.jpg)
-
-### Snow
-
-![A snowy desktop, with a snowball on the taskbar and another splattered on the edge, and four of the snow presets](imagenes/nieve.en.jpg)
-
-- **It falls over your desktop and piles up** on the taskbar, the clock, the music and the island.
-- **Make snowballs and throw them:** move the mouse sideways through the snow to pack it, grab the ball and throw it at an edge of your desktop. It
-  splats, drips and melts.
-- **Or knock it down with a click.** Except on the snowballs, your clicks still reach what is underneath.
-- **11 presets,** from crystal flakes to ash, each with its own amount, size, wind and height.
-- **It may use a bit more of your PC.** It stops by itself with a game, with a maximized window or when you're away.
-
-### Your videos as wallpaper
-
-![Four desktops with a video as wallpaper, and its settings](imagenes/fondo.en.jpg)
-
-- **Put any videos you like** behind the icons. Each one remembers its speed, rotation, framing, brightness and color, and can have sound.
-- **You decide how much it uses:** frames per second, detail, and what it does while you play, when it is hidden or on battery.
-- MP4 files with H.264 work on almost every PC. If your Windows is missing something for another format, Fluira tells you what it is.
-
-### A clock on your desktop
-
-![The 16 clock presets](imagenes/reloj.en.jpg)
-
-- **16 presets**, Mac style, with animations for the hands and the digits.
-- **Set it up in Fluira or right on the clock:** its buttons show when you point at it, and a double click opens its options next to it.
-
-### For gaming
-
-![The overlay, the crosshair, Discord and the settings of a game](imagenes/juegos.en.jpg)
-
-- **Games and apps.** A launcher that finds your Steam, Epic and Riot games. Each one can have its own resolution and color: they're applied when
-  you open it and undone when you close it.
-- **Overlay.** FPS, temperatures, power and ping on top of the game, without blocking your clicks.
-- **Crosshair.** One in the center of the screen, different for each game if you like.
-- **Discord.** A button or a shortcut to mute yourself, and an overlay your way that shows who is talking.
-
-![The Discord overlay: choosing what to stream, the voice settings and someone's volume](imagenes/discord.en.jpg)
-
-- **The call, without opening Discord.** From the overlay you go live with your game, turn on your camera, hang up, switch microphone or headphones, and
-  turn each person's volume up or down. The whole screen and the quality are chosen in Discord's window.
-
-![The on-screen controller, with six of its designs and how to send it to OBS](imagenes/mando.en.jpg)
-
-- **Your controller, on screen.** A drawn PlayStation or Xbox one that moves its buttons, sticks and triggers along with yours. Ten designs, or your
-  own. It works with Xbox and compatible controllers, and with PlayStation 4 and 5 ones.
-- **Just for others.** On Discord, or wherever you share your entire screen, whoever watches sees it and it doesn't cover the game for you. Without OBS.
-- **On your streams.** Send it to OBS with its transparency, without having to see it yourself.
+- **Ask without opening the browser.** Claude, ChatGPT, Gemini, Mistral, DeepSeek, Grok, Perplexity, OpenRouter or Groq, with your key. Or one on your own PC, with Ollama or LM Studio.
+- **Windows encrypts the keys with your account,** and they are only sent to the AI you chose. Without a key, its page opens.
 
 ### Your music
 
-![The music widget and the lyrics, with several of their presets, and the taskbar with waves](imagenes/musica.en.jpg)
+![Full-screen music: just the lyrics, with the cover, on a vinyl and with the controls](imagenes/musica.en.jpg)
 
-- **Music widget.** Whatever is playing in Spotify, the browser or any player. Drag it, snap it to the edges, and hide it for a few seconds if it gets in
-  the way.
-- **Lyrics.** In time with the song, on the screen, in the widget or on the taskbar. They move at your monitor's refresh rate.
+- **Full screen,** with the lyrics as they are sung and the colours of the cover. Click a line to jump to it.
+- **A 10-band equalizer,** with ready-made curves, your own and one for each app. It needs [Equalizer APO](https://sourceforge.net/projects/equalizerapo/), which is free.
+- **The volume of each app,** with mixes that change them all at once.
 
-![Big lyrics filling the desktop background, in all five designs](imagenes/letra.en.jpg)
+### For playing
 
-- **Big lyrics.** They fill your desktop background, behind the icons, with huge words that come in as they're sung. Each song gets its own design, in
-  the colors of its cover, or you choose both.
-- **Only while music plays.** When it stops, your wallpaper comes back, including the animated one from Fluira. It pauses while the desktop is covered or
-  you're playing a game.
+![The launcher with its covers, the crosshair, the controller on screen and eleven meter models](imagenes/juegos.en.jpg)
 
-![Music, full screen: the cover, the songs you hear the most and the ones that have played on the left, and the lyrics in large type](imagenes/completa.en.jpg)
+- **Launcher.** It finds your Steam, Epic and Riot games. Each one can have its resolution, colours and crosshair: they are set when it opens and removed when it closes.
+- **Meters.** FPS, temperatures and power on top of the game, without blocking clicks.
+- **A crosshair** in the middle of the screen. **Your controller,** drawn while you play, for OBS too.
+- **It never gets inside a game:** these are Fluira's own windows, on top.
 
-- **Full screen.** Big lyrics as they are sung, the cover and the songs you hear the most on the left, and the controls below. Click a song to go back to it,
-  or a line to jump to that moment.
-- **With the background you want:** the colors of the cover in motion, a fixed one or a video of yours. If you keep your music videos in a folder, the one
-  for the song that is playing shows up by itself.
+![The Discord call on screen, with each person's volume, the channels, the microphone and what you share](imagenes/discord.en.jpg)
 
-### Cursors and trails
+- **Your Discord call, without opening Discord.** Who is talking, muting yourself, changing channel or microphone, each person's volume and sharing your screen.
 
-![The cursor page and the trails the mouse can leave](imagenes/cursor.en.jpg)
+### Alt + Tab
 
-- **Cursor.** Design the Windows pointers: shape, size, color and animation. They show all over your PC.
-- **Trail.** What the mouse leaves behind as it moves and clicks: stars, sparks, smoke, leaves, notes…
+![Six of the eleven Alt + Tab designs](imagenes/alt-tab.en.jpg)
 
-### Your PC at a glance
+- **Eleven designs,** with the keyboard or the mouse, and animations when going from one window to another. With a game in front you get the Windows one.
 
-![The performance charts, the speed test, the tips and the volume mixes](imagenes/equipo.en.jpg)
+### Pets
 
-- **Performance.** Live charts, and what each app is using.
-- **Memory.** Frees up RAM by hand, when it fills up or at the times you say.
-- **Memory use.** How much Fluira itself takes up and what it keeps ready, so it uses less without losing any feature.
-- **Volume.** Each program's volume separately, with mixes that change them all at once.
-- **Display.** Resolution, refresh rate and how strong the colors are. The resolution you choose stays, and you can stretch or center it if your graphics
-  card allows it.
-- **Network.** A test that tells you whether the problem is yours or your provider's.
-- **Tips.** What you can improve on your PC. It doesn't change anything on its own.
+![The pets page, with four of them walking about, and their models](imagenes/mascotas.en.jpg)
 
-### Its looks
+- **They live on your desktop:** they walk along the bar and on top of your windows, play, eat and fall asleep.
+- **16 animals and 44 models,** drawn or made of pixels, each with its colours, clothes and character.
 
-![The six handmade themes, in "My desktop"](imagenes/temas.en.jpg)
+### Extras
 
-Seven themes for Fluira's window: the original one, light, dark or glass, and six that look like brass, clay or paper.
+![Snow, the live wallpaper, the mouse trail and the cursors](imagenes/adornos.en.jpg)
 
-The pictures are from the app, with sample data. The lettering may look slightly different on your PC.
+- **Snow** that piles up on the bar and the clock, and that you can make snowballs with. **Trails** for the mouse. **Cursors** in 28 models.
+- **Live wallpaper:** 33 drawings made by your graphics card, or your videos. It goes away by itself when you play.
+
+### Your PC
+
+![Live performance, tips, the network and the volume of each app](imagenes/equipo.en.jpg)
+
+- **Performance, memory and power,** live and app by app.
+- **Network:** how your connection is doing, a speed test and what each app uses.
+- **Tips:** it looks at how your PC is and tells you what you can improve. It changes nothing unless you press it.
+
+The pictures are from the app, with sample data.
 
 ## What's new
 
-### 4.3.1, the latest
+### 5.0.0, the latest
+
+- Fluira has been rebuilt from scratch: it is drawn entirely by the graphics card, opens sooner and barely uses anything while nothing moves. And it is all liquid glass, with a more serious look.
+- Menus come off the bar like a drop: volume, network, calendar, music, your apps. Start and search are new, and each part can be turned off to keep the Windows one.
+- Everything about the bar can be changed: height, size, distance to the floor and to windows, ready-made models, order, what the mouse does, and widgets inside it, with song lyrics, the weather or the timer.
+- 31 widgets for the desktop, and the island with everything it had and more designs.
+- Talk to your AIs from the bar, with your own key or with one that runs on your computer. Keys are kept encrypted.
+- A 10-band equalizer (with Equalizer APO), the volume of each app with ready-made mixes, and full-screen music with its lyrics.
+- New, more realistic pets, besides the pixel ones. And snow, the mouse trail, cursors and the live wallpaper, with many more options.
+- For gaming: the launcher, the meters, the crosshair and the on-screen controller. Fluira never gets inside a game: everything is in its own windows, on top.
+- Tips: it looks at how your computer is doing and tells you what you can improve. It changes nothing unless you press it.
+- The first time you open it, a welcome to pick the language and the basics. And glass notices now show Windows notifications too, with the design and in the place you choose.
+- When a new version comes out, Fluira tells you and you download it from its page: it no longer replaces itself.
+- Your games, calendar notes and language are brought over from version 4. The look has to be chosen again, because nothing is the same as before.
+- Not there yet: the Windows look (its bar, menus and Explorer), the video behind the music and languages other than Spanish or English. Fluira MAX isn't either: for now everything is open to everyone.
+
+<details>
+<summary>Earlier versions</summary>
+
+### 4.3.1
 
 - The search no longer stops with every letter you type, and Start and the other menus open with fewer hiccups.
 - The full-screen lyrics move more smoothly, above all with "Without the graphics card" on.
@@ -424,9 +347,6 @@ The pictures are from the app, with sample data. The lettering may look slightly
 - Live wallpaper: ready for the newest Windows 11, which builds the desktop differently. It also checks that the video can be seen and, if not, tries other ways and tells you.
 - Fluira uses quite a bit less: with everything on, almost half the processor in our tests. And the pages open sooner.
 
-<details>
-<summary>Earlier versions</summary>
-
 ### 3.8.2
 
 - Fluira no longer closes with an error when you touch the pets or change something on their page. It happened in the time zones of Spain and other countries.
@@ -486,37 +406,20 @@ The pictures are from the app, with sample data. The lettering may look slightly
 
 </details>
 
-## Languages
-
-![Fluira in Japanese, German, French, Russian, Korean, Chinese, Italian, Turkish and Polish](imagenes/idiomas.en.jpg)
-
-**Available now:** Spanish, English, Brazilian Portuguese, French, German, Italian, Polish, Turkish, Russian, Simplified Chinese, Japanese and Korean.
-
-**Coming soon:** Arabic, Catalan, Croatian, Czech, Dutch, Finnish, Hebrew, Hindi, Hungarian, Indonesian, Sinhala, Slovak, Tamil, Thai,
-Traditional Chinese, Ukrainian and Vietnamese.
-
-Seen a word that is badly translated? Tell us in [Issues](https://github.com/apu123hospi/Fluira/issues).
-
 ## How it works
 
-1. **Download it.** Unzip it and open `Fluira.exe`. There's no installer: it's a single file, and you can keep it wherever you want.
-2. **Choose what you want to use.** The settings window opens first. The island, taskbar, Windows' look, pets, snow, wallpaper, overlay, cursors
-   and the rest are turned on separately, and each has its own page, with a preview and its sections.
-3. **It stays next to the clock.** It keeps running when you close the window. Left-click the icon for your connection and your games. Right-click
-   it for the menu, with **Start with Windows** and **Exit**. If you can't see the icon, click the `^` arrow and drag it onto the taskbar.
-4. **It updates from here.** Fluira looks for new versions in this repository. In **Updates** you choose whether it tells you, installs them on its
-   own or says nothing. When a new one comes out, the previous one can no longer be used (from 3.5.0 on): Fluira tells you and updates with one
-   button, never in the middle of a game. Before changing anything it checks that the download is complete and that the new version starts on
-   your PC. Your settings are kept.
+1. **Download it.** Unzip it and open `Fluira.exe`. There is no installer: it's a single file, and you can keep it wherever you like.
+2. **See if you like it.** The first time, its bar shows up next to the Windows one, and it asks before hiding yours. When you close Fluira the Windows one comes back, even if it closes suddenly.
+3. **Make it yours.** The window opens from the bar's right-click menu, or by opening `Fluira.exe` again. **Ctrl + Alt + B** switches between its bar and the Windows one.
+4. **New versions are here.** Fluira tells you when one comes out. Download it, unzip it and open it: it takes the place of the one you had, with your settings. Earlier ones can no longer be used.
 
-![The taskbar, Windows' look, snow and pets pages, with sample data](imagenes/pantallas.en.jpg)
+**If you come from Fluira 4,** your games, calendar notes and language move over by themselves. You choose the looks again.
 
 ## Security
 
 ### Why Windows warns you when you open it
 
-Because it isn't signed and few people have downloaded it yet. The warning means Windows doesn't know it, not that it has found a virus. To open it,
-click **More info → Run anyway**.
+Because few people have downloaded it yet and it doesn't carry a paid certificate. That warning says Windows doesn't know it, not that it found a virus. To open it, press **More info → Run anyway**.
 
 If your antivirus gives you the name of a threat, don't open it and tell us in [Issues](https://github.com/apu123hospi/Fluira/issues).
 
@@ -532,69 +435,54 @@ The result has to match the `sha256` in [version.json](version.json), ignoring u
 
 ### What it doesn't do
 
-- It doesn't touch your games: it neither reads nor changes their memory. The overlay and the crosshair are transparent windows on top. Even so, check
-  your game's rules before using the crosshair in competitive matches.
-- It doesn't go into other programs, unless you turn on **Windows' look**. To change them, it loads a small piece of Fluira into File Explorer, Search,
-  Start and the notifications, and nothing else. It only changes colors, borders and shapes: it doesn't read what is written there or store anything.
-  Some antivirus programs may warn you about that. When you turn it off, or close Fluira, everything goes back to how it was.
-- From your controller it only reads what you press, to draw it, and only if you turn that part on. If you send it to OBS, it shows it on a page that opens
-  from your own PC and nowhere else. It doesn't store it.
-- It doesn't record what you type. Fluira's Alt + Tab, and its Start, search, notifications and quick settings, see keys go by to
-  recognize their own, and write none of them down. If you put the clipboard on the island, what you copy stays in memory while Fluira is open: it isn't saved to disk, never
-  leaves your PC, and skips anything from password managers.
-- Its search doesn't open your files: it asks the index Windows already keeps, by name. What you type doesn't leave your PC unless you choose to look it up on
-  the internet, and then your browser opens.
-- It doesn't store your notifications or send them anywhere. It only reads them if you put that part on the island and allow it in Windows.
-- The pets don't watch what you do. To climb onto your windows they only see where each one is, not what's inside, and to fall asleep, how long it's been
-  since you touched the mouse or keyboard.
-- It doesn't look at your screen, with four exceptions that stay on your PC: glass, to bend, live, what is behind it (your wallpaper and the windows passing underneath),
-  Fluira's Alt + Tab, to blur it while it is open, the animation when switching windows, which holds for an instant the last picture of the one coming back from minimized, and the live wallpaper, which looks at the screen for an instant, reduced to 48 × 27 squares, to know whether the video can be seen. None of that is
-  stored or sent.
-- It doesn't record what is playing or listen to the microphone. For the waves on the taskbar it measures how loud the low, middle and high tones are on
-  your speakers, only while there is a song on, and it stores nothing.
-- It doesn't send reports. If something doesn't work for you, on the live wallpaper and Windows' look pages you can copy one: you see it, and it doesn't
-  include your name, your files or your windows' titles.
-- It has no ads or usage statistics, and it doesn't ask you for an account.
-- It doesn't change any Windows file. If you turn off its taskbar or close Fluira, the Windows one comes back.
+- It has no accounts, ads or usage statistics, and sends no reports.
+- It doesn't get inside games or other programs: it doesn't read or change their memory. The meters and the crosshair are see-through windows on top. Even so, check your game's rules before using
+  the crosshair in competitive matches.
+- It doesn't log what you type. It sees keys go by to recognize its own, such as the Windows key or Alt + Tab, and writes none of them down.
+- It doesn't record sound or listen to the microphone. For the waves it measures how loud the low, middle and high tones are.
+- It doesn't keep what you copy, your notifications or pictures of your screen. The glass looks at what is behind it so it can bend it, and that's all.
+- It doesn't open your files. Search asks the index Windows already keeps, by name.
+- It doesn't change any Windows file.
 
 ### What it stores and what it changes
 
-- Your settings, games, pets, history and calendar notes stay on your PC, in `%LOCALAPPDATA%\Fluira`. For your videos and the files you
-  leave on the island it only remembers where they are: it doesn't copy or move them.
-- Also the latest songs that have played and how often you hear them, for the full-screen music, and how many times you open each app from its Start or search, to show the ones you use
-  most first. The songs can be cleared or turned off on their page.
-- If you connect Discord, which is optional, its permission is stored there, encrypted by Windows.
-- It also stores a list of the parts of Fluira itself that are used when you open it, so it runs smoother next time. It says nothing about you.
-- In Windows it only changes what you ask it to, such as starting with Windows, the cursors, the resolution, the color, the volume or its look. With its
-  taskbar on, the search box on the Windows one also stays as an icon, and goes back to how you had it when you turn it off.
-- To show the icons next to the clock, it receives those programs' notices and looks at the ones Windows remembers. It stores nothing of that.
+- Your settings, games, notes and the rest stay on your PC, in `%LOCALAPPDATA%\Fluira 5`. The keys of your AIs, their conversations and Discord's permission, encrypted by Windows with your account.
+- In Windows it only changes what you ask for: opening at startup, the cursors, the resolution, the colour or the volume. With its bar on it hides the Windows one, and gives it back when it closes.
 
 ### What it connects to
 
 | When | Who | What it sends |
 |---|---|---|
-| Looking for updates | GitHub, this repository | Nothing of yours |
-| Measuring ping | Cloudflare (`1.1.1.1`) | Nothing of yours |
-| Running a network test | Cloudflare or LibreSpeed servers | Filler data, to measure the speed |
-| If you turn on lyrics, big ones included | [LRCLIB](https://lrclib.net) | The song's title, artist, album and length |
-| If you pick a city to see the weather | The [Norwegian Meteorological Institute](https://docs.api.met.no/doc/TermsOfService) | The approximate coordinates of that city. The name you search for never leaves your PC. It doesn't use your location |
-| If you connect Discord | Discord | The permission you give it, and what you press: mute, camera, going live, hanging up, someone's volume or your voice settings. For the camera and going live it asks for another permission the first time |
+| When looking for updates | GitHub, this repository | Nothing of yours |
+| If you talk to an AI | The one you choose, or nobody if it is on your PC | What you write and your key |
+| If you add the weather | The [Norwegian Meteorological Institute](https://docs.api.met.no/doc/TermsOfService) | The rounded coordinates of the city you choose |
+| If you turn on lyrics | [LRCLIB](https://lrclib.net) | The song's title, artist, album and length |
+| When running a speed test or checking the connection | Cloudflare, LibreSpeed and your router | Random data, to measure |
+| If you connect Discord | Discord | The permission you grant, what you press and, if you turn on the profile, what you want to show |
 
 As with any connection, those services see your IP address. [PRIVACIDAD.md](PRIVACIDAD.md#privacy-in-fluira) has everything it looks at, stores and sends.
 
-### Administrator rights
+### Administrator permission
 
-It doesn't need them to work. It only asks for them if you want to see FPS, each program's network usage or clear the Windows cache, and you can
-say no.
+It doesn't need it, and doesn't open with it. A separate part asks for it, only if you want to count FPS, see what each app uses on the internet or empty the Windows cache. You can say no.
+
+For FPS, it also adds you to the Windows group that can read performance data ("Performance Log Users"). It is undone on the same page, with **Remove the permission**.
 
 ### Removing it
 
-Turn off **Start with Windows** and the cursors if you use them, click **Exit** in the icon's menu, and delete `Fluira.exe` and the
-`%LOCALAPPDATA%\Fluira` folder.
+1. If you use them, turn off the cursors and the equalizer, and take the FPS permission away.
+2. In **Settings**, turn off **Open with Windows** and press **Quit Fluira**.
+3. Delete `Fluira.exe` and the folder `%LOCALAPPDATA%\Fluira 5`. If you used version 4, also `%LOCALAPPDATA%\Fluira`.
+
+## Support it
+
+Fluira is free and made by one person in their spare time. If you like it, you can [buy them a coffee on Ko-fi](https://ko-fi.com/apu123hospi). Telling us what fails in
+[Issues](https://github.com/apu123hospi/Fluira/issues) helps too.
 
 ## Versions
 
-Only the latest one is here: earlier ones are no longer offered. This repository only holds the compiled program.
+Only the latest one is here: earlier ones are no longer offered. This repository only has the compiled program. Fluira 4 has been submitted to Microsoft Store and is waiting for its review; version 5
+will follow.
 
-The fonts inside the window are free, under the [SIL Open Font License 1.1](https://openfontlicense.org): Archivo, Kalam, Vollkorn, one based on
-Outfit and another on Share Tech Mono.
+The engine that draws the glass comes from [Lucent Obsidian](https://github.com/Ayoub-Yone/Lucent-Obsidian), by Ayoub-Yone, under the MIT licence. The icons are from [Lucide](https://lucide.dev) and
+the typeface is Hanken Grotesk. All the licences are inside the app, in **Settings**.

@@ -1,235 +1,158 @@
-![Fluira: tu Windows, a tu gusto](imagenes/portada.jpg)
+![Un escritorio con Fluira: la barra y sus menús de cristal, la isla arriba y unos widgets](imagenes/portada.jpg)
 
 # Fluira
 
 **Español** · [English](README.en.md)
 
-**Tu Windows 10 u 11, como tú quieras, y sin tocar sus archivos.** Fluira junta en una sola aplicación, que vive junto al reloj, lo que normalmente
-pide un montón de programas:
+**Tu Windows 10 u 11, de cristal y a tu gusto, sin tocar sus archivos.** Una barra de tareas, una isla, un Inicio y un escritorio nuevos, con todo lo que suele pedir un montón de
+programas: tus juegos, tu música, la llamada de Discord, tus IAs y cómo va tu ordenador.
 
-- **Un escritorio con vida:** una isla dinámica, una barra de tareas de cristal, tu propio Alt + Tab, mascotas, nieve, tus vídeos de fondo y un reloj
-  al estilo del Mac.
-- **Windows con otra cara:** el Explorador, Inicio, el buscador, las notificaciones y los cursores.
-- **Para jugar y escuchar:** overlay con FPS y temperaturas, mirilla, la llamada de Discord, tu mando en pantalla y música con letra.
+Enciende solo lo que te guste. Lo que no uses no gasta nada.
 
-Enciende solo lo que te guste. Lo demás se queda apagado.
+### [Descargar Fluira 5](https://github.com/apu123hospi/Fluira/raw/main/Fluira.zip)
 
-### [⬇ Descargar Fluira](https://github.com/apu123hospi/Fluira/raw/main/Fluira.zip)
+Gratis y sin instalar nada: descomprime el zip y abre `Fluira.exe`. En español y en inglés.
 
-Gratis y sin instalar nada: descomprime el zip y abre `Fluira.exe`. En doce idiomas: sale en el de tu Windows, y se cambia en **Aspecto**, en
-**Idioma**.
-
-### Muy pronto en Microsoft Store
-
-![El logo de Fluira: muy pronto en Microsoft Store](imagenes/tienda.jpg)
-
-Fluira ya está enviada a Microsoft y espera su revisión. Cuando salga, el enlace estará aquí mismo. Mientras, la tienes en el botón de arriba.
-
-[Qué hace](#qué-hace) · [Novedades](#novedades) · [Cómo funciona](#cómo-funciona) · [Seguridad](#seguridad) · [Idiomas](#idiomas)
+[Qué hace](#qué-hace) · [Novedades](#novedades) · [Cómo funciona](#cómo-funciona) · [Seguridad](#seguridad) · [Apoyarla](#apoyarla)
 
 ## Qué hace
 
-Cada cosa se enciende por separado y se ve antes de ponerla. Casi todo trae diseños hechos que puedes cambiar y guardar con tu nombre.
+Fluira 5 está escrita otra vez desde cero, en Rust. La dibuja entera tu tarjeta gráfica, a los hercios de tu monitor, y si no se mueve nada no trabaja.
 
-### Todo, desde una ventana
+### Una ventana para todo
 
-![La ventana de Fluira: el lanzador con sus carátulas, y «Mi escritorio» con todo lo que hay puesto](imagenes/ventana.jpg)
+![«Mi escritorio»: el tuyo en pequeño, los estilos completos y lo que se enciende y se apaga](imagenes/ventana.jpg)
 
-- **Se abre con tus juegos y aplicaciones,** con su carátula. Lo demás va por grupos, con sus iconos.
-- **«Mi escritorio»** enseña en pequeño lo que tienes encendido, en su sitio. Pulsa cualquier cosa y vas a su página.
-- **Estilos completos:** la barra, la isla, el reloj, la música, la letra, el rastro y la nieve cambian de una vez y a juego. Se deshace con un clic.
-- **Un buscador** de todo lo que se puede cambiar, con Ctrl + K.
-- **Un botón para apagarla un momento,** junto al logo. Lo quita todo sin cerrarla, y al encenderla vuelve como estaba.
+- **«Mi escritorio»** enseña en pequeño lo que tienes puesto. Pulsa cualquier cosa y vas a sus ajustes, que se ven según los tocas.
+- **Estilos completos,** que cambian la barra, la isla y el reloj de una vez, y se deshacen con un clic. Los tuyos se guardan.
+- **Un buscador** de todo lo que se puede cambiar.
+- **Fluira en pequeño,** desde la barra: el volumen, la música, la red, tus juegos y lo que hay abierto, sin abrir la ventana.
+- **Una bienvenida** la primera vez, para elegir el idioma y lo básico antes de empezar.
 
-### Una isla con todo a mano
-
-![Ocho de las partes de la isla abierta, y cuatro modelos en reposo](imagenes/isla.jpg)
-
-- **En reposo** enseña lo que elijas: la hora, la canción, la temperatura, la batería…
-- **Al acercar el ratón se abre** con las partes que le pongas: música, calendario con notas, temporizador, historial del portapapeles, un hueco para
-  dejar archivos a mano, vasos de agua con recordatorio, volumen y ajustes rápidos, rendimiento, el tiempo y tus notificaciones, las que llegan y las
-  de antes.
-- **14 modelos y siete formas**, también de cristal líquido, que curva de verdad lo que tiene detrás.
-
-![Los 14 modelos de isla en reposo](imagenes/islas.jpg)
+![La bienvenida: el idioma y lo básico](imagenes/bienvenida.jpg)
 
 ### Tu barra de tareas
 
-![Una barra de islas con olas, tres mascotas encima, y ocho modelos más](imagenes/barra.jpg)
+![Catorce modelos de la barra, de los flotantes a las islas y las burbujas](imagenes/barra.jpg)
 
-- **24 modelos** que se ponen en el sitio de la de Windows: islas, muelle, burbujas, de otras épocas… y uno de cristal, que curva lo que tiene detrás.
-- **Eliges qué lleva y dónde:** cualquier aplicación, música, letra, volumen, red, temperaturas, tus juegos y los atajos de Fluira.
-- **Olas al ritmo de tu música,** por toda la barra y detrás de la letra de la canción. Cuando no suena nada, se van.
-- **Los iconos se ordenan arrastrándolos,** y las aplicaciones abiertas pueden ir siempre a la derecha. Los de junto al reloj pueden llevar otro tamaño.
-- **Se mueve como la de Windows:** los iconos se encogen al pulsarlos, saltan al abrirse su ventana y se agachan al esconderla.
-- **El botón de Inicio, como quieras:** con siete dibujos, o con una imagen tuya. Y el buscador, con una lupa o con su cuadro.
-- **Los iconos de los demás programas**, dentro de la flecha o a la vista. Al pasar por una aplicación ves cómo está su ventana.
+- **11 modelos en 25 colores,** o el tuyo: altura, tamaño de los iconos, forma, borde y cuánto se separa del suelo y de las ventanas.
+- **Tú decides qué lleva y en qué orden,** arrastrándolo. Los iconos crecen con una ola al pasar, o se quedan quietos.
+- **La vista previa de cada ventana,** los iconos de los demás programas y un botón para volver un momento a la barra de Windows.
 
-### Paneles en la barra
+![La barra con la letra de la canción, lo que gasta el ordenador, el tiempo por horas y una IA](imagenes/dentro.jpg)
 
-![Nueve paneles de la barra: el sonido, el reloj con el calendario, el equipo, el tiempo, la música, los controles, el temporizador, lo copiado y el hueco para archivos](imagenes/paneles.jpg)
+- **Widgets dentro de la barra:** la canción con su letra, de seis formas, el tiempo, tu ordenador, el temporizador, lo último que has copiado o tu IA.
+- **Olas al ritmo de la música,** por detrás de los iconos.
 
-- **Pulsa el volumen, el reloj, la música o los datos del equipo** y se abre su panel de cristal encima de la barra.
-- **El sonido de cada programa,** por dónde suena y qué micrófono se usa. El calendario con tus notas y la hora de otras tres ciudades. Y qué gasta más en tu ordenador.
-- **También en la barra, si quieres:** el tiempo, los controles rápidos, el temporizador, el historial del portapapeles y un hueco para archivos. No hace falta tener la isla encendida.
-- **La rueda sobre el icono de un programa cambia su volumen.**
+### Inicio, buscador y menús
 
-### Inicio, buscador y ajustes rápidos
+![El Inicio, el buscador, el calendario y el ecualizador, saliendo de la barra](imagenes/menus.jpg)
 
-![El Inicio de Fluira, su buscador, los ajustes rápidos y las notificaciones con el calendario](imagenes/menus.jpg)
+- **Se despegan de la barra como una gota.** El volumen, la red, el calendario, la música y tus programas.
+- **El Inicio** lleva tus programas, tus últimos archivos y el tiempo, con cinco diseños. **El buscador** encuentra programas, archivos y ajustes, y hace cuentas.
+- **Con las teclas de siempre,** y cada parte se apaga por separado: la que quites vuelve a ser la de Windows.
 
-- **Cuatro menús propios, de cristal:** Inicio, buscador, notificaciones y ajustes rápidos. Cada uno tiene su interruptor, y el que dejes apagado sigue
-  siendo el de Windows.
-- **Con las teclas de siempre:** la tecla Windows, Windows + S, Windows + N y Windows + A. O desde un botón en la barra.
-- **El buscador es pequeño y va al momento:** encuentra tus programas, tus archivos y los ajustes de Windows, y hace cuentas.
-- **El Inicio** lleva tus programas anclados y tus últimos archivos.
+### La isla
 
-### Cristal vivo
+![Seis de las partes de la isla abierta: inicio, música, calendario, el tiempo, el rendimiento y los mandos](imagenes/isla.jpg)
 
-![La barra de cristal, hinchada bajo el cursor, y con un fondo que se mueve y una ventana detrás](imagenes/cristal.jpg)
+- **En reposo** enseña lo que elijas. **Al acercarte se abre** con sus partes: música, mandos, calendario con notas, temporizador, lo copiado, un hueco para archivos, vasos de agua, rendimiento,
+  el tiempo, tus notificaciones y la llamada de Discord.
+- **15 diseños,** y cada uno se cambia.
 
-- **La barra, la isla y el reloj de cristal los dibuja tu tarjeta gráfica,** a los hercios de tu monitor. Solo trabaja mientras algo se mueve.
-- **Se ve en directo lo que tienen detrás,** curvado: tu fondo animado y las ventanas que pasan por debajo.
-- **La barra se hincha bajo el cursor,** como una gota, y su borde ondea con la música, con la línea que lo rodea. Cada cosa se apaga por separado.
+![Los 15 diseños de la isla en reposo](imagenes/islas.jpg)
 
-### Tu Alt + Tab
+### Widgets de escritorio
 
-![Seis de los diez diseños del Alt + Tab](imagenes/alt-tab.jpg)
+![Más de veinte widgets de cristal en un escritorio](imagenes/widgets.jpg)
 
-- **Diez diseños en el sitio del de Windows:** cuadrícula, tira, carrusel, baraja, lista, solo iconos… Cambia el tamaño, los colores, cómo se marca la
-  elegida y cómo aparece, y guarda el tuyo.
-- **Ocho animaciones al pasar de una ventana a otra:** crecer, deslizar, empujar, girar como un cubo… También al pulsar en la barra de tareas de Fluira.
-- **Con el teclado o con el ratón:** Tab, las flechas o un clic para elegir, y Supr para cerrar una ventana.
-- **No estorba al jugar.** Con un juego o un vídeo a pantalla completa sale el de Windows, salvo que elijas lo contrario.
+- **31 widgets, en tres tamaños:** el tiempo, el mes, tareas, notas, temporizadores, baterías, discos, red, música, volumen, tus programas, una foto, tu último juego…
+- Se arrastran y se colocan solos en su hueco.
 
-### El aspecto de Windows
+![Quince diseños del reloj](imagenes/reloj.jpg)
 
-![El Explorador, el buscador, Inicio y las notificaciones de un Windows de verdad, y los 17 modelos](imagenes/windows.jpg)
+- **Un reloj aparte,** con 17 diseños.
 
-- **El Explorador de archivos, el buscador, el menú Inicio y las notificaciones,** de cristal o del color que quieras. Con 17 modelos, el mismo para todo
-  o uno para cada parte.
-- **Cuánto deja ver el cristal:** un poco, mucho o del todo, con el color que quieras encima.
-- **Cada cosa a tu gusto:** el fondo, las letras, el borde, las esquinas y los cuadros. El botón de Inicio también cambia de dibujo.
-- **Las notificaciones,** en otro sitio de la pantalla, o solo en la isla.
-- **Al apagarlo todo vuelve a ser como era.** No cambia ningún archivo de Windows. Y si esa parte de Windows fallara, Fluira lo quita sola.
-- **Está en pruebas,** y pensado para Windows 11 en modo oscuro: en claro, del Explorador solo cambia la parte de arriba. En Windows 10 cambian Inicio, el
-  buscador y las notificaciones. Si en tu Windows algo no se puede cambiar, su página te lo dice.
+### Tus IAs, en la barra
 
-![El Explorador de un Windows de verdad con los tres cristales: un poco, mucho y del todo](imagenes/explorador.jpg)
+![El chat de cristal que sale de la barra, con una pregunta y su respuesta](imagenes/chat.jpg)
 
-Las fotos grandes son de un Windows de verdad.
-
-### Mascotas en el escritorio
-
-![Mascotas dibujadas y de píxeles, encima de dos ventanas y de una barra de islas](imagenes/mascotas.jpg)
-
-- **Viven a su aire:** pasean, se suben a tus ventanas y a tu barra de tareas, bailan si suena música y se duermen si te vas un rato.
-- **Se dejan coger, lanzar, acariciar y dar de comer,** y juegan a la pelota. Con el botón derecho sale su menú.
-- **Hasta seis a la vez, entre 16 animales y 44 diseños,** dibujados o de píxeles. Cada una con sus colores, su ropa, su tamaño, su nombre y su carácter.
-- **Tú decides cuánto gastan.** Con un juego o un vídeo a pantalla completa se esconden y se paran.
-
-![Los 44 diseños de mascota](imagenes/modelos.jpg)
-
-### Nieve
-
-![Un escritorio nevado, con una bola en la barra y otra estampada contra el borde, y cuatro de los modelos de nieve](imagenes/nieve.jpg)
-
-- **Cae por el escritorio y se amontona** en la barra de tareas, el reloj, la música y la isla.
-- **Haz bolas y lánzalas:** pasa el ratón de lado por la nieve para apiñarla, agarra la bola y tírala contra un borde del escritorio. Se estampa, gotea y
-  se derrite.
-- **O tírala abajo con un clic.** Salvo en las bolas, los clics siguen llegando a lo que hay debajo.
-- **11 modelos,** de los copos de cristal a la ceniza, con su cantidad, su tamaño, su viento y su altura.
-- **Puede subir un poco el consumo del equipo.** Se para sola con un juego, con una ventana maximizada o cuando no estás.
-
-### Tus vídeos, de fondo
-
-![Cuatro escritorios con un vídeo de fondo, y sus ajustes](imagenes/fondo.jpg)
-
-- **Pon los vídeos que quieras** detrás de los iconos. Cada uno recuerda su velocidad, su giro, su encuadre, su brillo y su color, y puede llevar sonido.
-- **Tú decides cuánto gasta:** las imágenes por segundo, el detalle y qué hace mientras juegas, cuando no se ve o con batería.
-- Los MP4 con H.264 valen en casi todos los equipos. Si a tu Windows le falta algo para otro formato, Fluira te dice qué es.
-
-### Un reloj en el escritorio
-
-![Los 16 diseños del reloj](imagenes/reloj.jpg)
-
-- **16 diseños** al estilo del Mac, con animaciones para las agujas y para las cifras.
-- **Se ajusta desde Fluira o tocándolo:** sus botones salen al pasar el ratón, y con dos clics se abren sus opciones al lado.
-
-### Para jugar
-
-![El overlay, el crosshair, Discord y los ajustes de un juego](imagenes/juegos.jpg)
-
-- **Juegos y apps.** Un lanzador que encuentra los juegos de Steam, Epic y Riot. Cada uno puede llevar su resolución y su color:
-  se ponen al abrirlo y se quitan al cerrarlo.
-- **Overlay.** FPS, temperaturas, consumo y ping encima del juego, sin tapar los clics.
-- **Crosshair.** Una mirilla en el centro de la pantalla, distinta para cada juego si quieres.
-- **Discord.** Un botón o un atajo para silenciarte, y un overlay a tu gusto con quién está hablando.
-
-![El overlay de Discord: elegir qué transmitir, los ajustes de voz y el volumen de alguien](imagenes/discord.jpg)
-
-- **La llamada, sin abrir Discord.** Desde el overlay transmites el juego, enciendes la cámara, cuelgas, cambias de micrófono o de auriculares y le subes o
-  le bajas el volumen a cada persona. La pantalla entera y la calidad se eligen en la ventana de Discord.
-
-![El mando en pantalla, con seis de sus diseños y cómo se envía a OBS](imagenes/mando.jpg)
-
-- **Tu mando, en pantalla.** Uno de PlayStation o de Xbox, dibujado, que mueve los botones, las palancas y los gatillos a la vez que el tuyo. Diez
-  diseños, o el tuyo. Vale para los mandos de Xbox y compatibles, y para los de PlayStation 4 y 5.
-- **Solo para los demás.** En Discord o donde compartas la pantalla entera, lo ve quien te mira y a ti no te tapa el juego. Sin OBS.
-- **En tus directos.** Se envía a OBS con su transparencia, y no hace falta que lo veas tú.
+- **Pregunta sin abrir el navegador.** Claude, ChatGPT, Gemini, Mistral, DeepSeek, Grok, Perplexity, OpenRouter o Groq, con tu clave. O una que tengas en tu ordenador, con Ollama o LM Studio.
+- **Las claves las cifra Windows con tu cuenta,** y solo se mandan a la IA que has elegido. Sin clave, se abre su página.
 
 ### Tu música
 
-![El widget de música y la letra, con varios de sus diseños, y la barra con olas](imagenes/musica.jpg)
+![La música a pantalla completa: solo la letra, con la carátula, en un vinilo y con los mandos](imagenes/musica.jpg)
 
-- **Widget de música.** Lo que suena en Spotify, el navegador o cualquier reproductor. Se arrastra, se pega a los bordes y se oculta unos segundos si te
-  estorba.
-- **Letra.** Al ritmo de la canción, por la pantalla, en el widget o en la barra de tareas. Se mueve a los hercios de tu monitor.
+- **A pantalla completa,** con la letra según se canta y los colores de la carátula. Pulsa una línea para ir a ese momento.
+- **Ecualizador de 10 bandas,** con curvas ya hechas, las tuyas y una para cada programa. Necesita [Equalizer APO](https://sourceforge.net/projects/equalizerapo/), que es gratis.
+- **El volumen de cada programa,** con mezclas que los cambian todos de golpe.
 
-![La letra en grande llenando el fondo del escritorio, con sus cinco diseños](imagenes/letra.jpg)
+### Para jugar
 
-- **Letra en grande.** Llena el fondo de tu escritorio, detrás de los iconos, con palabras enormes que entran según se cantan. Cada canción sale con su
-  diseño y con los colores de su carátula, o eliges tú los dos.
-- **Solo mientras suena.** Al parar la música vuelve tu fondo, también el animado de Fluira. Con el escritorio tapado o jugando, se para.
+![El lanzador con sus carátulas, la mira, el mando en pantalla y once modelos de medidores](imagenes/juegos.jpg)
 
-![La música a pantalla completa: la carátula, las canciones que más oyes y las que han sonado a la izquierda, y la letra en grande](imagenes/completa.jpg)
+- **Lanzador.** Encuentra tus juegos de Steam, Epic y Riot. Cada uno puede llevar su resolución, sus colores y su mira: se ponen al abrirlo y se quitan al cerrarlo.
+- **Medidores.** FPS, temperaturas y consumo encima del juego, sin tapar los clics.
+- **Mira,** en el centro de la pantalla. **Tu mando,** dibujado mientras juegas, también para OBS.
+- **No se mete en ningún juego:** son ventanas de Fluira, por encima.
 
-- **A pantalla completa.** La letra en grande según se canta, la carátula y las canciones que más oyes a la izquierda, y los mandos abajo. Pulsa una
-  canción para volver a ella, o una línea para ir a ese momento.
-- **Con el fondo que quieras:** los colores de la carátula en movimiento, uno fijo o un vídeo tuyo. Si tienes tus videoclips en una carpeta, sale solo el de
-  la canción que suena.
+![La llamada de Discord en pantalla, con el volumen de cada uno, los canales, el micrófono y lo que compartes](imagenes/discord.jpg)
 
-### Cursores y rastros
+- **La llamada de Discord, sin abrir Discord.** Quién habla, silenciarte, cambiar de canal o de micrófono, el volumen de cada persona y compartir la pantalla.
 
-![La página de los cursores y los rastros que puede dejar el ratón](imagenes/cursor.jpg)
+### Alt + Tab
 
-- **Cursor.** Diseña los punteros de Windows: forma, tamaño, color y animación. Se ven en todo el ordenador.
-- **Rastro.** Lo que deja el ratón al moverse y al hacer clic: estrellas, chispas, humo, hojas, notas…
+![Seis de los once diseños del Alt + Tab](imagenes/alt-tab.jpg)
 
-### Tu equipo, a la vista
+- **Once diseños,** con el teclado o con el ratón, y animaciones al pasar de una ventana a otra. Con un juego delante sale el de Windows.
 
-![Las gráficas de rendimiento, el test de velocidad, los consejos y las mezclas de volumen](imagenes/equipo.jpg)
+### Mascotas
 
-- **Rendimiento.** Gráficas en directo y qué gasta cada aplicación.
-- **Memoria.** Libera la RAM a mano, al llenarse o a las horas que digas.
-- **Consumo.** Cuánto ocupa la propia Fluira y qué se queda preparado, para que gaste menos sin perder ninguna función.
-- **Volumen.** El de cada programa por separado, con mezclas que los cambian todos de golpe.
-- **Pantalla.** La resolución, los hercios y la intensidad de los colores. La que elijas se queda puesta, y puedes estirarla o centrarla si tu tarjeta
-  gráfica lo permite.
-- **Red.** Un test que dice si el problema es tuyo o del operador.
-- **Consejos.** Qué puedes mejorar en tu equipo. No cambia nada por su cuenta.
+![La página de las mascotas, con cuatro paseando, y sus modelos](imagenes/mascotas.jpg)
 
-### Su aspecto
+- **Viven en tu escritorio:** pasean por la barra y por encima de tus ventanas, juegan, comen y se duermen.
+- **16 animales y 44 modelos,** dibujados o de píxeles, cada uno con sus colores, su ropa y su carácter.
 
-![Los seis temas hechos a mano, en «Mi escritorio»](imagenes/temas.jpg)
+### Adornos
 
-Siete temas para la ventana de Fluira: el original, claro, oscuro o de cristal, y seis que parecen de latón, de plastilina o de papel.
+![La nieve, el fondo animado, el rastro del ratón y los cursores](imagenes/adornos.jpg)
 
-Las fotos son de la aplicación, con datos de ejemplo. En tu equipo la letra puede verse algo distinta.
+- **Nieve** que se amontona en la barra y en el reloj, y con la que se hacen bolas. **Rastros** para el ratón. **Cursores** con 28 modelos.
+- **Fondo animado:** 33 dibujos que hace tu tarjeta gráfica, o tus vídeos. Se quita solo al jugar.
+
+### Tu ordenador
+
+![El rendimiento en directo, los consejos, la red y el volumen de cada programa](imagenes/equipo.jpg)
+
+- **Rendimiento, memoria y consumo,** en directo y programa a programa.
+- **Red:** cómo va tu conexión, un test de velocidad y lo que gasta cada programa.
+- **Consejos:** mira cómo está tu ordenador y te dice qué puedes mejorar. No cambia nada sin que lo pulses.
+
+Las fotos son de la aplicación, con datos de ejemplo.
 
 ## Novedades
 
-### 4.3.1, la última
+### 5.0.0, la última
+
+- Fluira se ha hecho otra vez desde cero: la dibuja entera la tarjeta gráfica, se abre antes y, si no se mueve nada, apenas gasta. Y es toda de cristal líquido, con un aspecto más serio.
+- Los menús se despegan de la barra como una gota: el volumen, la red, el calendario, la música, tus programas. Inicio y el buscador son nuevos, y cada parte se puede apagar para quedarte con la de Windows.
+- La barra se cambia entera: altura, tamaño, separación del suelo y de las ventanas, modelos ya hechos, orden, lo que hace el ratón, y widgets dentro, con la letra de la canción, el tiempo o el temporizador.
+- 31 widgets para el escritorio, y la isla con todo lo que tenía y más diseños.
+- Habla con tus IAs desde la barra, con tu clave o con una que esté en tu ordenador. Las claves se guardan cifradas.
+- Un ecualizador de 10 bandas (con Equalizer APO), el volumen de cada programa con mezclas ya hechas, y la música a pantalla completa con su letra.
+- Mascotas nuevas, más realistas, además de las de píxeles. Y la nieve, el rastro del ratón, los cursores y el fondo animado, con muchas más opciones.
+- Para jugar: el lanzador, los medidores, la mira y el mando en pantalla. Fluira no se mete en ningún juego: todo va en ventanas suyas, por encima.
+- Consejos: mira cómo está tu ordenador y te dice qué puedes mejorar. No cambia nada sin que lo pulses.
+- Al abrirla por primera vez, una bienvenida para elegir el idioma y lo básico. Y los avisos de cristal ya enseñan también las notificaciones de Windows, con el diseño y en el sitio que elijas.
+- Cuando sale una versión nueva, Fluira avisa y se descarga de su página: ya no se cambia sola.
+- De la 4 se traen tus juegos, las notas del calendario y el idioma. El aspecto se elige otra vez, porque nada es igual que antes.
+- Todavía no están el aspecto de Windows (su barra, sus menús y el Explorador), el vídeo detrás de la música y los idiomas que no son español o inglés. Fluira MAX tampoco: por ahora está todo abierto para todos.
+
+<details>
+<summary>Versiones anteriores</summary>
+
+### 4.3.1
 
 - El buscador ya no se para con cada letra que escribes, e Inicio y los demás menús se abren con menos tirones.
 - La letra a pantalla completa sube más suelta, sobre todo con «Sin la tarjeta gráfica» puesto.
@@ -424,9 +347,6 @@ Las fotos son de la aplicación, con datos de ejemplo. En tu equipo la letra pue
 - Fondo animado: preparado para los Windows 11 más nuevos, que montan el escritorio de otra manera. Además comprueba que el vídeo se ve y, si no, prueba otros modos y te lo dice.
 - Fluira gasta bastante menos: con todo encendido, casi la mitad de procesador en nuestras pruebas. Y las páginas se abren antes.
 
-<details>
-<summary>Versiones anteriores</summary>
-
 ### 3.8.2
 
 - Fluira ya no se cierra con un error al tocar las mascotas o cambiar algo en su página. Pasaba con la hora de España y la de otros países.
@@ -510,37 +430,21 @@ Las fotos son de la aplicación, con datos de ejemplo. En tu equipo la letra pue
 
 </details>
 
-## Idiomas
-
-![Fluira en japonés, alemán, francés, ruso, coreano, chino, italiano, turco y polaco](imagenes/idiomas.jpg)
-
-**Ya disponibles:** español, inglés, portugués de Brasil, francés, alemán, italiano, polaco, turco, ruso, chino simplificado, japonés y coreano.
-
-**Próximamente:** árabe, catalán, checo, chino tradicional, cingalés, croata, eslovaco, finés, hebreo, hindi, húngaro, indonesio, neerlandés,
-tailandés, tamil, ucraniano y vietnamita.
-
-¿Has visto una palabra mal traducida? Dínoslo en [Issues](https://github.com/apu123hospi/Fluira/issues).
-
 ## Cómo funciona
 
 1. **Descárgala.** Descomprime el zip y abre `Fluira.exe`. No se instala: es un solo archivo, y puedes guardarlo donde quieras.
-2. **Elige lo que quieras usar.** Al abrirla aparece el configurador. La isla, la barra de tareas, el aspecto de Windows, las mascotas, la nieve,
-   el fondo, el overlay, los cursores y lo demás se encienden por separado, y cada cosa tiene su página, con una vista previa y sus apartados.
-3. **Se queda junto al reloj.** Al cerrar la ventana sigue en marcha. Clic izquierdo en el icono: tu conexión y tus juegos. Clic derecho:
-   el menú, con **Iniciar con Windows** y **Salir**. Si no ves el icono, pulsa la flecha `^` y arrástralo a la barra.
-4. **Se actualiza desde aquí.** Fluira busca las versiones nuevas en este repositorio. En **Actualizaciones** eliges si te avisa, si se
-   instala sola o si no dice nada. Cuando sale una nueva, la anterior deja de poder usarse (desde la 3.5.0): Fluira te lo dice y se actualiza
-   con un botón, nunca en medio de una partida. Antes de cambiar nada comprueba que la descarga ha llegado entera y que la versión nueva
-   arranca en tu equipo. Tus ajustes se conservan.
+2. **Mira si te gusta.** La primera vez sale su barra junto a la de Windows, y te pregunta antes de esconder la tuya. Al cerrar Fluira vuelve la de Windows, también si se cierra de golpe.
+3. **Hazla tuya.** La ventana se abre con el botón derecho en la barra o abriendo otra vez `Fluira.exe`. Con **Ctrl + Alt + B** cambias entre su barra y la de Windows.
+4. **Las versiones nuevas están aquí.** Fluira avisa cuando sale una. Descárgala, descomprímela y ábrela: ocupa el sitio de la que tenías, con tus ajustes. Las anteriores dejan de poder usarse.
 
-![Las páginas de la barra de tareas, el aspecto de Windows, la nieve y las mascotas, con datos de ejemplo](imagenes/pantallas.jpg)
+**Si vienes de Fluira 4,** tus juegos, las notas del calendario y el idioma pasan solos. El aspecto se elige otra vez.
 
 ## Seguridad
 
 ### Por qué avisa Windows al abrirla
 
-Porque no está firmada y todavía la ha descargado poca gente. Ese aviso dice que Windows no la conoce, no que haya encontrado un virus. Para
-abrirla, pulsa **Más información → Ejecutar de todas formas**.
+Porque todavía la ha descargado poca gente y no lleva un certificado de pago. Ese aviso dice que Windows no la conoce, no que haya encontrado un virus. Para abrirla, pulsa **Más información →
+Ejecutar de todas formas**.
 
 Si tu antivirus te da el nombre de una amenaza, no la abras y cuéntalo en [Issues](https://github.com/apu123hospi/Fluira/issues).
 
@@ -556,68 +460,54 @@ El resultado tiene que ser igual que el `sha256` de [version.json](version.json)
 
 ### Qué no hace
 
-- No se mete en los juegos: no lee ni cambia su memoria. El overlay y el crosshair son ventanas transparentes por encima. Aun así, mira las normas
-  de tu juego antes de usar el crosshair en partidas competitivas.
-- No entra en otros programas, salvo que enciendas **Aspecto de Windows**. Para cambiarlos, carga una pieza pequeña de Fluira en el Explorador, el
-  buscador, Inicio y las notificaciones, y en ningún otro. Solo cambia colores, bordes y formas: no lee lo que hay escrito ni guarda nada. Algún
-  antivirus puede avisar de eso. Al apagarlo, o al cerrar Fluira, todo queda como estaba.
-- Del mando solo lee lo que pulsas, para dibujarlo, y solo si enciendes esa parte. Si lo envías a OBS, lo enseña en una página que se abre desde tu
-  propio equipo y desde ningún otro. No lo guarda.
-- No registra lo que escribes. El Alt + Tab de Fluira, y su Inicio, su buscador, sus notificaciones y sus ajustes rápidos, ven pasar las teclas para
-  reconocer las suyas, y no apuntan ninguna. Si pones el portapapeles en la isla, lo que copias se queda en la memoria mientras Fluira está abierta: no se guarda en el
-  disco ni sale de tu equipo, y se salta lo de los gestores de contraseñas.
-- Su buscador no abre tus archivos: pregunta por su nombre al índice que ya tiene Windows. Lo que escribes no sale de tu equipo, salvo que elijas buscarlo en
-  internet, y entonces se abre tu navegador.
-- No guarda tus notificaciones ni las manda a ningún sitio. Solo las lee si pones esa parte en la isla y le das permiso a Windows.
-- Las mascotas no miran lo que haces. Para subirse a tus ventanas solo ven dónde está cada una, no lo que hay dentro, y para dormirse, cuánto hace que
-  no tocas el ratón ni el teclado.
-- No mira tu pantalla, con cuatro excepciones que se quedan en tu equipo: el cristal, para curvar en directo lo que tiene detrás (tu fondo
-  de pantalla y las ventanas que pasen por debajo), el Alt + Tab de Fluira, para desenfocarla mientras está abierto, la animación al cambiar de ventana, que tiene un instante la última imagen de la que vuelve de estar minimizada, y el fondo animado, que mira la pantalla un instante reducida a 48 × 27 cuadros para saber si el vídeo se ve. Nada de eso se guarda ni se manda.
-- No graba lo que suena ni escucha el micrófono. Para las olas de la barra mide cuánto suenan los graves, los medios y los agudos por tus altavoces,
-  solo mientras hay una canción puesta, y no guarda nada.
-- No manda informes. Si algo no te funciona, en las páginas del fondo animado y del aspecto de Windows puedes copiar uno: lo ves tú, y no lleva
-  tu nombre, tus archivos ni el título de tus ventanas.
-- No tiene publicidad ni estadísticas de uso, y no te pide ninguna cuenta.
-- No cambia ningún archivo de Windows. Si apagas su barra de tareas o cierras Fluira, vuelve la de Windows.
+- No tiene cuentas, publicidad ni estadísticas de uso, y no manda informes.
+- No se mete en los juegos ni en otros programas: no lee ni cambia su memoria. Los medidores y la mira son ventanas transparentes por encima. Aun así, mira las normas de tu juego antes de usar
+  la mira en partidas competitivas.
+- No registra lo que escribes. Ve pasar las teclas para reconocer las suyas, como la de Windows o Alt + Tab, y no apunta ninguna.
+- No graba el sonido ni escucha el micrófono. Para las olas mide cuánto suenan los graves, los medios y los agudos.
+- No guarda lo que copias, ni tus notificaciones, ni imágenes de tu pantalla. El cristal mira lo que tiene detrás para curvarlo, y nada más.
+- No abre tus archivos. El buscador pregunta por su nombre al índice que ya tiene Windows.
+- No cambia ningún archivo de Windows.
 
 ### Qué guarda y qué cambia
 
-- Tus ajustes, tus juegos, tus mascotas, el historial y las notas del calendario se quedan en tu equipo, en `%LOCALAPPDATA%\Fluira`.
-  De tus vídeos y de los archivos que dejas en la isla solo recuerda dónde están: no los copia ni los mueve.
-- También las últimas canciones que han sonado y cuántas veces las oyes, para la música a pantalla completa, y cuántas veces abres cada programa desde su Inicio o su buscador, para
-  ponerte antes los que más usas. Las canciones se borran y se apagan en su página.
-- Si conectas Discord, que es opcional, su permiso se guarda ahí cifrado por Windows.
-- Guarda también una lista de las piezas de la propia Fluira que se usan al abrirla, para que la próxima vez vaya más suelta. No dice nada de ti.
-- En Windows solo cambia lo que tú le pides, como el inicio automático, los cursores, la resolución, el color, el volumen o el aspecto. Con su barra de
-  tareas puesta, además, el cuadro de búsqueda de la de Windows se queda en un icono, y vuelve como lo tenías al quitarla.
-- Para enseñar los iconos de junto al reloj, recibe los avisos de esos programas y mira los que Windows recuerda. De eso no guarda nada.
+- Tus ajustes, tus juegos, tus notas y lo demás se quedan en tu equipo, en `%LOCALAPPDATA%\Fluira 5`. Las claves de tus IAs, sus conversaciones y el permiso de Discord, cifrados por Windows con tu
+  cuenta.
+- En Windows solo cambia lo que le pides: que se abra al encender, los cursores, la resolución, el color o el volumen. Con su barra puesta esconde la de Windows, y la devuelve al cerrarse.
 
 ### A qué se conecta
 
 | Cuándo | Con quién | Qué manda |
 |---|---|---|
 | Al buscar actualizaciones | GitHub, este repositorio | Nada tuyo |
-| Al medir el ping | Cloudflare (`1.1.1.1`) | Nada tuyo |
-| Al hacer un test de red | Cloudflare o servidores de LibreSpeed | Datos de relleno, para medir la velocidad |
-| Si enciendes la letra, también en grande | [LRCLIB](https://lrclib.net) | El título, el artista, el álbum y la duración de la canción |
-| Si eliges una ciudad para ver el tiempo | El [Instituto Meteorológico de Noruega](https://docs.api.met.no/doc/TermsOfService) | Las coordenadas aproximadas de esa ciudad. El nombre que buscas no sale de tu equipo. No usa tu ubicación |
-| Si conectas Discord | Discord | El permiso que le das, y lo que pulses: silenciarte, la cámara, transmitir, colgar, el volumen de alguien o tus ajustes de voz. Para la cámara y transmitir te pide otro permiso la primera vez |
+| Si hablas con una IA | La que elijas, o ninguna si está en tu ordenador | Lo que le escribes y tu clave |
+| Si pones el tiempo | El [Instituto Meteorológico de Noruega](https://docs.api.met.no/doc/TermsOfService) | Las coordenadas redondeadas de la ciudad que elijas |
+| Si enciendes la letra | [LRCLIB](https://lrclib.net) | El título, el artista, el álbum y la duración de la canción |
+| Al hacer un test de velocidad o mirar la conexión | Cloudflare, LibreSpeed y tu router | Datos al azar, para medir |
+| Si conectas Discord | Discord | El permiso que le das, lo que pulses y, si enciendes el perfil, lo que quieras enseñar |
 
 Como en cualquier conexión, esos servicios ven tu dirección IP. En [PRIVACIDAD.md](PRIVACIDAD.md) está todo lo que mira, guarda y manda.
 
 ### Permisos de administrador
 
-No los necesita para funcionar. Solo te los pide si quieres ver los FPS, el consumo de red de cada programa o vaciar la caché de Windows, y
-puedes decir que no.
+No los necesita, y no se abre con ellos. Solo los pide, para una parte aparte, si quieres contar los FPS, ver lo que gasta cada programa en internet o vaciar la caché de Windows. Puedes decir que no.
+
+Para los FPS, además, te añade al grupo de Windows que puede leer el rendimiento («Usuarios del registro de rendimiento»). Se deshace en la misma página, con **Quitar el permiso**.
 
 ### Quitarla
 
-Apaga **Iniciar con Windows** y los cursores si los usas, pulsa **Salir** en el menú del icono y borra `Fluira.exe` y la carpeta
-`%LOCALAPPDATA%\Fluira`.
+1. Si los usas, apaga los cursores y el ecualizador, y quita el permiso de los FPS.
+2. En **Ajustes**, apaga **Abrir con Windows** y pulsa **Cerrar Fluira**.
+3. Borra `Fluira.exe` y la carpeta `%LOCALAPPDATA%\Fluira 5`. Si usaste la 4, también `%LOCALAPPDATA%\Fluira`.
+
+## Apoyarla
+
+Fluira es gratis y la hace una persona en su tiempo libre. Si te gusta, puedes [invitarle a un café en Ko-fi](https://ko-fi.com/apu123hospi). También ayuda contar lo que falla en
+[Issues](https://github.com/apu123hospi/Fluira/issues).
 
 ## Versiones
 
-Aquí solo está la última: las anteriores ya no se ofrecen. Este repositorio solo tiene el programa ya compilado.
+Aquí solo está la última: las anteriores ya no se ofrecen. Este repositorio solo tiene el programa ya compilado. Fluira 4 está enviada a Microsoft Store y espera su revisión; la 5 irá después.
 
-Las letras que lleva dentro la ventana son libres, con licencia [SIL Open Font 1.1](https://openfontlicense.org): Archivo, Kalam, Vollkorn, una
-basada en Outfit y otra en Share Tech Mono.
+El motor que dibuja el cristal sale de [Lucent Obsidian](https://github.com/Ayoub-Yone/Lucent-Obsidian), de Ayoub-Yone, con licencia MIT. Los iconos son de [Lucide](https://lucide.dev) y la
+letra es Hanken Grotesk. Todas las licencias están dentro del programa, en **Ajustes**.
