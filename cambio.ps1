@@ -31,7 +31,7 @@ foreach ($caso in @('poco', ''), @('todo', ',"meters":{"on":true},"pets":{"on":t
     foreach ($t in @(1280, 720), @(1920, 1080)) {
         Set-DisplayResolution -Width $t[0] -Height $t[1] -Force | Out-Null
         $reloj = [Diagnostics.Stopwatch]::StartNew(); $antes = ''
-        while ($reloj.ElapsedMilliseconds -lt 9000) {
+        while ($reloj.ElapsedMilliseconds -lt $(if ($caso[0] -eq 'todo') { 22000 } else { 9000 })) {
             $v = [Vigia]::Window('Fluira5Ventana') -join ' '
             if ($v -ne $antes) { "$($caso[0]) a $($t[0]): $($reloj.ElapsedMilliseconds) ms, ventana $v"; $antes = $v }
             Start-Sleep -Milliseconds 30
