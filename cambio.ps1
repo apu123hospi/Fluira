@@ -37,6 +37,9 @@ foreach ($caso in @('poco', ''), @('todo', ',"meters":{"on":true},"pets":{"on":t
             Start-Sleep -Milliseconds 30
         }
         Foto "$($caso[0])-$($t[0])"
+        Mira ($v -match $(if ($t[0] -eq 1920) { ' 1448 928$' } else { ' 1320 ' })) "$($caso[0]) a $($t[0]): acaba a su tamaño"
+        Mira (-not ($v -match '^0 0 ')) "$($caso[0]) a $($t[0]): y en su sitio"
     }
 }
 '--- registro'; Get-Content "$suyo\registro.txt" -Encoding UTF8
+if ($script:fallos) { exit 1 }

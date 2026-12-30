@@ -9,8 +9,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        en: [windows-2025]
-        que: [cambio]
+        en: [windows-2025, windows-2022]
+        que: [cambio, juegos]
     runs-on: ${{ matrix.en }}
     timeout-minutes: 12
     steps:
