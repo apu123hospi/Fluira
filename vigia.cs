@@ -8,6 +8,10 @@ public class Vigia {
   [DllImport("dwmapi.dll")] static extern int DwmGetWindowAttribute(IntPtr h, int a, out int v, int s); [DllImport("user32.dll")] public static extern bool SetProcessDPIAware();
   [DllImport("user32.dll")] public static extern bool SetCursorPos(int x, int y); [DllImport("user32.dll")] static extern void mouse_event(int f, int x, int y, int d, IntPtr e);
   public static void Click(int x, int y) { SetCursorPos(x, y); Thread.Sleep(250); mouse_event(2, 0, 0, 0, IntPtr.Zero); Thread.Sleep(60); mouse_event(4, 0, 0, 0, IntPtr.Zero); Thread.Sleep(500); }
+  [DllImport("user32.dll")] static extern void keybd_event(byte k, byte s, int f, IntPtr e);
+  public static void Win() { keybd_event(0x5B, 0, 1, IntPtr.Zero); Thread.Sleep(80); keybd_event(0x5B, 0, 3, IntPtr.Zero); }
+  [DllImport("kernel32.dll")] static extern bool SetProcessInformation(IntPtr p, int what, ref int v, int size);
+  public static void Memory(int v) { SetProcessInformation(Process.GetCurrentProcess().Handle, 0, ref v, 4); }
   static string Name(IntPtr h) { int pid; GetWindowThreadProcessId(h, out pid); string p = "?"; try { p = Process.GetProcessById(pid).ProcessName; } catch {} var c = new StringBuilder(80); GetClassNameW(h, c, 80); var t = new StringBuilder(40); GetWindowTextW(h, t, 40); return p + "/" + c + "/" + t; }
   static volatile bool on; static Thread thread;
   public static void Start(string file) { on = true; thread = new Thread(() => Watch(file)); thread.IsBackground = true; thread.Start(); }

@@ -20,12 +20,20 @@ New-Item -ItemType Directory -Force $suyo | Out-Null
 '{"seen":true,"welcomed":true,"meters":{"on":true},"aim":{"on":true}}' | Set-Content "$suyo\ajustes.json"
 @{ items = @(@{ id = 1; name = 'Falso'; target = "$casa\Juego.exe"; arguments = 'borde 1280 720 8'; processes = 'Juego'; played = 5; resizes = $true; mode = @{ width = 1600; height = 900; hertz = 0 } }); next = 2 } | ConvertTo-Json -Depth 5 | Set-Content "$suyo\lanzador.json"
 Start-Process $Fluira; Start-Sleep 14; Foto '0-abierta'
-foreach ($caso in @(@('borde', 0, 0), @('borde', 1280, 720), @('exclusivo', 1280, 720), @('exclusivo', 1920, 1080))) {
-    $nombre = $caso -join '-'
+# ¿Heredan los programas la prioridad de memoria de quien los abre?
+foreach ($p in 5, 2) { [Vigia]::Memory($p); Remove-Item "$casa\juego.txt" -ErrorAction SilentlyContinue; Start-Process "$casa\Juego.exe" 'borde 0 0 1' -Wait; "abierto con memoria ${p}: $((Get-Content "$casa\juego.txt" -Encoding UTF8)[0])" }
+foreach ($caso in @(@('borde', 0, 0), @('borde', 1280, 720), @('exclusivo', 1280, 720), @('borde', 0, 0, 'tecla'), @('exclusivo', 1280, 720, 'tecla'))) {
+    $nombre = $caso -join '-'; $tecla = $caso.Count -gt 3; $caso = $caso[0..2]
     [Vigia]::Start("$salida\$nombre.txt")
     Remove-Item "$casa\juego.txt" -ErrorAction SilentlyContinue
-    $j = Start-Process "$casa\Juego.exe" "$($caso -join ' ') 8" -WorkingDirectory $casa -PassThru
-    Start-Sleep 5; Foto "$nombre-jugando"; $j.WaitForExit(20000) | Out-Null; Start-Sleep 3; Foto "$nombre-despues"
+    $j = Start-Process "$casa\Juego.exe" "$($caso -join ' ') $(if ($tecla) { 14 } else { 8 })" -WorkingDirectory $casa -PassThru
+    Start-Sleep 5
+    if ($tecla) {
+        Start-Sleep 5; "$(Get-Date -Format HH:mm:ss.fff) tecla de Windows"; [Vigia]::Win(); Start-Sleep 2; Foto "$nombre-barra"
+        "$(Get-Date -Format HH:mm:ss.fff) otra vez"; [Vigia]::Win(); Start-Sleep 2; Foto "$nombre-inicio"
+        "$(Get-Date -Format HH:mm:ss.fff) pulsa en el juego"; [Vigia]::Click(200, 300); Start-Sleep 1
+    }
+    Foto "$nombre-jugando"; $j.WaitForExit(20000) | Out-Null; Start-Sleep 3; Foto "$nombre-despues"
     [Vigia]::Stop()
     "`n===== $nombre"; Get-Content "$casa\juego.txt" -Encoding UTF8; '--- lo que se ve'; Get-Content "$salida\$nombre.txt" -Encoding UTF8
 }
