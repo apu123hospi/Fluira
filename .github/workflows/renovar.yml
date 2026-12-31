@@ -1,0 +1,25 @@
+name: Actualizar desde el botón
+on:
+  push:
+    branches: [prueba-windows]
+permissions:
+  contents: read
+jobs:
+  renovar:
+    strategy:
+      fail-fast: false
+      matrix:
+        en: [windows-2025, windows-2022]
+    runs-on: ${{ matrix.en }}
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - shell: powershell
+        run: |
+          Set-MpPreference -DisableRealtimeMonitoring $true
+          ./renovar.ps1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: renovar-${{ matrix.en }}
+          path: salida
