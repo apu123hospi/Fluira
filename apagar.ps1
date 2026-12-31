@@ -17,7 +17,7 @@ $clave = 'HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\WindowsUpdate\Auto Upd
 New-Item $clave -Force | Out-Null
 '{"seen":true,"welcomed":true,"live":false,"tongue":"Spanish","mode":{"on":true}}' | Set-Content "$suyo\ajustes.json"
 Start-Process $Fluira; Start-Sleep 14
-[Vigia]::Win(); Start-Sleep 3; Foto 'inicio'
+[Vigia]::Win(); foreach ($n in 1..3) { Start-Sleep 1; Foto "abre-$n" }; Start-Sleep 5; Foto 'inicio'
 # El punto naranja dice dónde está el botón.
 $f = New-Object System.Drawing.Bitmap "$PWD\salida\inicio.png"; $x = @(); $y = @()
 for ($j = 300; $j -lt $f.Height; $j++) { for ($i = 0; $i -lt $f.Width; $i++) { $p = $f.GetPixel($i, $j); if ([Math]::Abs($p.R - 240) -lt 4 -and [Math]::Abs($p.G - 160) -lt 4 -and [Math]::Abs($p.B - 48) -lt 4) { $x += $i; $y += $j } } }
