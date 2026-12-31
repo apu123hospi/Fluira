@@ -1,5 +1,5 @@
 ﻿# Actualiza Fluira desde su botón en un Windows de verdad, con un servidor de este mismo equipo que hace de GitHub.
-# `Vieja.exe` es una compilada con --features wine, que es la única que acepta otro servidor; `Fluira.exe`, la que se reparte.
+# `Vieja.exe` es una compilada con --features local, que es la que acepta otro servidor; `Fluira.exe`, la que se reparte.
 param([string] $Vieja = './Vieja.exe', [string] $Nueva = './Fluira.exe')
 $ErrorActionPreference = 'Stop'
 $script:fallos = 0

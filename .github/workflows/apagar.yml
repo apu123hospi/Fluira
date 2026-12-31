@@ -1,0 +1,28 @@
+name: El menú de apagar
+on:
+  push:
+    branches: [prueba-windows]
+permissions:
+  contents: read
+jobs:
+  mira:
+    strategy:
+      fail-fast: false
+      matrix:
+        en: [windows-2025, windows-2022]
+        reinicia: ['', '1']
+    runs-on: ${{ matrix.en }}
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - shell: powershell
+        env:
+          REINICIA: ${{ matrix.reinicia }}
+        run: |
+          Set-MpPreference -DisableRealtimeMonitoring $true
+          ./apagar.ps1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: apagar-${{ matrix.en }}${{ matrix.reinicia }}
+          path: salida
