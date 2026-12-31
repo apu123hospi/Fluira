@@ -25,7 +25,9 @@ $f.Dispose()
 if ($x.Count -lt 20) { "FALLO: no se ve el punto ($($x.Count))"; Get-Content "$suyo\registro.txt" -Encoding UTF8; exit 1 }
 $px = ($x | Measure-Object -Average).Average; $py = ($y | Measure-Object -Average).Average
 "OK: el punto está en $px, $py"
-[Vigia]::Click([int]($px - 14), [int]($py + 14)); Start-Sleep 2; Foto 'menu'
+[Vigia]::Start("$PWD\salida\delante.txt"); Start-Sleep 1
+[Vigia]::Click([int]($px - 14), [int]($py + 14)); Start-Sleep 2; Foto 'menu'; [Vigia]::Stop()
+'--- delante'; Get-Content salida/delante.txt -Encoding UTF8
 'listo' | Set-Content salida/listo.txt
 if ($env:REINICIA) {
     'pulsa «Actualizar y reiniciar»'; [Vigia]::Click([int]($px - 114), [int]($py - 115))
