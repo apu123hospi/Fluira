@@ -9,15 +9,15 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        en: [windows-2025]
-        reinicia: ['', ' ', '  ', '   ']
+        en: [windows-2025, windows-2022]
+        reinicia: ['', ' ', '1']
     runs-on: ${{ matrix.en }}
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
       - shell: powershell
         env:
-          REINICIA: ''
+          REINICIA: ${{ matrix.reinicia == '1' && '1' || '' }}
         run: |
           Set-MpPreference -DisableRealtimeMonitoring $true
           ./apagar.ps1

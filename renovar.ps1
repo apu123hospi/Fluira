@@ -59,7 +59,7 @@ function Busca {
     Boton; Start-Sleep 3
 }
 
-Abre 'mala'; Busca; Foto 'mala-1'; Boton; Start-Sleep 8; Foto 'mala-2'
+Abre 'mala'; Busca; Foto 'mala-1'; Boton; Start-Sleep 25; Foto 'mala-2'
 Mira (-not (Es-Nueva) -and (Limpio)) 'si la huella no es la del aviso no se pone, y no deja nada'
 Mira ([bool](Get-Process Fluira -ErrorAction SilentlyContinue)) 'y la de antes sigue abierta'
 
@@ -74,7 +74,7 @@ Mira (Espera 60 { Es-Nueva }) 'con el botón se pone la nueva'
 Start-Sleep 12; Foto 'buena-3'
 $p = @(Get-Process Fluira -ErrorAction SilentlyContinue)
 Mira ($p.Count -gt 0 -and $p[0].Path -eq "$sitio\Fluira.exe") "y se vuelve a abrir sola ($($p.Count) procesos)"
-Mira ((Get-Content "$suyo\ajustes.json" -Raw) -match '"pets":\{[^}]*"on":true') 'con los ajustes que había'
+Mira ((Get-Content "$suyo\ajustes.json" -Raw) -match '"pets":\s*\{[^}]*"on":\s*true') 'con los ajustes que había'
 
 # La mínima se aprende al preguntar. La próxima vez que se abra, no deja seguir.
 Abre 'obliga'; Busca; Start-Sleep 2; Cierra
