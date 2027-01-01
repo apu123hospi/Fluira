@@ -1,0 +1,22 @@
+# El mismo programa, hecho con MinGW y con las herramientas de Microsoft, por el Defender de varios Windows limpios.
+name: Diagnóstico del Defender
+on:
+  push:
+    branches: [prueba-windows]
+permissions:
+  contents: read
+jobs:
+  diag:
+    strategy:
+      fail-fast: false
+      matrix:
+        que: [{ exe: Fluira-ms.exe, nombre: ms }, { exe: Fluira-gnu.exe, nombre: gnu }]
+        en: [{ os: windows-2025, modo: normal }, { os: windows-2025, modo: casa }, { os: windows-2022, modo: normal }]
+        vez: [1, 2, 3, 4]
+    name: ${{ matrix.que.nombre }} ${{ matrix.en.os }} ${{ matrix.en.modo }} ${{ matrix.vez }}
+    runs-on: ${{ matrix.en.os }}
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - shell: pwsh
+        run: ./diag.ps1 ${{ matrix.que.exe }} ${{ matrix.en.modo }}
