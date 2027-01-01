@@ -10,7 +10,7 @@ try { Set-DisplayResolution -Width 1920 -Height 1080 -Force | Out-Null } catch {
 Set-Content "$casa\epic.cmd" "@start `"`" `"$casa\Juego.exe`" borde 0 0 8"
 $k = 'HKCU:\Software\Classes\com.epicgames.launcher'
 New-Item "$k\shell\open\command" -Force | Out-Null; Set-ItemProperty $k '(default)' 'URL:Epic'; Set-ItemProperty $k 'URL Protocol' ''
-Set-ItemProperty "$k\shell\open\command" '(default)' "cmd.exe /c `"$casa\epic.cmd`" `"%1`""
+Set-ItemProperty "$k\shell\open\command" '(default)' "`"$casa\Juego.exe`" borde 0 0 8 `"%1`""
 function Foto($n) { $z = [System.Windows.Forms.Screen]::PrimaryScreen.Bounds; $f = New-Object System.Drawing.Bitmap $z.Width, $z.Height; $g = [System.Drawing.Graphics]::FromImage($f); try { $g.CopyFromScreen($z.Location, [System.Drawing.Point]::Empty, $z.Size); $f.Save("$salida\$n.png") } catch { "sin foto $n" }; $g.Dispose(); $f.Dispose() }
 $shell = New-Object -ComObject Shell.Application
 function Carpetas { (@($shell.Windows() | ForEach-Object { try { "$($_.LocationName)[$($_.HWND) $(if ([Vigia]::Small([IntPtr]$_.HWND)) { 'minimizada' } else { 'a la vista' })]" } catch {} }) -join ', ') }
@@ -28,7 +28,7 @@ foreach ($c in 'sin', 'resolucion', 'carpeta') {
     [Vigia]::Click($v[0] + 120, $v[1] + [int]$env:JUEGOS); Start-Sleep 2; Foto "$c-1"
     "antes: $(Carpetas)"
     [Vigia]::Click($v[0] + [int]$env:JX, $v[1] + [int]$env:JY)
-    foreach ($mas in 30, 60, 90) { Start-Sleep 2; if (@(Get-Process Juego -ErrorAction SilentlyContinue).Count) { break }; [Vigia]::Click($v[0] + [int]$env:JX, $v[1] + [int]$env:JY + $mas) }
+    foreach ($mas in @()) { Start-Sleep 2; if (@(Get-Process Juego -ErrorAction SilentlyContinue).Count) { break }; [Vigia]::Click($v[0] + [int]$env:JX, $v[1] + [int]$env:JY + $mas) }
     foreach ($i in 1..7) { Start-Sleep 2; "$($i*2) s: $(Carpetas) | juego $(@(Get-Process Juego -ErrorAction SilentlyContinue).Count)"; if ($i -in 1, 3) { Foto "$c-$($i+1)" } }
 }
 '--- registro'; Get-Content "$suyo\registro.txt" -Encoding UTF8 | Select-Object -Last 25
