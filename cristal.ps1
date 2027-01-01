@@ -7,7 +7,6 @@ Add-Type -TypeDefinition (Get-Content vigia.cs -Raw)
 [Vigia]::SetProcessDPIAware() | Out-Null
 $salida = "$PWD\salida"; $suyo = "$env:LOCALAPPDATA\Fluira 5"
 New-Item -ItemType Directory -Force $salida, $suyo | Out-Null
-Add-Type -TypeDefinition (Get-Content fondo.cs -Raw) -ReferencedAssemblies System.Windows.Forms, System.Drawing -OutputAssembly "$PWD\Fondo.exe" -OutputType WindowsApplication -IgnoreWarnings
 try { Set-DisplayResolution -Width 1920 -Height 1080 -Force | Out-Null } catch {}
 Start-Sleep 2
 $script:fallos = 0
@@ -28,7 +27,7 @@ function Abre($ajustes) {
 }
 function Gasta($texto) { $p = Get-Process -Id $script:yo; $antes = $p.TotalProcessorTime; Start-Sleep 5; $p = Get-Process -Id $script:yo; "$texto gasta $([int](($p.TotalProcessorTime - $antes).TotalMilliseconds / 50)) % de un núcleo, dibujando sin tarjeta gráfica; $([int]($p.WorkingSet64 / 1MB)) MB" }
 
-Start-Process ./Fondo.exe; Start-Sleep 4; Foto 'fondo'
+$fondo = Start-Process powershell -PassThru -WindowStyle Hidden '-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', "$PWD\fondo.ps1"; Start-Sleep 12; Foto 'fondo'
 $c = Medio @(300, 300, 900, 600); Mira ($c[2] -gt 100 -and $c[0] -gt $c[1]) "el fondo de mentira se ve: $c"
 Abre '{"seen":true,"welcomed":true,"live":false,"tongue":"Spanish","comets":"None"}'
 Foto 'foto'; $c = Medio $v; "color: $c"
@@ -38,24 +37,25 @@ Mira ($c[0] -gt $c[1] + 12) 'con «Translúcido» se ve el fondo del otro progra
 $env:FLUIRA_FOTO = '1'
 foreach ($m in 'Humo', 'Real') {
     Abre ('{"seen":true,"welcomed":true,"live":true,"direct":false,"tongue":"Spanish","comets":"None","paint":{"material":"' + $m + '"},"toasts":{"on":true,"isle":false,"seconds":6}}')
-    [System.Windows.Forms.SendKeys]::SendWait('{CAPSLOCK}'); Start-Sleep 2; Foto "aviso-$m"; [System.Windows.Forms.SendKeys]::SendWait('{CAPSLOCK}')
+    [System.Windows.Forms.SendKeys]::SendWait('{CAPSLOCK}'); Start-Sleep 4; Foto "aviso-$m"; [System.Windows.Forms.SendKeys]::SendWait('{CAPSLOCK}')
 }
 
 # Detrás, una ventana verde: solo se puede ver mirando la pantalla de verdad.
-$verde = Start-Process powershell -PassThru '-NoProfile', '-Command', 'Add-Type -AssemblyName System.Windows.Forms; $f = New-Object System.Windows.Forms.Form; $f.BackColor = "Lime"; $f.StartPosition = "Manual"; $f.Bounds = New-Object System.Drawing.Rectangle 100, 60, 1700, 880; $f.ShowInTaskbar = $false; $f.Add_Shown({ $f.SendToBack() }); [System.Windows.Forms.Application]::Run($f)'
-Start-Sleep 4
-$env:FLUIRA_FOTO = '1'
+$verde = Start-Process powershell -PassThru -WindowStyle Hidden '-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', "$PWD\verde.ps1"
+Start-Sleep 6
 Abre '{"seen":true,"welcomed":true,"live":true,"tongue":"Spanish","comets":"None","sheet":"Real"}'
 Foto 'real'; $c = Medio $v; "color: $c"
 Mira ($c[1] -gt $c[0] + 20 -and $c[1] -gt $c[2] + 20) 'con «Cristal real» se ve la ventana que hay detrás'
 Stop-Process $verde -Force; Remove-Item Env:FLUIRA_FOTO
+Abre '{"seen":true,"welcomed":true,"live":true,"tongue":"Spanish","comets":"None"}'
+Gasta 'con «Translúcido» y un fondo que se mueve'
 Abre '{"seen":true,"welcomed":true,"live":true,"tongue":"Spanish","comets":"None","sheet":"Real"}'
 Gasta 'con «Cristal real» y un fondo que se mueve'
-Get-Process Fondo | Stop-Process -Force; Start-Sleep 3
+Stop-Process $fondo -Force; Start-Sleep 3
 Gasta 'con «Cristal real» y el fondo quieto'
 Mira (Get-Process -Id $script:yo -ErrorAction SilentlyContinue) 'sigue abierta'
 
-Abre '{"seen":true,"welcomed":true,"live":false,"tongue":"Spanish","snow":{"on":true}}'
+Abre '{"seen":true,"welcomed":true,"live":false,"tongue":"Spanish","snow":{"on":true,"through":true}}'
 Foto 'nieve-12'; Start-Sleep 30; Foto 'nieve-42'
 '--- registro'; Get-Content "$suyo\registro.txt" -Encoding UTF8 | Select-Object -Last 60
 Get-Process Fluira | Stop-Process -Force

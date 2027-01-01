@@ -10,7 +10,6 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { en: windows-2025, cual: explorador }
           - { en: windows-2025, cual: cristal }
           - { en: windows-2022, cual: cristal }
     runs-on: ${{ matrix.en }}

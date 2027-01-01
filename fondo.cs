@@ -5,7 +5,7 @@ using System.Drawing.Drawing2D;
 using System.Runtime.InteropServices;
 using System.Windows.Forms;
 
-class Fondo : Form {
+public class Fondo : Form {
     [DllImport("user32.dll", CharSet = CharSet.Unicode)] static extern IntPtr FindWindow(string c, string n);
     [DllImport("user32.dll", CharSet = CharSet.Unicode)] static extern IntPtr FindWindowEx(IntPtr p, IntPtr a, string c, string n);
     [DllImport("user32.dll")] static extern IntPtr SendMessageTimeout(IntPtr h, uint m, IntPtr w, IntPtr l, uint f, uint t, out IntPtr r);
@@ -48,5 +48,5 @@ class Fondo : Form {
         SetWindowPos(Handle, icons, 0, 0, z.Width, z.Height, 0x50);
     }
 
-    [STAThread] static void Main(string[] a) { SetProcessDPIAware(); Application.Run(new Fondo(a.Length == 0)); }
+    public static void Pinta() { SetProcessDPIAware(); Application.Run(new Fondo(true)); }
 }
