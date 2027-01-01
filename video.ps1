@@ -24,7 +24,10 @@ $todos = @{ all = @(
     @{ id = 5; kind = 'Film'; size = 'Small'; at = @(900, 100) }, @{ id = 6; kind = 'Film'; size = 'Small'; at = @(900, 300); bare = $true; still = $true; photo = "$PWD\prueba.gif" }); last = 6; shown = $true }
 [IO.File]::WriteAllText("$suyo\widgets.json", ($todos | ConvertTo-Json -Depth 5))
 (New-Object -ComObject Shell.Application).MinimizeAll()
+$fallos = { '--- registro'; Get-Content "$suyo\registro.txt" -Encoding UTF8 -ErrorAction SilentlyContinue; Get-Process *Vieja*, *Fluira* -ErrorAction SilentlyContinue | Format-Table Id, StartTime, CPU; Get-WinEvent -FilterHashtable @{ LogName = 'Application'; Level = 2; StartTime = (Get-Date).AddMinutes(-3) } -ErrorAction SilentlyContinue | Select-Object -First 4 | ForEach-Object { $_.Message } }
 $p = Start-Process $Fluira -PassThru; Start-Sleep 20
+if (-not (Get-Process -Id $p.Id -ErrorAction SilentlyContinue)) { 'FALLO: se ha cerrado'; (Foto 'cerrada').Dispose(); & $fallos; exit 1 }
+[System.Windows.Forms.Cursor]::Position = '1610,148'; Start-Sleep 2; [Vigia]::Click(1610, 148); Start-Sleep 4
 (Foto 'antes').Dispose()
 $m = Mueve; Dice ($m[0] -gt 50) "el vídeo se mueve ($($m[0]))"; Dice ($m[1] -gt 5) "el GIF se mueve ($($m[1]))"
 $c = (Get-Process -Id $p.Id).CPU; Start-Sleep 10; $p.Refresh(); "procesador: {0:n1} % de un núcleo, {1:n0} MB" -f (((Get-Process -Id $p.Id).CPU - $c) * 10), ($p.WorkingSet64 / 1MB)
@@ -37,5 +40,5 @@ $c = (Get-Process -Id $p.Id).CPU; Start-Sleep 10; "tapados: {0:n1} % de un núcl
 $v.Close(); [System.Windows.Forms.Application]::DoEvents(); Start-Sleep 5; $m = Mueve; Dice ($m[0] -gt 50) "al quitarla, sigue ($($m[0]))"
 (Foto 'despues').Dispose()
 Dice (-not (Get-Process -Id $p.Id).HasExited) 'sigue abierta'
-'--- registro'; Get-Content "$suyo\registro.txt" -Encoding UTF8 -ErrorAction SilentlyContinue
+& $fallos
 exit $mal
