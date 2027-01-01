@@ -28,7 +28,7 @@ Fluira 5 está escrita otra vez desde cero, en Rust. La dibuja entera tu tarjeta
 - **Un buscador** de todo lo que se puede cambiar.
 - **Fluira en pequeño,** desde la barra: el volumen, la música, la red, tus juegos y lo que hay abierto, sin abrir la ventana.
 - **Una bienvenida** la primera vez, para elegir el idioma y lo básico antes de empezar.
-- **Se actualiza desde ahí.** Te avisa cuando sale otra versión y la pone con un botón. Nunca sola: tú decides cuándo.
+- **Se actualiza sola.** Cuando sale otra versión la pone mientras no usas el ordenador. O solo te avisa, o no dice nada: tú eliges.
 
 ![La bienvenida: el idioma y lo básico](imagenes/bienvenida.jpg)
 
@@ -106,7 +106,7 @@ Fluira 5 está escrita otra vez desde cero, en Rust. La dibuja entera tu tarjeta
 
 - **Lanzador.** Encuentra tus juegos de Steam, Epic y Riot. Cada uno puede llevar su resolución, sus colores y su mira: se ponen al abrirlo y se quitan al cerrarlo.
 - **Medidores.** FPS, temperaturas y consumo encima del juego, sin tapar los clics.
-- **Resoluciones a mano,** la que quieras. Crear una que tu pantalla no trae necesita una tarjeta NVIDIA o AMD.
+- **Resoluciones a mano,** la que quieras, para el escritorio o solo para un juego. Crear una que tu pantalla no trae necesita una tarjeta NVIDIA o AMD.
 - **Mira,** en el centro de la pantalla. **Tu mando,** dibujado mientras juegas, también para OBS.
 - **No se mete en ningún juego:** son ventanas de Fluira, por encima.
 - **La tecla de Windows, dentro del juego,** saca la barra. También puede abrir el Inicio de Fluira o el de Windows.
@@ -147,7 +147,14 @@ Las fotos son de la aplicación, con datos de ejemplo.
 
 ## Novedades
 
-### 5.2.2, la última
+### 5.2.3, la última
+
+- Fluira se actualiza sola: cuando sale otra versión la descarga, comprueba que funciona y la pone mientras no usas el ordenador. Si prefieres que solo te avise, lo cambias en Ajustes → Actualizaciones.
+- Las resoluciones que escribes a mano ya se pueden elegir: salen en «Las tuyas», en Pantalla y en cada juego. Y desde la misma página se la pones a un juego con un toque.
+- Si al abrir un juego desde Fluira otro programa saca una carpeta, como Documentos, se minimiza sola.
+- Compilada con las herramientas de Microsoft, para que el Defender no la confunda con un virus.
+
+### 5.2.2
 
 - Fluira se actualiza desde su ventana: en Ajustes → Actualizaciones, un botón descarga la versión nueva, comprueba que funciona y la abre. Ya no hay que ir a GitHub.
 - Al abrir un juego, la barra ya no se le pone encima cuando cambia la resolución ni parpadea cuando saca una ventanita o pierde el foco un instante.
@@ -494,16 +501,16 @@ Ejecutar de todas formas**.
 
 ### Si Microsoft Defender dice que es un troyano
 
-Con la 5.2.2, Defender puede decir `Trojan:Win32/Bearfoos.A!ml` o `Bearfoos.B!ml` la primera vez que la abres, y quitar el archivo. Lo sabemos y todavía no hemos podido evitarlo.
+Hasta la 5.2.2 podía decir `Trojan:Win32/Bearfoos.A!ml` o `Bearfoos.B!ml` y quitar el archivo. Era un juicio automático de la nube de Microsoft sobre un programa nuevo y sin firma, no
+algo que hubiera encontrado dentro.
 
-- Es un juicio automático de la nube de Microsoft sobre programas nuevos y sin firma, no algo que haya encontrado dentro. En nuestras pruebas le pone el mismo nombre a un programa vacío del
-  mismo tamaño.
-- Con el mismo archivo, el día que la publicamos salió en 7 de 12 Windows de prueba: 6 de los 9 más nuevos y 1 de los 3 anteriores. Donde sale, se queda así unas semanas en ese equipo.
-- Antes de abrirla, [comprueba tu descarga](#comprueba-tu-descarga): si la huella coincide, es el archivo que hemos publicado.
-- Si prefieres no tocar tu antivirus, espera a una versión en la que ya no salga. Si quieres usarla ya, abre **Seguridad de Windows → Protección antivirus y contra amenazas → Historial de
-  protección**, entra en el aviso y, en **Acciones**, elige **Restaurar** o **Permitir en el dispositivo**.
+- Desde la 5.2.3 compilamos Fluira con las herramientas de Microsoft. Antes de publicarla la hemos pasado por el Defender de 30 Windows limpios y no ha saltado en ninguno. El mismo código, compilado como
+  antes, salía en la mitad.
+- Sigue sin llevar firma, así que no podemos asegurar que no salte nunca. Si te pasa, [comprueba tu descarga](#comprueba-tu-descarga): si la huella coincide, es el archivo que hemos publicado.
+- Para usarla igualmente, abre **Seguridad de Windows → Protección antivirus y contra amenazas → Historial de protección**, entra en el aviso y, en **Acciones**, elige **Restaurar** o
+  **Permitir en el dispositivo**.
 
-Si te da otro nombre, o te avisa otro antivirus, no la abras y cuéntalo en [Issues](https://github.com/apu123hospi/Fluira/issues).
+Si te da otro nombre, o te avisa otro antivirus, no la abras. En cualquier caso, cuéntalo en [Issues](https://github.com/apu123hospi/Fluira/issues).
 
 ### Comprueba tu descarga
 
@@ -536,7 +543,7 @@ El resultado tiene que ser igual que el `sha256` de [version.json](version.json)
 
 | Cuándo | Con quién | Qué manda |
 |---|---|---|
-| Al buscar actualizaciones, y al descargarlas si pulsas el botón | GitHub, este repositorio | Nada tuyo |
+| Al buscar actualizaciones, y al descargarlas | GitHub, este repositorio | Nada tuyo |
 | Si hablas con una IA | La que elijas, o ninguna si está en tu ordenador | Lo que le escribes y tu clave |
 | Si pones el tiempo | El [Instituto Meteorológico de Noruega](https://docs.api.met.no/doc/TermsOfService) | Las coordenadas redondeadas de la ciudad que elijas |
 | Si enciendes la letra | [LRCLIB](https://lrclib.net) | El título, el artista, el álbum y la duración de la canción |

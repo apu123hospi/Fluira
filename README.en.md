@@ -28,7 +28,7 @@ Fluira 5 has been written again from scratch, in Rust. Your graphics card draws 
 - **A search box** for everything that can be changed.
 - **A small Fluira,** from the bar: volume, music, network, your games and what is open, without opening the window.
 - **A welcome** the first time, to pick the language and the basics before you start.
-- **It updates from there.** It tells you when a new version is out and installs it with one button. Never by itself: you decide when.
+- **It updates itself.** When a new version is out, it installs it while you're not using the computer. Or it just tells you, or says nothing: you choose.
 
 ![The welcome: the language and the basics](imagenes/bienvenida.en.jpg)
 
@@ -106,7 +106,7 @@ Fluira 5 has been written again from scratch, in Rust. Your graphics card draws 
 
 - **Launcher.** It finds your Steam, Epic and Riot games. Each one can have its resolution, colours and crosshair: they are set when it opens and removed when it closes.
 - **Meters.** FPS, temperatures and power on top of the game, without blocking clicks.
-- **Custom resolutions,** any you want. Creating one your screen doesn't have needs an NVIDIA or AMD card.
+- **Custom resolutions,** any you want, for the desktop or just for one game. Creating one your screen doesn't have needs an NVIDIA or AMD card.
 - **A crosshair** in the middle of the screen. **Your controller,** drawn while you play, for OBS too.
 - **It never gets inside a game:** these are Fluira's own windows, on top.
 - **The Windows key, inside the game,** brings up the bar. It can also open Fluira Start or Windows Start.
@@ -147,7 +147,14 @@ The pictures are from the app, with sample data.
 
 ## What's new
 
-### 5.2.2, the latest
+### 5.2.3, the latest
+
+- Fluira updates itself: when a new version is out it downloads it, checks that it works and installs it while you're not using the computer. If you'd rather just be told, change it in Settings → Updates.
+- The resolutions you type by hand can now be chosen: they show up under "Yours", in Display and in each game. And from that same page you can give one to a game with one tap.
+- If another program brings up a folder, like Documents, when you open a game from Fluira, it's minimized by itself.
+- Built with Microsoft's own tools, so that Defender doesn't mistake it for a virus.
+
+### 5.2.2
 
 - Fluira updates from its own window: in Settings → Updates, a button downloads the new version, checks that it works and opens it. No need to go to GitHub anymore.
 - When a game opens, the bar no longer covers it when it changes the resolution, nor flickers when it shows a small window or loses focus for a moment.
@@ -469,15 +476,15 @@ Because few people have downloaded it yet and it doesn't carry a paid certificat
 
 ### If Microsoft Defender says it is a trojan
 
-With 5.2.2, Defender may say `Trojan:Win32/Bearfoos.A!ml` or `Bearfoos.B!ml` the first time you open it, and remove the file. We know, and we haven't been able to avoid it yet.
+Up to 5.2.2 it could say `Trojan:Win32/Bearfoos.A!ml` or `Bearfoos.B!ml` and remove the file. It was an automatic verdict from Microsoft's cloud on a new, unsigned program, not something
+it had found inside.
 
-- It is an automatic verdict from Microsoft's cloud on new, unsigned programs, not something it found inside. In our tests it gives the same name to an empty program of the same size.
-- With the same file, on the day we published it, it showed up on 7 of 12 test Windows: 6 of the 9 newest and 1 of the 3 earlier ones. Where it shows up, it stays that way for a few weeks on that computer.
-- Before you open it, [check your download](#check-your-download): if the hash matches, it is the file we published.
-- If you'd rather not touch your antivirus, wait for a version where it no longer shows up. If you want to use it now, open **Windows Security → Virus & threat protection → Protection
-  history**, open the alert and, under **Actions**, choose **Restore** or **Allow on device**.
+- Since 5.2.3 we build Fluira with Microsoft's own tools. Before publishing it we ran it through Defender on 30 clean Windows and none of them flagged it. The same code, built the old way, showed up on half of
+  them.
+- It is still unsigned, so we can't promise it will never show up. If it does, [check your download](#check-your-download): if the hash matches, it is the file we published.
+- To use it anyway, open **Windows Security → Virus & threat protection → Protection history**, open the alert and, under **Actions**, choose **Restore** or **Allow on device**.
 
-If it gives you another name, or another antivirus warns you, don't open it and tell us in [Issues](https://github.com/apu123hospi/Fluira/issues).
+If it gives you another name, or another antivirus warns you, don't open it. Either way, tell us in [Issues](https://github.com/apu123hospi/Fluira/issues).
 
 ### Check your download
 
@@ -509,7 +516,7 @@ The result has to match the `sha256` in [version.json](version.json), ignoring u
 
 | When | Who | What it sends |
 |---|---|---|
-| When looking for updates, and when downloading them if you press the button | GitHub, this repository | Nothing of yours |
+| When looking for updates, and when downloading them | GitHub, this repository | Nothing of yours |
 | If you talk to an AI | The one you choose, or nobody if it is on your PC | What you write and your key |
 | If you add the weather | The [Norwegian Meteorological Institute](https://docs.api.met.no/doc/TermsOfService) | The rounded coordinates of the city you choose |
 | If you turn on lyrics | [LRCLIB](https://lrclib.net) | The song's title, artist, album and length |

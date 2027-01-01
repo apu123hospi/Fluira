@@ -1,36 +1,20 @@
 {
-  "version": "5.2.2",
-  "minimum": "5.2.2",
-  "file": "versiones/Fluira-5.2.2.exe",
-  "size": 25391104,
-  "sha256": "b200abf23f5425875596809ec4a8d249521311361201b7b762a53ca0c425e282",
+  "version": "5.2.3",
+  "minimum": "5.2.3",
+  "file": "versiones/Fluira-5.2.3.exe",
+  "size": 29885440,
+  "sha256": "aee7fda9b52b8b5ca6abdd0a8367f0829849c094d0a8922bc987e195333e0544",
   "date": "2027-01-01",
   "notes": [
-    "Fluira se actualiza desde su ventana: en Ajustes → Actualizaciones, un botón descarga la versión nueva, comprueba que funciona y la abre. Ya no hay que ir a GitHub.",
-    "Al abrir un juego, la barra ya no se le pone encima cuando cambia la resolución ni parpadea cuando saca una ventanita o pierde el foco un instante.",
-    "La tecla de Windows dentro de un juego saca la barra de Fluira. Eliges si sale sola, con el Inicio de Fluira, o si se abre el de Windows.",
-    "La resolución elegida para un juego se queda puesta mientras juegas, aunque su lanzador se cierre.",
-    "Si la tarjeta gráfica se reinicia o el juego la ocupa entera, Fluira espera y vuelve sola, sin mensajes por encima.",
-    "Los juegos abiertos desde Fluira ya no arrancan con menos prioridad de memoria, que podía darles tirones.",
-    "Al cerrar un juego que cambia la resolución, la barra y la ventana vuelven a su sitio y a su tamaño.",
-    "El botón de apagar del Inicio de Fluira abre el menú de siempre: suspender, apagar y reiniciar. Si Windows tiene una actualización esperando, lo avisa con un punto y ofrece también actualizar y apagar, o actualizar y reiniciar.",
-    "Un widget nuevo: pon un GIF o un vídeo tuyo en el escritorio. Se repite solo, sin sonido si no se lo das, y se para con un clic, cuando no se ve o mientras juegas.",
-    "El cristal de los widgets ya va a juego con lo que tienen detrás cuando el fondo se mueve, también con Wallpaper Engine, y cuando una sola imagen ocupa varias pantallas.",
-    "Estrellas fugaces en el fondo de la ventana de Fluira. En Ajustes eliges si hay algunas, muchas o ninguna.",
-    "La ventana de Fluira es más grande."
+    "Fluira se actualiza sola: cuando sale otra versión la descarga, comprueba que funciona y la pone mientras no usas el ordenador. Si prefieres que solo te avise, lo cambias en Ajustes → Actualizaciones.",
+    "Las resoluciones que escribes a mano ya se pueden elegir: salen en «Las tuyas», en Pantalla y en cada juego. Y desde la misma página se la pones a un juego con un toque.",
+    "Si al abrir un juego desde Fluira otro programa saca una carpeta, como Documentos, se minimiza sola.",
+    "Compilada con las herramientas de Microsoft, para que el Defender no la confunda con un virus."
   ],
   "notes_en": [
-    "Fluira updates from its own window: in Settings → Updates, a button downloads the new version, checks that it works and opens it. No need to go to GitHub anymore.",
-    "When a game opens, the bar no longer covers it when it changes the resolution, nor flickers when it shows a small window or loses focus for a moment.",
-    "The Windows key in a game brings up the Fluira bar. Choose whether it comes alone, with Fluira Start, or whether Windows Start opens.",
-    "The resolution chosen for a game stays while you play, even if its launcher closes.",
-    "If the graphics card restarts or the game takes it all, Fluira waits and comes back by itself, with no messages on top.",
-    "Games opened from Fluira no longer start with lower memory priority, which could make them stutter.",
-    "When you close a game that changes the resolution, the bar and the window go back to their place and size.",
-    "The power button in Fluira Start opens the usual menu: sleep, shut down and restart. If Windows has an update waiting, a dot tells you and it also offers update and shut down, or update and restart.",
-    "A new widget: put a GIF or a video of yours on the desktop. It loops by itself, silent unless you turn its sound on, and stops with a click, when it can't be seen or while you play.",
-    "The glass of the widgets now matches what is behind them when the background moves, with Wallpaper Engine too, and when a single picture spans several screens.",
-    "Shooting stars in the background of Fluira's window. In Settings you choose some, many or none.",
-    "The Fluira window is bigger."
+    "Fluira updates itself: when a new version is out it downloads it, checks that it works and installs it while you're not using the computer. If you'd rather just be told, change it in Settings → Updates.",
+    "The resolutions you type by hand can now be chosen: they show up under \"Yours\", in Display and in each game. And from that same page you can give one to a game with one tap.",
+    "If another program brings up a folder, like Documents, when you open a game from Fluira, it's minimized by itself.",
+    "Built with Microsoft's own tools, so that Defender doesn't mistake it for a virus."
   ]
 }

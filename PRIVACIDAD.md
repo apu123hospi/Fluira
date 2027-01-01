@@ -47,7 +47,7 @@ Cada cosa, solo si enciendes la función que la necesita:
 
 | Cuándo | Con quién | Qué manda |
 |---|---|---|
-| Al mirar si hay una versión nueva, y al descargarla si pulsas el botón. La de Microsoft Store no lo hace: la actualiza la tienda | GitHub | Nada tuyo |
+| Al mirar si hay una versión nueva, y al descargarla. La de Microsoft Store no lo hace: la actualiza la tienda | GitHub | Nada tuyo |
 | Si hablas con una IA | La que tú elijas (Anthropic, OpenAI, Google, Mistral, DeepSeek, xAI, Perplexity, OpenRouter o Groq). Con Ollama, LM Studio u otra que tengas en casa, nadie más | Lo que le escribes en esa conversación, y tu clave. Lo que hace con ello lo dicen sus normas |
 | Si pones el tiempo | El [Instituto Meteorológico de Noruega](https://docs.api.met.no/doc/TermsOfService) | Las coordenadas de la ciudad que elijas, redondeadas. El nombre que buscas no sale de tu equipo |
 | Si enciendes la letra | [LRCLIB](https://lrclib.net) | El título, el artista, el álbum y la duración de la canción |
@@ -129,7 +129,7 @@ Each one, only if you turn on the feature that needs it:
 
 | When | Who | What it sends |
 |---|---|---|
-| When checking for a new version, and when downloading it if you press the button. The Microsoft Store one doesn't: the Store updates it | GitHub | Nothing of yours |
+| When checking for a new version, and when downloading it. The Microsoft Store one doesn't: the Store updates it | GitHub | Nothing of yours |
 | If you talk to an AI | The one you choose (Anthropic, OpenAI, Google, Mistral, DeepSeek, xAI, Perplexity, OpenRouter or Groq). With Ollama, LM Studio or another one you have at home, nobody else | What you write in that conversation, and your key. Its own rules say what it does with that |
 | If you add the weather | The [Norwegian Meteorological Institute](https://docs.api.met.no/doc/TermsOfService) | The coordinates of the city you choose, rounded. The name you search for never leaves your PC |
 | If you turn on lyrics | [LRCLIB](https://lrclib.net) | The title, artist, album and length of the song |
