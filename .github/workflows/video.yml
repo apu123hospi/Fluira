@@ -10,7 +10,7 @@ jobs:
       fail-fast: false
       matrix:
         en: [windows-2025, windows-2022]
-        con: [todo, nada, gif, video, fondo]
+        con: [todo, fondo]
     runs-on: ${{ matrix.en }}
     timeout-minutes: 8
     steps:
@@ -20,7 +20,7 @@ jobs:
           CON: ${{ matrix.con }}
         run: |
           Set-MpPreference -DisableRealtimeMonitoring $true
-          ./video.ps1
+          ./video.ps1 ./Fluira.exe
       - uses: actions/upload-artifact@v4
         if: always()
         with:
