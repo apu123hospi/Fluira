@@ -1,5 +1,5 @@
 # ¿Se queda parado algún Windows al abrir el programa? La nueva contra la anterior.
-name: El Defender por partes
+name: El Defender entero, con control
 on:
   push:
     branches: [prueba-windows]
@@ -15,30 +15,12 @@ jobs:
         vez: [1, 2, 3, 4, 5]
     name: ${{ matrix.que.nombre }} ${{ matrix.modo }} ${{ matrix.vez }}
     runs-on: windows-2025
-    timeout-minutes: 10
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
-      - name: 1 al día
+      - name: Entera
         shell: pwsh
-        run: ./partes.ps1 ${{ matrix.que.exe }} ${{ matrix.modo }} -Parte 1
-      - name: 2 mirar
+        run: ./diag.ps1 ${{ matrix.que.exe }} ${{ matrix.modo }}
+      - name: Y otra vez
         shell: pwsh
-        run: ./partes.ps1 ${{ matrix.que.exe }} ${{ matrix.modo }} -Parte 2
-      - name: 3 comprobar
-        shell: pwsh
-        run: ./partes.ps1 ${{ matrix.que.exe }} ${{ matrix.modo }} -Parte 3
-      - name: 4 esperar
-        shell: pwsh
-        run: ./partes.ps1 ${{ matrix.que.exe }} ${{ matrix.modo }} -Parte 4
-      - name: 5 abierto
-        shell: pwsh
-        run: ./partes.ps1 ${{ matrix.que.exe }} ${{ matrix.modo }} -Parte 5
-      - name: 6 cerrar
-        shell: pwsh
-        run: ./partes.ps1 ${{ matrix.que.exe }} ${{ matrix.modo }} -Parte 6
-      - name: 7 contar
-        shell: pwsh
-        run: ./partes.ps1 ${{ matrix.que.exe }} ${{ matrix.modo }} -Parte 7
-      - name: 8 cuaderno
-        shell: pwsh
-        run: ./partes.ps1 ${{ matrix.que.exe }} ${{ matrix.modo }} -Parte 8
+        run: ./diag.ps1 ${{ matrix.que.exe }} ${{ matrix.modo }}
