@@ -7,7 +7,6 @@ Add-Type -TypeDefinition (Get-Content vigia.cs -Raw)
 [Vigia]::SetProcessDPIAware() | Out-Null
 $salida = "$PWD\salida"; $suyo = "$env:LOCALAPPDATA\Fluira 5"
 New-Item -ItemType Directory -Force $salida, $suyo | Out-Null
-Add-Type -TypeDefinition (Get-Content fondo.cs -Raw) -ReferencedAssemblies System.Windows.Forms, System.Drawing -OutputAssembly "$PWD\Fondo.exe" -OutputType WindowsApplication -IgnoreWarnings
 try { Set-DisplayResolution -Width 1920 -Height 1080 -Force | Out-Null } catch {}
 function Foto($n) { $z = [System.Windows.Forms.Screen]::PrimaryScreen.Bounds; $f = New-Object System.Drawing.Bitmap $z.Width, $z.Height; $g = [System.Drawing.Graphics]::FromImage($f); $g.CopyFromScreen($z.Location, [System.Drawing.Point]::Empty, $z.Size); $f.Save("$salida\$n.jpg", [System.Drawing.Imaging.ImageFormat]::Jpeg); $g.Dispose(); $f.Dispose() }
 $t = 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Themes\Personalize'
@@ -15,7 +14,7 @@ function Tono($claro) { Set-ItemProperty $t AppsUseLightTheme $claro; Set-ItemPr
 # El borde de color de Windows, que mucha gente lleva puesto.
 Set-ItemProperty 'HKCU:\Software\Microsoft\Windows\DWM' ColorPrevalence 1
 Tono 0
-Start-Process ./Fondo.exe quieto; Start-Sleep 3
+$pinta = Start-Process powershell -PassThru -WindowStyle Hidden '-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', "$PWD\fondo.ps1"; Start-Sleep 8
 function Abre($ajustes) {
     Get-Process Fluira -ErrorAction SilentlyContinue | Stop-Process -Force; Start-Sleep 1
     $ajustes | Set-Content "$suyo\ajustes.json"; Start-Process $Fluira
