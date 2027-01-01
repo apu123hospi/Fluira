@@ -28,6 +28,7 @@ foreach ($c in 'sin', 'resolucion', 'carpeta') {
     [Vigia]::Click($v[0] + 120, $v[1] + [int]$env:JUEGOS); Start-Sleep 2; Foto "$c-1"
     "antes: $(Carpetas)"
     [Vigia]::Click($v[0] + [int]$env:JX, $v[1] + [int]$env:JY)
+    foreach ($mas in 30, 60, 90) { Start-Sleep 2; if (@(Get-Process Juego -ErrorAction SilentlyContinue).Count) { break }; [Vigia]::Click($v[0] + [int]$env:JX, $v[1] + [int]$env:JY + $mas) }
     foreach ($i in 1..7) { Start-Sleep 2; "$($i*2) s: $(Carpetas) | juego $(@(Get-Process Juego -ErrorAction SilentlyContinue).Count)"; if ($i -in 1, 3) { Foto "$c-$($i+1)" } }
 }
 '--- registro'; Get-Content "$suyo\registro.txt" -Encoding UTF8 | Select-Object -Last 25

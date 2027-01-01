@@ -10,8 +10,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { cual: Nueva, juegos: 250, jx: 365, jy: 355 }
-          - { cual: Vieja51, juegos: 232, jx: 335, jy: 325 }
+          - { cual: Nueva, juegos: 272, jx: 385, jy: 370 }
+          - { cual: Vieja51, juegos: 272, jx: 385, jy: 370 }
     runs-on: windows-2025
     timeout-minutes: 10
     steps:
