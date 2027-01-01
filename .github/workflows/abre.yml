@@ -1,0 +1,46 @@
+# ¿Se queda parado algún Windows al abrir el programa? La nueva contra la anterior.
+name: Abrir muchas veces
+on:
+  push:
+    branches: [prueba-windows]
+permissions:
+  contents: read
+jobs:
+  abre:
+    strategy:
+      fail-fast: false
+      matrix:
+        que: [{ exe: Fluira.exe, nombre: nueva }, { exe: Vieja.exe, nombre: control }]
+        os: [windows-2025, windows-2022]
+        vez: [1, 2, 3, 4, 5]
+    name: ${{ matrix.que.nombre }} ${{ matrix.os }} ${{ matrix.vez }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Como en casa
+        shell: pwsh
+        run: |
+          Set-MpPreference -MAPSReporting 2 -SubmitSamplesConsent 1 -DisableBehaviorMonitoring $false -DisableIOAVProtection $false
+          Set-MpPreference -DisableRealtimeMonitoring $false
+      - name: Abre 1
+        shell: pwsh
+        run: ./abre.ps1 ${{ matrix.que.exe }}
+      - name: Abre 2
+        shell: pwsh
+        run: ./abre.ps1 ${{ matrix.que.exe }}
+      - name: Abre 3
+        shell: pwsh
+        run: ./abre.ps1 ${{ matrix.que.exe }}
+      - name: Abre 4
+        shell: pwsh
+        run: ./abre.ps1 ${{ matrix.que.exe }}
+      - name: Abre 5
+        shell: pwsh
+        run: ./abre.ps1 ${{ matrix.que.exe }}
+      - name: Abre 6
+        shell: pwsh
+        run: ./abre.ps1 ${{ matrix.que.exe }}
+      - name: Abre 7
+        shell: pwsh
+        run: ./abre.ps1 ${{ matrix.que.exe }}
