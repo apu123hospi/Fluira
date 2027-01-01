@@ -1,4 +1,4 @@
-name: Carpetas al abrir un juego
+name: Juegos
 on:
   push:
     branches: [prueba-windows]
@@ -9,23 +9,18 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        include:
-          - { cual: Nueva, juegos: 272, jx: 385, jy: 370 }
-          - { cual: Vieja51, juegos: 272, jx: 385, jy: 370 }
-    runs-on: windows-2025
-    timeout-minutes: 10
+        en: [windows-2025, windows-2022]
+        cual: [carpetas, juegos]
+    runs-on: ${{ matrix.en }}
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - shell: powershell
-        env:
-          JUEGOS: ${{ matrix.juegos }}
-          JX: ${{ matrix.jx }}
-          JY: ${{ matrix.jy }}
         run: |
           Set-MpPreference -DisableRealtimeMonitoring $true
-          ./carpetas.ps1 ./${{ matrix.cual }}.exe
+          ./${{ matrix.cual }}.ps1 -Fluira ./Fluira.exe
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: carpetas-${{ matrix.cual }}
+          name: ${{ matrix.cual }}-${{ matrix.en }}
           path: salida
