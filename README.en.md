@@ -45,12 +45,21 @@ Fluira 5 has been written again from scratch, in Rust. Your graphics card draws 
 - **Widgets inside the bar:** the song with its lyrics, in six ways, the weather, your PC, the timer, the last thing you copied or your AI.
 - **Waves that follow the music,** behind the icons.
 
+### Real glass
+
+![The glass page with "Real glass" on: the window and the bar show the background](imagenes/cristal.en.jpg)
+
+- **You see what is really behind it, live:** your background, Wallpaper Engine included, and the other windows.
+- **With one button,** on the bar, the island, the alerts, the notifications, the widgets and the window. Or only where you want it.
+- **While it is on,** the Fluira window doesn't show up in screenshots or when you share your screen.
+
 ### Windows folders and notifications
 
 ![The pages that change Windows folders and notifications](imagenes/windows.en.jpg)
 
-- **Folders** that are transparent or made of light, dark or tinted glass, with their border and corners. On Windows 11, version 22H2 or later.
-- **Notifications** where you choose and as see-through as you like. Or Fluira shows them, with its own design.
+- **Folders** that are transparent or made of light, dark or tinted glass, with their border and corners. On Windows 11, version 22H2 or later. The whole
+  window too, with Home and light mode: the text then gets a little softer.
+- **Notifications** where you choose and as see-through as you like. Or Fluira shows them, with its own design and the icon of the program that sends them.
 
 ### Start, search and menus
 
@@ -147,7 +156,18 @@ The pictures are from the app, with sample data.
 
 ## What's new
 
-### 5.2.3, the latest
+### 5.3.0, the latest
+
+- Real glass: a new glass that shows what's really behind it, live, with Wallpaper Engine too. In My desktop → Glass, the "Real glass everywhere" button puts it at once on the bar, the island, the alerts, the notifications, the widgets and the window.
+- The Caps Lock, volume and other alerts are more translucent with any dark glass.
+- The notifications Fluira shows carry the icon of the program that sends them, Windows' own included.
+- Windows folders can be made see-through as a whole, including Home, the gallery and light mode: in Windows → Folders, "Window opacity".
+- The Fluira window opens without the outline Windows used to put around it.
+- Shooting stars never stop, and there are more of them.
+- Snow piles up much sooner.
+- In the full-screen music, tapping a browser video under "Played" opens it on YouTube.
+
+### 5.2.3
 
 - Fluira updates itself: when a new version is out it downloads it, checks that it works and installs it while you're not using the computer. If you'd rather just be told, change it in Settings → Updates.
 - The resolutions you type by hand can now be chosen: they show up under "Yours", in Display and in each game. And from that same page you can give one to a game with one tap.
@@ -479,8 +499,8 @@ Because few people have downloaded it yet and it doesn't carry a paid certificat
 Up to 5.2.2 it could say `Trojan:Win32/Bearfoos.A!ml` or `Bearfoos.B!ml` and remove the file. It was an automatic verdict from Microsoft's cloud on a new, unsigned program, not something
 it had found inside.
 
-- Since 5.2.3 we build Fluira with Microsoft's own tools. Before publishing it we ran it through Defender on 30 clean Windows and none of them flagged it. The same code, built the old way, showed up on half of
-  them.
+- Since 5.2.3 we build Fluira with Microsoft's own tools. Before publishing 5.3.0 we ran it through Defender on more than 50 clean Windows and none of them flagged it. With 5.2.3, the same code
+  built the old way showed up on half of them.
 - It is still unsigned, so we can't promise it will never show up. If it does, [check your download](#check-your-download): if the hash matches, it is the file we published.
 - To use it anyway, open **Windows Security → Virus & threat protection → Protection history**, open the alert and, under **Actions**, choose **Restore** or **Allow on device**.
 

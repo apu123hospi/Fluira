@@ -45,12 +45,21 @@ Fluira 5 está escrita otra vez desde cero, en Rust. La dibuja entera tu tarjeta
 - **Widgets dentro de la barra:** la canción con su letra, de seis formas, el tiempo, tu ordenador, el temporizador, lo último que has copiado o tu IA.
 - **Olas al ritmo de la música,** por detrás de los iconos.
 
+### Cristal real
+
+![La página del cristal, con «Cristal real» puesto: la ventana y la barra dejan ver el fondo](imagenes/cristal.jpg)
+
+- **Se ve lo que hay detrás de verdad y en directo:** tu fondo, también el de Wallpaper Engine, y las demás ventanas.
+- **Con un botón,** en la barra, la isla, los avisos, las notificaciones, los widgets y la ventana. O solo donde lo quieras.
+- **Mientras lo lleva,** la ventana de Fluira no sale en las capturas ni al compartir la pantalla.
+
 ### Las carpetas y las notificaciones de Windows
 
 ![Las páginas para cambiar las carpetas y las notificaciones de Windows](imagenes/windows.jpg)
 
-- **Carpetas** transparentes, de cristal claro, oscuro o con color, con su borde y sus esquinas. En Windows 11, desde la 22H2.
-- **Notificaciones** en el sitio que elijas y más o menos transparentes. O las enseña Fluira, con su diseño.
+- **Carpetas** transparentes, de cristal claro, oscuro o con color, con su borde y sus esquinas. En Windows 11, desde la 22H2. También la ventana entera, con «Inicio» y el modo claro:
+  entonces la letra queda un poco más suave.
+- **Notificaciones** en el sitio que elijas y más o menos transparentes. O las enseña Fluira, con su diseño y el icono del programa que las manda.
 
 ### Inicio, buscador y menús
 
@@ -147,7 +156,18 @@ Las fotos son de la aplicación, con datos de ejemplo.
 
 ## Novedades
 
-### 5.2.3, la última
+### 5.3.0, la última
+
+- Cristal real: un cristal nuevo que deja ver lo que hay detrás de verdad y en directo, también con Wallpaper Engine. En Mi escritorio → Cristal, el botón «Cristal real en todo» lo pone de una vez en la barra, la isla, los avisos, las notificaciones, los widgets y la ventana.
+- Los avisos de Bloq Mayús, volumen y demás son más translúcidos con cualquier cristal oscuro.
+- Las notificaciones que enseña Fluira llevan el icono del programa que las manda, también las del propio Windows.
+- Las carpetas de Windows se pueden volver transparentes enteras, también «Inicio», la galería y el modo claro: en Windows → Carpetas, «Opacidad de la ventana».
+- La ventana de Fluira se abre sin el contorno que le ponía Windows alrededor.
+- Las estrellas fugaces no paran, y hay más.
+- La nieve se acumula mucho antes.
+- En la música en grande, al tocar en «Han sonado» un vídeo del navegador se abre en YouTube.
+
+### 5.2.3
 
 - Fluira se actualiza sola: cuando sale otra versión la descarga, comprueba que funciona y la pone mientras no usas el ordenador. Si prefieres que solo te avise, lo cambias en Ajustes → Actualizaciones.
 - Las resoluciones que escribes a mano ya se pueden elegir: salen en «Las tuyas», en Pantalla y en cada juego. Y desde la misma página se la pones a un juego con un toque.
@@ -504,8 +524,8 @@ Ejecutar de todas formas**.
 Hasta la 5.2.2 podía decir `Trojan:Win32/Bearfoos.A!ml` o `Bearfoos.B!ml` y quitar el archivo. Era un juicio automático de la nube de Microsoft sobre un programa nuevo y sin firma, no
 algo que hubiera encontrado dentro.
 
-- Desde la 5.2.3 compilamos Fluira con las herramientas de Microsoft. Antes de publicarla la hemos pasado por el Defender de 30 Windows limpios y no ha saltado en ninguno. El mismo código, compilado como
-  antes, salía en la mitad.
+- Desde la 5.2.3 compilamos Fluira con las herramientas de Microsoft. La 5.3.0 ha pasado antes de publicarla por el Defender de más de 50 Windows limpios y no ha saltado en ninguno. Con la 5.2.3, el mismo
+  código compilado como antes salía en la mitad.
 - Sigue sin llevar firma, así que no podemos asegurar que no salte nunca. Si te pasa, [comprueba tu descarga](#comprueba-tu-descarga): si la huella coincide, es el archivo que hemos publicado.
 - Para usarla igualmente, abre **Seguridad de Windows → Protección antivirus y contra amenazas → Historial de protección**, entra en el aviso y, en **Acciones**, elige **Restaurar** o
   **Permitir en el dispositivo**.
