@@ -10,9 +10,9 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        que: [{ exe: Fluira.exe, nombre: nueva }, { exe: Vieja.exe, nombre: control }]
+        que: [{ exe: Fluira.exe, nombre: nueva }]
         en: [{ os: windows-2025, modo: normal }, { os: windows-2025, modo: casa }, { os: windows-2022, modo: normal }]
-        vez: [1, 2, 3]
+        vez: [1, 2, 3, 4, 5, 6]
     name: ${{ matrix.que.nombre }} ${{ matrix.en.os }} ${{ matrix.en.modo }} ${{ matrix.vez }}
     runs-on: ${{ matrix.en.os }}
     timeout-minutes: 15
