@@ -1,6 +1,6 @@
 ﻿# El cristal de la ventana con el fondo animado de otro programa: la foto tiene que ser la suya, y el «Cristal real» enseñar lo que hay detrás de verdad. Y la nieve.
-#     ./cristal.ps1 -Fluira Fluira.exe
-param([string] $Fluira = './Fluira.exe')
+#     ./cristal.ps1 -Fluira Fluira.exe [-Foto]    (con -Foto, solo lo del fondo)
+param([string] $Fluira = './Fluira.exe', [switch] $Foto)
 $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.Drawing, System.Windows.Forms
 Add-Type -TypeDefinition (Get-Content vigia.cs -Raw)
@@ -32,6 +32,7 @@ $c = Medio @(1000, 300, 900, 600); Mira ($c[2] -gt 100 -and $c[0] -gt $c[1]) "el
 Abre '{"seen":true,"welcomed":true,"live":false,"tongue":"Spanish","comets":"None"}'
 Foto 'foto'; $c = Medio $v; "color: $c"
 Mira ($c[0] -gt $c[1] + 12) 'con «Translúcido» se ve el fondo del otro programa'
+if ($Foto) { Get-Content "$suyo\registro.txt" -Encoding UTF8 | Select-Object -Last 12; Get-Process Fluira | Stop-Process -Force; exit $script:fallos }
 
 # Un aviso de Bloq Mayús y una notificación de prueba, con el cristal de siempre y con el real.
 $env:FLUIRA_FOTO = '1'
