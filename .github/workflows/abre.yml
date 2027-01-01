@@ -1,5 +1,5 @@
 # ¿Se queda parado algún Windows al abrir el programa? La nueva contra la anterior.
-name: Abrir muchas veces
+name: El Defender por partes
 on:
   push:
     branches: [prueba-windows]
@@ -11,36 +11,34 @@ jobs:
       fail-fast: false
       matrix:
         que: [{ exe: Fluira.exe, nombre: nueva }, { exe: Vieja.exe, nombre: control }]
-        os: [windows-2025, windows-2022]
+        modo: [casa, normal]
         vez: [1, 2, 3, 4, 5]
-    name: ${{ matrix.que.nombre }} ${{ matrix.os }} ${{ matrix.vez }}
-    runs-on: ${{ matrix.os }}
-    timeout-minutes: 12
+    name: ${{ matrix.que.nombre }} ${{ matrix.modo }} ${{ matrix.vez }}
+    runs-on: windows-2025
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - name: Como en casa
+      - name: 1 al día
         shell: pwsh
-        run: |
-          Set-MpPreference -MAPSReporting 2 -SubmitSamplesConsent 1 -DisableBehaviorMonitoring $false -DisableIOAVProtection $false
-          Set-MpPreference -DisableRealtimeMonitoring $false
-      - name: Abre 1
+        run: ./partes.ps1 ${{ matrix.que.exe }} ${{ matrix.modo }} -Parte 1
+      - name: 2 mirar
         shell: pwsh
-        run: ./abre.ps1 ${{ matrix.que.exe }}
-      - name: Abre 2
+        run: ./partes.ps1 ${{ matrix.que.exe }} ${{ matrix.modo }} -Parte 2
+      - name: 3 comprobar
         shell: pwsh
-        run: ./abre.ps1 ${{ matrix.que.exe }}
-      - name: Abre 3
+        run: ./partes.ps1 ${{ matrix.que.exe }} ${{ matrix.modo }} -Parte 3
+      - name: 4 esperar
         shell: pwsh
-        run: ./abre.ps1 ${{ matrix.que.exe }}
-      - name: Abre 4
+        run: ./partes.ps1 ${{ matrix.que.exe }} ${{ matrix.modo }} -Parte 4
+      - name: 5 abierto
         shell: pwsh
-        run: ./abre.ps1 ${{ matrix.que.exe }}
-      - name: Abre 5
+        run: ./partes.ps1 ${{ matrix.que.exe }} ${{ matrix.modo }} -Parte 5
+      - name: 6 cerrar
         shell: pwsh
-        run: ./abre.ps1 ${{ matrix.que.exe }}
-      - name: Abre 6
+        run: ./partes.ps1 ${{ matrix.que.exe }} ${{ matrix.modo }} -Parte 6
+      - name: 7 contar
         shell: pwsh
-        run: ./abre.ps1 ${{ matrix.que.exe }}
-      - name: Abre 7
+        run: ./partes.ps1 ${{ matrix.que.exe }} ${{ matrix.modo }} -Parte 7
+      - name: 8 cuaderno
         shell: pwsh
-        run: ./abre.ps1 ${{ matrix.que.exe }}
+        run: ./partes.ps1 ${{ matrix.que.exe }} ${{ matrix.modo }} -Parte 8
