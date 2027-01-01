@@ -28,6 +28,7 @@ Fluira 5 has been written again from scratch, in Rust. Your graphics card draws 
 - **A search box** for everything that can be changed.
 - **A small Fluira,** from the bar: volume, music, network, your games and what is open, without opening the window.
 - **A welcome** the first time, to pick the language and the basics before you start.
+- **It updates from there.** It tells you when a new version is out and installs it with one button. Never by itself: you decide when.
 
 ![The welcome: the language and the basics](imagenes/bienvenida.en.jpg)
 
@@ -73,7 +74,7 @@ Fluira 5 has been written again from scratch, in Rust. Your graphics card draws 
 
 ![More than twenty glass widgets on a desktop](imagenes/widgets.en.jpg)
 
-- **31 widgets, in three sizes:** weather, month, tasks, notes, timers, batteries, disks, network, music, volume, your apps, a photo, your latest game…
+- **32 widgets, in three sizes:** weather, month, tasks, notes, timers, batteries, disks, network, music, volume, your apps, a photo, a GIF or a video, your latest game…
 - Drag them and they settle into place.
 
 ![Fifteen clock designs](imagenes/reloj.en.jpg)
@@ -108,6 +109,7 @@ Fluira 5 has been written again from scratch, in Rust. Your graphics card draws 
 - **Custom resolutions,** any you want. Creating one your screen doesn't have needs an NVIDIA or AMD card.
 - **A crosshair** in the middle of the screen. **Your controller,** drawn while you play, for OBS too.
 - **It never gets inside a game:** these are Fluira's own windows, on top.
+- **The Windows key, inside the game,** brings up the bar. It can also open Fluira Start or Windows Start.
 
 ![The Discord call on screen, with each person's volume, the channels, the microphone and what you share](imagenes/discord.en.jpg)
 
@@ -145,7 +147,29 @@ The pictures are from the app, with sample data.
 
 ## What's new
 
-### 5.1.0, the latest
+### 5.2.2, the latest
+
+- Fluira updates from its own window: in Settings → Updates, a button downloads the new version, checks that it works and opens it. No need to go to GitHub anymore.
+- When a game opens, the bar no longer covers it when it changes the resolution, nor flickers when it shows a small window or loses focus for a moment.
+- The Windows key in a game brings up the Fluira bar. Choose whether it comes alone, with Fluira Start, or whether Windows Start opens.
+- The resolution chosen for a game stays while you play, even if its launcher closes.
+- If the graphics card restarts or the game takes it all, Fluira waits and comes back by itself, with no messages on top.
+- Games opened from Fluira no longer start with lower memory priority, which could make them stutter.
+- When you close a game that changes the resolution, the bar and the window go back to their place and size.
+- The power button in Fluira Start opens the usual menu: sleep, shut down and restart. If Windows has an update waiting, a dot tells you and it also offers update and shut down, or update and restart.
+- A new widget: put a GIF or a video of yours on the desktop. It loops by itself, silent unless you turn its sound on, and stops with a click, when it can't be seen or while you play.
+- The glass of the widgets now matches what is behind them when the background moves, with Wallpaper Engine too, and when a single picture spans several screens.
+- Shooting stars in the background of Fluira's window. In Settings you choose some, many or none.
+- The Fluira window is bigger.
+
+### 5.2.0
+
+- Fluira's window, more translucent: your background shows through it, and its icons are made of glass too. In Settings you choose how much: dark, smoked, translucent or almost transparent.
+
+<details>
+<summary>Earlier versions</summary>
+
+### 5.1.0
 
 - The live wallpaper keeps pace with your monitor, at 75, 144 or 165 Hz too, and runs at about 60 frames per second by default: it used to stutter.
 - Big lyrics are back: what is being sung fills the desktop background, behind the icons, with five designs and the colors of the cover.
@@ -157,9 +181,6 @@ The pictures are from the app, with sample data.
 - The equalizer tells you why it can't be heard and takes you to where it is fixed: Equalizer APO is missing, it isn't set up on that speaker, or Windows has audio enhancements turned off.
 - Window previews go away when the cursor is no longer over them.
 - The window is tidier: long sections are split in a row below the tabs. And there is a button at the bottom to support Fluira on Ko-fi.
-
-<details>
-<summary>Earlier versions</summary>
 
 ### 5.0.0
 
@@ -448,10 +469,10 @@ Because few people have downloaded it yet and it doesn't carry a paid certificat
 
 ### If Microsoft Defender says it is a trojan
 
-With 5.1.0, Defender may say `Trojan:Win32/Bearfoos.A!ml` the first time you open it, and remove the file. We know, and we haven't been able to avoid it yet.
+With 5.2.2, Defender may say `Trojan:Win32/Bearfoos.A!ml` or `Bearfoos.B!ml` the first time you open it, and remove the file. We know, and we haven't been able to avoid it yet.
 
 - It is an automatic verdict from Microsoft's cloud on new, unsigned programs, not something it found inside. In our tests it gives the same name to an empty program of the same size.
-- With the same file, it shows up about half the time on the newest Windows and almost never on earlier ones. Where it shows up, it stays that way for a few weeks on that computer.
+- With the same file, on the day we published it, it showed up on 7 of 12 test Windows: 6 of the 9 newest and 1 of the 3 earlier ones. Where it shows up, it stays that way for a few weeks on that computer.
 - Before you open it, [check your download](#check-your-download): if the hash matches, it is the file we published.
 - If you'd rather not touch your antivirus, wait for a version where it no longer shows up. If you want to use it now, open **Windows Security → Virus & threat protection → Protection
   history**, open the alert and, under **Actions**, choose **Restore** or **Allow on device**.
@@ -488,7 +509,7 @@ The result has to match the `sha256` in [version.json](version.json), ignoring u
 
 | When | Who | What it sends |
 |---|---|---|
-| When looking for updates | GitHub, this repository | Nothing of yours |
+| When looking for updates, and when downloading them if you press the button | GitHub, this repository | Nothing of yours |
 | If you talk to an AI | The one you choose, or nobody if it is on your PC | What you write and your key |
 | If you add the weather | The [Norwegian Meteorological Institute](https://docs.api.met.no/doc/TermsOfService) | The rounded coordinates of the city you choose |
 | If you turn on lyrics | [LRCLIB](https://lrclib.net) | The song's title, artist, album and length |

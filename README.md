@@ -28,6 +28,7 @@ Fluira 5 está escrita otra vez desde cero, en Rust. La dibuja entera tu tarjeta
 - **Un buscador** de todo lo que se puede cambiar.
 - **Fluira en pequeño,** desde la barra: el volumen, la música, la red, tus juegos y lo que hay abierto, sin abrir la ventana.
 - **Una bienvenida** la primera vez, para elegir el idioma y lo básico antes de empezar.
+- **Se actualiza desde ahí.** Te avisa cuando sale otra versión y la pone con un botón. Nunca sola: tú decides cuándo.
 
 ![La bienvenida: el idioma y lo básico](imagenes/bienvenida.jpg)
 
@@ -73,7 +74,7 @@ Fluira 5 está escrita otra vez desde cero, en Rust. La dibuja entera tu tarjeta
 
 ![Más de veinte widgets de cristal en un escritorio](imagenes/widgets.jpg)
 
-- **31 widgets, en tres tamaños:** el tiempo, el mes, tareas, notas, temporizadores, baterías, discos, red, música, volumen, tus programas, una foto, tu último juego…
+- **32 widgets, en tres tamaños:** el tiempo, el mes, tareas, notas, temporizadores, baterías, discos, red, música, volumen, tus programas, una foto, un GIF o un vídeo, tu último juego…
 - Se arrastran y se colocan solos en su hueco.
 
 ![Quince diseños del reloj](imagenes/reloj.jpg)
@@ -108,6 +109,7 @@ Fluira 5 está escrita otra vez desde cero, en Rust. La dibuja entera tu tarjeta
 - **Resoluciones a mano,** la que quieras. Crear una que tu pantalla no trae necesita una tarjeta NVIDIA o AMD.
 - **Mira,** en el centro de la pantalla. **Tu mando,** dibujado mientras juegas, también para OBS.
 - **No se mete en ningún juego:** son ventanas de Fluira, por encima.
+- **La tecla de Windows, dentro del juego,** saca la barra. También puede abrir el Inicio de Fluira o el de Windows.
 
 ![La llamada de Discord en pantalla, con el volumen de cada uno, los canales, el micrófono y lo que compartes](imagenes/discord.jpg)
 
@@ -145,7 +147,29 @@ Las fotos son de la aplicación, con datos de ejemplo.
 
 ## Novedades
 
-### 5.1.0, la última
+### 5.2.2, la última
+
+- Fluira se actualiza desde su ventana: en Ajustes → Actualizaciones, un botón descarga la versión nueva, comprueba que funciona y la abre. Ya no hay que ir a GitHub.
+- Al abrir un juego, la barra ya no se le pone encima cuando cambia la resolución ni parpadea cuando saca una ventanita o pierde el foco un instante.
+- La tecla de Windows dentro de un juego saca la barra de Fluira. Eliges si sale sola, con el Inicio de Fluira, o si se abre el de Windows.
+- La resolución elegida para un juego se queda puesta mientras juegas, aunque su lanzador se cierre.
+- Si la tarjeta gráfica se reinicia o el juego la ocupa entera, Fluira espera y vuelve sola, sin mensajes por encima.
+- Los juegos abiertos desde Fluira ya no arrancan con menos prioridad de memoria, que podía darles tirones.
+- Al cerrar un juego que cambia la resolución, la barra y la ventana vuelven a su sitio y a su tamaño.
+- El botón de apagar del Inicio de Fluira abre el menú de siempre: suspender, apagar y reiniciar. Si Windows tiene una actualización esperando, lo avisa con un punto y ofrece también actualizar y apagar, o actualizar y reiniciar.
+- Un widget nuevo: pon un GIF o un vídeo tuyo en el escritorio. Se repite solo, sin sonido si no se lo das, y se para con un clic, cuando no se ve o mientras juegas.
+- El cristal de los widgets ya va a juego con lo que tienen detrás cuando el fondo se mueve, también con Wallpaper Engine, y cuando una sola imagen ocupa varias pantallas.
+- Estrellas fugaces en el fondo de la ventana de Fluira. En Ajustes eliges si hay algunas, muchas o ninguna.
+- La ventana de Fluira es más grande.
+
+### 5.2.0
+
+- La ventana de Fluira, más translúcida: se ve tu fondo a través de ella, y los iconos son también de cristal. En Ajustes eliges cuánto: oscuro, ahumado, translúcido o casi transparente.
+
+<details>
+<summary>Versiones anteriores</summary>
+
+### 5.1.0
 
 - El fondo animado va al paso de tu monitor, también a 75, 144 o 165 Hz, y por defecto a unas 60 imágenes por segundo: antes daba tirones.
 - Vuelve la letra en grande: lo que se canta llena el fondo del escritorio, detrás de los iconos, con cinco diseños y los colores de la carátula.
@@ -157,9 +181,6 @@ Las fotos son de la aplicación, con datos de ejemplo.
 - El ecualizador dice por qué no se oye y lleva al sitio donde se arregla: si falta Equalizer APO, si no está puesto en ese altavoz o si Windows tiene apagadas las mejoras de audio.
 - Las vistas previas de las ventanas se van cuando el cursor ya no está encima.
 - La ventana es más ordenada: los apartados largos se reparten en una fila debajo de las pestañas. Y abajo hay un botón para apoyar Fluira en Ko-fi.
-
-<details>
-<summary>Versiones anteriores</summary>
 
 ### 5.0.0
 
@@ -473,11 +494,11 @@ Ejecutar de todas formas**.
 
 ### Si Microsoft Defender dice que es un troyano
 
-Con la 5.1.0, Defender puede decir `Trojan:Win32/Bearfoos.A!ml` la primera vez que la abres, y quitar el archivo. Lo sabemos y todavía no hemos podido evitarlo.
+Con la 5.2.2, Defender puede decir `Trojan:Win32/Bearfoos.A!ml` o `Bearfoos.B!ml` la primera vez que la abres, y quitar el archivo. Lo sabemos y todavía no hemos podido evitarlo.
 
 - Es un juicio automático de la nube de Microsoft sobre programas nuevos y sin firma, no algo que haya encontrado dentro. En nuestras pruebas le pone el mismo nombre a un programa vacío del
   mismo tamaño.
-- Con el mismo archivo, sale más o menos la mitad de las veces en los Windows más nuevos y casi nunca en los anteriores. Donde sale, se queda así unas semanas en ese equipo.
+- Con el mismo archivo, el día que la publicamos salió en 7 de 12 Windows de prueba: 6 de los 9 más nuevos y 1 de los 3 anteriores. Donde sale, se queda así unas semanas en ese equipo.
 - Antes de abrirla, [comprueba tu descarga](#comprueba-tu-descarga): si la huella coincide, es el archivo que hemos publicado.
 - Si prefieres no tocar tu antivirus, espera a una versión en la que ya no salga. Si quieres usarla ya, abre **Seguridad de Windows → Protección antivirus y contra amenazas → Historial de
   protección**, entra en el aviso y, en **Acciones**, elige **Restaurar** o **Permitir en el dispositivo**.
@@ -515,7 +536,7 @@ El resultado tiene que ser igual que el `sha256` de [version.json](version.json)
 
 | Cuándo | Con quién | Qué manda |
 |---|---|---|
-| Al buscar actualizaciones | GitHub, este repositorio | Nada tuyo |
+| Al buscar actualizaciones, y al descargarlas si pulsas el botón | GitHub, este repositorio | Nada tuyo |
 | Si hablas con una IA | La que elijas, o ninguna si está en tu ordenador | Lo que le escribes y tu clave |
 | Si pones el tiempo | El [Instituto Meteorológico de Noruega](https://docs.api.met.no/doc/TermsOfService) | Las coordenadas redondeadas de la ciudad que elijas |
 | Si enciendes la letra | [LRCLIB](https://lrclib.net) | El título, el artista, el álbum y la duración de la canción |
