@@ -22,6 +22,12 @@ $todos = @{ all = @(
     @{ id = 1; kind = 'Film'; size = 'Large'; at = @(100, 100); photo = "$PWD\clip #1 ñ.mp4" }, @{ id = 2; kind = 'Film'; size = 'Small'; at = @(500, 100); photo = "$PWD\prueba.gif" },
     @{ id = 3; kind = 'Film'; size = 'Small'; at = @(700, 100); photo = "$PWD\roto.mp4" }, @{ id = 4; kind = 'Film'; size = 'Wide'; at = @(500, 300); photo = "$PWD\clip #1 ñ.mp4"; whole = $true; loud = 0.5 },
     @{ id = 5; kind = 'Film'; size = 'Small'; at = @(900, 100) }, @{ id = 6; kind = 'Film'; size = 'Small'; at = @(900, 300); bare = $true; still = $true; photo = "$PWD\prueba.gif" }); last = 6; shown = $true }
+$con = $env:CON
+if ($con -eq 'nada') { $todos.all = @() } elseif ($con -eq 'gif') { $todos.all = @($todos.all[1]) } elseif ($con -eq 'video') { $todos.all = @($todos.all[0]) }
+if ($con -eq 'fondo') {
+    $todos.all += @{ id = 7; kind = 'Notes'; size = 'Wide'; at = @(100, 500); text = 'Una nota' }; $todos.all += @{ id = 8; kind = 'Clock'; size = 'Small'; at = @(500, 500) }; $todos.last = 8
+    '{"seen":true,"welcomed":true,"live":false,"tongue":"Spanish","island":false,"scenery":{"on":true}}' | Set-Content "$suyo\ajustes.json"
+}
 [IO.File]::WriteAllText("$suyo\widgets.json", ($todos | ConvertTo-Json -Depth 5))
 (New-Object -ComObject Shell.Application).MinimizeAll()
 $fallos = { '--- registro'; Get-Content "$suyo\registro.txt" -Encoding UTF8 -ErrorAction SilentlyContinue; Get-Process *Vieja*, *Fluira* -ErrorAction SilentlyContinue | Format-Table Id, StartTime, CPU; Get-WinEvent -FilterHashtable @{ LogName = 'Application'; Level = 2; StartTime = (Get-Date).AddMinutes(-3) } -ErrorAction SilentlyContinue | Select-Object -First 4 | ForEach-Object { $_.Message } }
@@ -31,6 +37,7 @@ if (-not (Get-Process -Id $p.Id -ErrorAction SilentlyContinue)) { 'FALLO: se ha 
 (Foto 'antes').Dispose()
 $m = Mueve; Dice ($m[0] -gt 50) "el vídeo se mueve ($($m[0]))"; Dice ($m[1] -gt 5) "el GIF se mueve ($($m[1]))"
 $c = (Get-Process -Id $p.Id).CPU; Start-Sleep 10; $p.Refresh(); "procesador: {0:n1} % de un núcleo, {1:n0} MB" -f (((Get-Process -Id $p.Id).CPU - $c) * 10), ($p.WorkingSet64 / 1MB)
+if ($con -ne 'todo') { (Foto 'final').Dispose(); & $fallos; exit 0 }
 function Pulsa($x, $y) { [System.Windows.Forms.Cursor]::Position = New-Object System.Drawing.Point $x, $y; Start-Sleep 2; [Vigia]::Click($x, $y); Start-Sleep 3 }
 Pulsa 260 260; $m = Mueve; Dice ($m[0] -eq 0) "con un clic se para ($($m[0]))"; (Foto 'parado').Dispose()
 Pulsa 260 260; $m = Mueve; Dice ($m[0] -gt 50) "con otro sigue ($($m[0]))"
