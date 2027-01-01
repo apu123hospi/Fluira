@@ -1,6 +1,6 @@
 ﻿# El cristal de la ventana con el fondo animado de otro programa: la foto tiene que ser la suya, y el «Cristal real» enseñar lo que hay detrás de verdad. Y la nieve.
-#     ./cristal.ps1 -Fluira Fluira.exe [-Foto]    (con -Foto, solo lo del fondo)
-param([string] $Fluira = './Fluira.exe', [switch] $Foto)
+#     ./cristal.ps1 -Fluira Fluira.exe [-Fondo]    (con -Fondo, solo lo del fondo)
+param([string] $Fluira = './Fluira.exe', [switch] $Fondo)
 $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.Drawing, System.Windows.Forms
 Add-Type -TypeDefinition (Get-Content vigia.cs -Raw)
@@ -27,12 +27,12 @@ function Abre($ajustes) {
 }
 function Gasta($texto) { $p = Get-Process -Id $script:yo; $antes = $p.TotalProcessorTime; Start-Sleep 5; $p = Get-Process -Id $script:yo; "$texto gasta $([int](($p.TotalProcessorTime - $antes).TotalMilliseconds / 50)) % de un núcleo, dibujando sin tarjeta gráfica; $([int]($p.WorkingSet64 / 1MB)) MB" }
 
-$fondo = Start-Process powershell -PassThru -WindowStyle Hidden '-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', "$PWD\fondo.ps1" -RedirectStandardError "$salida\fondo.txt"; Start-Sleep 12; Foto 'fondo'; Get-Content "$salida\fondo.txt"
+$pinta = Start-Process powershell -PassThru -WindowStyle Hidden '-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', "$PWD\fondo.ps1" -RedirectStandardError "$salida\fondo.txt"; Start-Sleep 12; Foto 'fondo'; Get-Content "$salida\fondo.txt"
 $c = Medio @(1000, 300, 900, 600); Mira ($c[2] -gt 100 -and $c[0] -gt $c[1]) "el fondo de mentira se ve: $c"
 Abre '{"seen":true,"welcomed":true,"live":false,"tongue":"Spanish","comets":"None"}'
 Foto 'foto'; $c = Medio $v; "color: $c"
 Mira ($c[0] -gt $c[1] + 12) 'con «Translúcido» se ve el fondo del otro programa'
-if ($Foto) { Get-Content "$suyo\registro.txt" -Encoding UTF8 | Select-Object -Last 12; Get-Process Fluira | Stop-Process -Force; exit $script:fallos }
+if ($Fondo) { Get-Content "$suyo\registro.txt" -Encoding UTF8 | Select-Object -Last 12; Get-Process Fluira | Stop-Process -Force; exit $script:fallos }
 
 # Un aviso de Bloq Mayús y una notificación de prueba, con el cristal de siempre y con el real.
 $env:FLUIRA_FOTO = '1'
@@ -52,7 +52,7 @@ Abre '{"seen":true,"welcomed":true,"live":true,"tongue":"Spanish","comets":"None
 Gasta 'con «Translúcido» y un fondo que se mueve'
 Abre '{"seen":true,"welcomed":true,"live":true,"tongue":"Spanish","comets":"None","sheet":"Real"}'
 Gasta 'con «Cristal real» y un fondo que se mueve'
-Stop-Process $fondo -Force; Start-Sleep 3
+Stop-Process $pinta -Force; Start-Sleep 3
 Gasta 'con «Cristal real» y el fondo quieto'
 Mira (Get-Process -Id $script:yo -ErrorAction SilentlyContinue) 'sigue abierta'
 
