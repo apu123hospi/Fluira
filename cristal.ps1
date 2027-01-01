@@ -30,8 +30,9 @@ function Gasta($texto) { $p = Get-Process -Id $script:yo; $antes = $p.TotalProce
 $pinta = Start-Process powershell -PassThru -WindowStyle Hidden '-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', "$PWD\fondo.ps1" -RedirectStandardError "$salida\fondo.txt"; Start-Sleep 12; Foto 'fondo'; Get-Content "$salida\fondo.txt"
 $c = Medio @(1000, 300, 900, 600); Mira ($c[2] -gt 100 -and $c[0] -gt $c[1]) "el fondo de mentira se ve: $c"
 Abre '{"seen":true,"welcomed":true,"live":false,"tongue":"Spanish","comets":"None"}'
-Foto 'foto'; $c = Medio $v; "color: $c"
-Mira ($c[0] -gt $c[1] + 12) 'con «Translúcido» se ve el fondo del otro programa'
+# El fondo va a franjas: se mira en toda la ventana, no en un solo sitio.
+Foto 'foto'; $rojos = 0; for ($x = 20; $x -lt $v[2] - 20; $x += 24) { for ($y = 20; $y -lt $v[3] - 20; $y += 24) { $p = $script:foto.GetPixel($v[0] + $x, $v[1] + $y); if ($p.R -gt $p.G + 60) { $rojos++ } } }; "puntos rosas: $rojos"
+Mira ($rojos -gt 200) 'con «Translúcido» se ve el fondo del otro programa'
 if ($Fondo) { Get-Content "$suyo\registro.txt" -Encoding UTF8 | Select-Object -Last 12; Get-Process Fluira | Stop-Process -Force; exit $script:fallos }
 
 # Un aviso de Bloq Mayús y una notificación de prueba, con el cristal de siempre y con el real.
