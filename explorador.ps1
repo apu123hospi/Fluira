@@ -22,14 +22,13 @@ function Abre($ajustes) {
 }
 Abre '{"seen":true,"welcomed":true,"live":false,"tongue":"Spanish","comets":"None"}'
 $reloj = [Diagnostics.Stopwatch]::StartNew(); $n = 0
-while ($reloj.ElapsedMilliseconds -lt 9000) { if ([Vigia]::Window('Fluira5Ventana')[2] -gt 0) { Foto ('abre-{0:00}' -f $n); $n++; if ($n -gt 24) { break } } else { Start-Sleep -Milliseconds 15 } }
+while ($reloj.ElapsedMilliseconds -lt 12000) { if ([Vigia]::Window('Fluira5Ventana')[2] -gt 0) { Foto ('abre-{0:00}' -f $n); $n++ }; Start-Sleep -Milliseconds 200 }
 Start-Sleep 2; Foto 'abierta'
 $shell = New-Object -ComObject Shell.Application
 foreach ($claro in 0, 1) {
     Tono $claro
-    foreach ($b in 'Clear', 'Soft', 'Light') {
-        if ($claro -and $b -eq 'Light') { continue }
-        Abre ('{"seen":true,"welcomed":true,"live":false,"bar":false,"island":false,"tongue":"Spanish","outside":{"folders":{"on":true,"look":{"back":"' + $b + '","tint":0.1}}}}')
+    foreach ($b in 'Clear', 'Entera') {
+        Abre ('{"seen":true,"welcomed":true,"live":false,"bar":false,"island":false,"tongue":"Spanish","outside":{"folders":{"on":true,"look":{"back":"Clear","tint":0.1,"whole":' + $(if ($b -eq 'Entera') { '0.75' } else { '1' }) + '}}}}')
         Start-Sleep 7
         $v = [Vigia]::Window('Fluira5Ventana')
         if ($v[2] -gt 0) { [System.Windows.Forms.SendKeys]::SendWait('%{F4}') }

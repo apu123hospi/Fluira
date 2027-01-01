@@ -29,12 +29,20 @@ function Abre($ajustes) {
 function Gasta($texto) { $p = Get-Process -Id $script:yo; $antes = $p.TotalProcessorTime; Start-Sleep 5; $p = Get-Process -Id $script:yo; "$texto gasta $([int](($p.TotalProcessorTime - $antes).TotalMilliseconds / 50)) % de un núcleo, dibujando sin tarjeta gráfica; $([int]($p.WorkingSet64 / 1MB)) MB" }
 
 Start-Process ./Fondo.exe; Start-Sleep 4; Foto 'fondo'
+$c = Medio @(300, 300, 900, 600); Mira ($c[2] -gt 100 -and $c[0] -gt $c[1]) "el fondo de mentira se ve: $c"
 Abre '{"seen":true,"welcomed":true,"live":false,"tongue":"Spanish","comets":"None"}'
 Foto 'foto'; $c = Medio $v; "color: $c"
-Mira ($c[2] -gt $c[1] + 12 -or $c[0] -gt $c[1] + 12) 'con «Translúcido» se ve el fondo del otro programa'
+Mira ($c[0] -gt $c[1] + 12) 'con «Translúcido» se ve el fondo del otro programa'
+
+# Un aviso de Bloq Mayús y una notificación de prueba, con el cristal de siempre y con el real.
+$env:FLUIRA_FOTO = '1'
+foreach ($m in 'Humo', 'Real') {
+    Abre ('{"seen":true,"welcomed":true,"live":true,"direct":false,"tongue":"Spanish","comets":"None","paint":{"material":"' + $m + '"},"toasts":{"on":true,"isle":false,"seconds":6}}')
+    [System.Windows.Forms.SendKeys]::SendWait('{CAPSLOCK}'); Start-Sleep 2; Foto "aviso-$m"; [System.Windows.Forms.SendKeys]::SendWait('{CAPSLOCK}')
+}
 
 # Detrás, una ventana verde: solo se puede ver mirando la pantalla de verdad.
-$verde = Start-Process powershell -PassThru -WindowStyle Hidden '-NoProfile', '-Command', 'Add-Type -AssemblyName System.Windows.Forms; $f = New-Object System.Windows.Forms.Form; $f.BackColor = "Lime"; $f.WindowState = "Maximized"; $f.FormBorderStyle = "None"; [System.Windows.Forms.Application]::Run($f)'
+$verde = Start-Process powershell -PassThru '-NoProfile', '-Command', 'Add-Type -AssemblyName System.Windows.Forms; $f = New-Object System.Windows.Forms.Form; $f.BackColor = "Lime"; $f.StartPosition = "Manual"; $f.Bounds = New-Object System.Drawing.Rectangle 100, 60, 1700, 880; $f.ShowInTaskbar = $false; $f.Add_Shown({ $f.SendToBack() }); [System.Windows.Forms.Application]::Run($f)'
 Start-Sleep 4
 $env:FLUIRA_FOTO = '1'
 Abre '{"seen":true,"welcomed":true,"live":true,"tongue":"Spanish","comets":"None","sheet":"Real"}'

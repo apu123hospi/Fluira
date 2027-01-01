@@ -13,6 +13,10 @@ class Fondo : Form {
     [DllImport("user32.dll")] static extern bool EnumWindows(Each e, IntPtr l);
     [DllImport("user32.dll")] static extern bool SetWindowPos(IntPtr h, IntPtr a, int x, int y, int w, int t, uint f);
     [DllImport("user32.dll")] static extern bool SetProcessDPIAware();
+    [DllImport("user32.dll")] static extern int GetWindowLong(IntPtr h, int i);
+    [DllImport("user32.dll")] static extern int SetWindowLong(IntPtr h, int i, int v);
+    [DllImport("user32.dll")] static extern bool SetLayeredWindowAttributes(IntPtr h, uint c, byte a, uint f);
+    protected override bool ShowWithoutActivation { get { return true; } }
     delegate bool Each(IntPtr h, IntPtr l);
     int step; readonly bool moves;
 
@@ -35,6 +39,10 @@ class Fondo : Form {
         SendMessageTimeout(desk, 0x052C, (IntPtr)0xD, (IntPtr)1, 0, 1000, out r);
         EnumWindows((h, l) => { if (FindWindowEx(h, IntPtr.Zero, "SHELLDLL_DefView", null) != IntPtr.Zero && h != desk) host = FindWindowEx(IntPtr.Zero, h, "WorkerW", null); return true; }, IntPtr.Zero);
         if (host == IntPtr.Zero) { host = desk; icons = FindWindowEx(desk, IntPtr.Zero, "SHELLDLL_DefView", null); }
+        // Hija de verdad, y de las que Windows mezcla: en los nuevos, si no, no se ve.
+        SetWindowLong(Handle, -16, (GetWindowLong(Handle, -16) & ~unchecked((int)0x80000000)) | 0x40000000);
+        SetWindowLong(Handle, -20, GetWindowLong(Handle, -20) | 0x80000 | 0x8000000);
+        SetLayeredWindowAttributes(Handle, 0, 255, 2);
         SetParent(Handle, host);
         var z = Screen.PrimaryScreen.Bounds;
         SetWindowPos(Handle, icons, 0, 0, z.Width, z.Height, 0x50);
