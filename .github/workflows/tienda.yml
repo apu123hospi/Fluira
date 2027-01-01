@@ -1,0 +1,23 @@
+name: El paquete de la tienda
+on:
+  push:
+    branches: [prueba-windows]
+permissions:
+  contents: read
+jobs:
+  tienda:
+    strategy:
+      fail-fast: false
+      matrix:
+        en: [windows-2025, windows-2022]
+    runs-on: ${{ matrix.en }}
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - shell: powershell
+        run: ./prueba.ps1 -Nuevo Fluira-5.3.0.msix -Antes Fluira-5.2.1.msix
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: capturas-${{ matrix.en }}
+          path: capturas
