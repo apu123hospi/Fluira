@@ -1,4 +1,4 @@
-# El mismo programa, hecho con MinGW y con las herramientas de Microsoft, por el Defender de varios Windows limpios.
+# El programa que se quiere publicar, por el Defender de varios Windows limpios.
 name: Diagnóstico del Defender
 on:
   push:
@@ -10,9 +10,9 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        que: [{ exe: Fluira-ms.exe, nombre: ms }, { exe: Fluira-gnu.exe, nombre: gnu }]
+        que: [{ exe: Fluira.exe, nombre: fluira }]
         en: [{ os: windows-2025, modo: normal }, { os: windows-2025, modo: casa }, { os: windows-2022, modo: normal }]
-        vez: [1, 2, 3, 4]
+        vez: [1, 2, 3, 4, 5, 6]
     name: ${{ matrix.que.nombre }} ${{ matrix.en.os }} ${{ matrix.en.modo }} ${{ matrix.vez }}
     runs-on: ${{ matrix.en.os }}
     timeout-minutes: 15
