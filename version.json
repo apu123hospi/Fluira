@@ -1,28 +1,16 @@
 {
-  "version": "5.3.0",
-  "minimum": "5.3.0",
-  "file": "versiones/Fluira-5.3.0.exe",
+  "version": "5.3.1",
+  "minimum": "5.3.1",
+  "file": "versiones/Fluira-5.3.1.exe",
   "size": 29917184,
-  "sha256": "ff642e59fe787721cfe3201f60512a5248694145a0dfcc35187adaeab6776d09",
+  "sha256": "ba686232b41e4b64ff8e17d7cb4c11ce696e85b14ed21ce88610807c358d57b7",
   "date": "2027-01-01",
   "notes": [
-    "Cristal real: un cristal nuevo que deja ver lo que hay detrás de verdad y en directo, también con Wallpaper Engine. En Mi escritorio → Cristal, el botón «Cristal real en todo» lo pone de una vez en la barra, la isla, los avisos, las notificaciones, los widgets y la ventana.",
-    "Los avisos de Bloq Mayús, volumen y demás son más translúcidos con cualquier cristal oscuro.",
-    "Las notificaciones que enseña Fluira llevan el icono del programa que las manda, también las del propio Windows.",
-    "Las carpetas de Windows se pueden volver transparentes enteras, también «Inicio», la galería y el modo claro: en Windows → Carpetas, «Opacidad de la ventana».",
-    "La ventana de Fluira se abre sin el contorno que le ponía Windows alrededor.",
-    "Las estrellas fugaces no paran, y hay más.",
-    "La nieve se acumula mucho antes.",
-    "En la música en grande, al tocar en «Han sonado» un vídeo del navegador se abre en YouTube."
+    "Las estrellas fugaces van todas de derecha a izquierda.",
+    "La ventana de Fluira deja ver también las aplicaciones que tiene detrás, y no solo el fondo, con cualquier cristal menos el oscuro. Mientras, no sale en las capturas ni al compartir la pantalla: con «Oscuro», sí."
   ],
   "notes_en": [
-    "Real glass: a new glass that shows what's really behind it, live, with Wallpaper Engine too. In My desktop → Glass, the \"Real glass everywhere\" button puts it at once on the bar, the island, the alerts, the notifications, the widgets and the window.",
-    "The Caps Lock, volume and other alerts are more translucent with any dark glass.",
-    "The notifications Fluira shows carry the icon of the program that sends them, Windows' own included.",
-    "Windows folders can be made see-through as a whole, including Home, the gallery and light mode: in Windows → Folders, \"Window opacity\".",
-    "The Fluira window opens without the outline Windows used to put around it.",
-    "Shooting stars never stop, and there are more of them.",
-    "Snow piles up much sooner.",
-    "In the full-screen music, tapping a browser video under \"Played\" opens it on YouTube."
+    "All the shooting stars go from right to left.",
+    "The Fluira window now shows the apps behind it too, not just the background, with any glass except the dark one. Meanwhile, it doesn't appear in screenshots or when sharing the screen: with \"Dark\", it does."
   ]
 }

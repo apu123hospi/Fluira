@@ -51,7 +51,7 @@ Fluira 5 está escrita otra vez desde cero, en Rust. La dibuja entera tu tarjeta
 
 - **Se ve lo que hay detrás de verdad y en directo:** tu fondo, también el de Wallpaper Engine, y las demás ventanas.
 - **Con un botón,** en la barra, la isla, los avisos, las notificaciones, los widgets y la ventana. O solo donde lo quieras.
-- **Mientras lo lleva,** la ventana de Fluira no sale en las capturas ni al compartir la pantalla.
+- **La ventana de Fluira** deja ver lo de detrás con cualquier cristal menos «Oscuro». Mientras, no sale en las capturas ni al compartir la pantalla: con «Oscuro», sí.
 
 ### Las carpetas y las notificaciones de Windows
 
@@ -156,7 +156,12 @@ Las fotos son de la aplicación, con datos de ejemplo.
 
 ## Novedades
 
-### 5.3.0, la última
+### 5.3.1, la última
+
+- Las estrellas fugaces van todas de derecha a izquierda.
+- La ventana de Fluira deja ver también las aplicaciones que tiene detrás, y no solo el fondo, con cualquier cristal menos el oscuro. Mientras, no sale en las capturas ni al compartir la pantalla: con «Oscuro», sí.
+
+### 5.3.0
 
 - Cristal real: un cristal nuevo que deja ver lo que hay detrás de verdad y en directo, también con Wallpaper Engine. En Mi escritorio → Cristal, el botón «Cristal real en todo» lo pone de una vez en la barra, la isla, los avisos, las notificaciones, los widgets y la ventana.
 - Los avisos de Bloq Mayús, volumen y demás son más translúcidos con cualquier cristal oscuro.
@@ -524,7 +529,7 @@ Ejecutar de todas formas**.
 Hasta la 5.2.2 podía decir `Trojan:Win32/Bearfoos.A!ml` o `Bearfoos.B!ml` y quitar el archivo. Era un juicio automático de la nube de Microsoft sobre un programa nuevo y sin firma, no
 algo que hubiera encontrado dentro.
 
-- Desde la 5.2.3 compilamos Fluira con las herramientas de Microsoft. La 5.3.0 ha pasado antes de publicarla por el Defender de más de 50 Windows limpios y no ha saltado en ninguno. Con la 5.2.3, el mismo
+- Desde la 5.2.3 compilamos Fluira con las herramientas de Microsoft. La 5.3.1 ha pasado antes de publicarla por el Defender de 18 Windows limpios y no ha saltado en ninguno. Con la 5.2.3, el mismo
   código compilado como antes salía en la mitad.
 - Sigue sin llevar firma, así que no podemos asegurar que no salte nunca. Si te pasa, [comprueba tu descarga](#comprueba-tu-descarga): si la huella coincide, es el archivo que hemos publicado.
 - Para usarla igualmente, abre **Seguridad de Windows → Protección antivirus y contra amenazas → Historial de protección**, entra en el aviso y, en **Acciones**, elige **Restaurar** o

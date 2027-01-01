@@ -51,7 +51,7 @@ Fluira 5 has been written again from scratch, in Rust. Your graphics card draws 
 
 - **You see what is really behind it, live:** your background, Wallpaper Engine included, and the other windows.
 - **With one button,** on the bar, the island, the alerts, the notifications, the widgets and the window. Or only where you want it.
-- **While it is on,** the Fluira window doesn't show up in screenshots or when you share your screen.
+- **The Fluira window** shows what is behind it with any glass except "Dark". Meanwhile, it doesn't show up in screenshots or when you share your screen: with "Dark", it does.
 
 ### Windows folders and notifications
 
@@ -156,7 +156,12 @@ The pictures are from the app, with sample data.
 
 ## What's new
 
-### 5.3.0, the latest
+### 5.3.1, the latest
+
+- All the shooting stars go from right to left.
+- The Fluira window now shows the apps behind it too, not just the background, with any glass except the dark one. Meanwhile, it doesn't appear in screenshots or when sharing the screen: with "Dark", it does.
+
+### 5.3.0
 
 - Real glass: a new glass that shows what's really behind it, live, with Wallpaper Engine too. In My desktop → Glass, the "Real glass everywhere" button puts it at once on the bar, the island, the alerts, the notifications, the widgets and the window.
 - The Caps Lock, volume and other alerts are more translucent with any dark glass.
@@ -499,7 +504,7 @@ Because few people have downloaded it yet and it doesn't carry a paid certificat
 Up to 5.2.2 it could say `Trojan:Win32/Bearfoos.A!ml` or `Bearfoos.B!ml` and remove the file. It was an automatic verdict from Microsoft's cloud on a new, unsigned program, not something
 it had found inside.
 
-- Since 5.2.3 we build Fluira with Microsoft's own tools. Before publishing 5.3.0 we ran it through Defender on more than 50 clean Windows and none of them flagged it. With 5.2.3, the same code
+- Since 5.2.3 we build Fluira with Microsoft's own tools. Before publishing 5.3.1 we ran it through Defender on 18 clean Windows and none of them flagged it. With 5.2.3, the same code
   built the old way showed up on half of them.
 - It is still unsigned, so we can't promise it will never show up. If it does, [check your download](#check-your-download): if the hash matches, it is the file we published.
 - To use it anyway, open **Windows Security → Virus & threat protection → Protection history**, open the alert and, under **Actions**, choose **Restore** or **Allow on device**.
