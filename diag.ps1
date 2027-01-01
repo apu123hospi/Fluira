@@ -1,5 +1,5 @@
-# Cuenta, paso a paso, qué hace el Defender con un programa. No aprueba ni suspende: solo lo deja escrito.
-param([Parameter(Mandatory)] [string] $Exe, [string] $Modo = 'normal')
+﻿# Cuenta, paso a paso, qué hace el Defender con un programa. No aprueba ni suspende: solo lo deja escrito.
+param([Parameter(Mandatory)] [string] $Exe, [string] $Modo = 'normal', [switch] $SinAbrir)
 $ErrorActionPreference = 'Continue'
 $mp = "$env:ProgramFiles\Windows Defender\MpCmdRun.exe"
 $t0 = Get-Date
@@ -45,6 +45,7 @@ Start-Sleep 15
 Estado 'copiarlo a Descargas'
 $null = Corre 'mirar el archivo' "-Scan -ScanType 3 -File `"$suyo`" -DisableRemediation" 120
 Estado 'mirarlo sin abrirlo'
+if ($SinAbrir) { exit 0 }
 Unblock-File $suyo -ErrorAction SilentlyContinue
 try {
     $antes = Get-Date

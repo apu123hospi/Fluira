@@ -48,7 +48,8 @@ function Abre($modo, $como = '"way":"Tell","moved":true', $con = @()) {
     if ($con) { Start-Process "$sitio\Fluira.exe" $con -WorkingDirectory $sitio } else { Start-Process "$sitio\Fluira.exe" -WorkingDirectory $sitio }
     Start-Sleep 12
 }
-function Es-Nueva { (Get-FileHash "$sitio\Fluira.exe").Hash -eq $huella }
+# Mientras se cambia no se deja leer: todavía no.
+function Es-Nueva { try { (Get-FileHash "$sitio\Fluira.exe" -ErrorAction Stop).Hash -eq $huella } catch { $false } }
 function Limpio { -not (Test-Path "$sitio\Fluira.nueva.exe") }
 function Espera($segundos, [scriptblock] $que) { for ($i = 0; $i -lt $segundos; $i++) { if (& $que) { return $true }; Start-Sleep 1 }; $false }
 function Boton { [Vigia]::Click($script:v[0] + 890, $script:v[1] + 248) }
