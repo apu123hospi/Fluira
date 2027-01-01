@@ -16,8 +16,8 @@ function Foto($nombre) {
     $g = [System.Drawing.Graphics]::FromImage($f); $g.CopyFromScreen($z.Location, [System.Drawing.Point]::Empty, $z.Size); $g.Dispose()
     $f.Save("$salida\$nombre.png"); $script:foto = $f
 }
-# El color medio de la parte de abajo de la columna, donde no hay nada escrito.
-function Medio($v) { $r = 0; $g = 0; $b = 0; $n = 0; for ($x = 60; $x -lt 220; $x += 8) { for ($y = 130; $y -lt 190; $y += 8) { $p = $script:foto.GetPixel($v[0] + $x, $v[1] + $v[3] - $y); $r += $p.R; $g += $p.G; $b += $p.B; $n++ } }; , @([int]($r / $n), [int]($g / $n), [int]($b / $n)) }
+# El color medio de la columna, entre los nombres y la miniatura: ahí no hay nada escrito.
+function Medio($v) { $r = 0; $g = 0; $b = 0; $n = 0; for ($x = 60; $x -lt 220; $x += 8) { for ($y = 540; $y -lt 620; $y += 8) { $p = $script:foto.GetPixel($v[0] + $x, $v[1] + $y); $r += $p.R; $g += $p.G; $b += $p.B; $n++ } }; , @([int]($r / $n), [int]($g / $n), [int]($b / $n)) }
 function Abre($ajustes) {
     Get-Process Fluira -ErrorAction SilentlyContinue | Stop-Process -Force; Start-Sleep 2
     $ajustes | Set-Content "$suyo\ajustes.json"
@@ -27,8 +27,8 @@ function Abre($ajustes) {
 }
 function Gasta($texto) { $p = Get-Process -Id $script:yo; $antes = $p.TotalProcessorTime; Start-Sleep 5; $p = Get-Process -Id $script:yo; "$texto gasta $([int](($p.TotalProcessorTime - $antes).TotalMilliseconds / 50)) % de un núcleo, dibujando sin tarjeta gráfica; $([int]($p.WorkingSet64 / 1MB)) MB" }
 
-$fondo = Start-Process powershell -PassThru -WindowStyle Hidden '-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', "$PWD\fondo.ps1"; Start-Sleep 12; Foto 'fondo'
-$c = Medio @(300, 300, 900, 600); Mira ($c[2] -gt 100 -and $c[0] -gt $c[1]) "el fondo de mentira se ve: $c"
+$fondo = Start-Process powershell -PassThru -WindowStyle Hidden '-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', "$PWD\fondo.ps1" -RedirectStandardError "$salida\fondo.txt"; Start-Sleep 12; Foto 'fondo'; Get-Content "$salida\fondo.txt"
+$c = Medio @(1000, 300, 900, 600); Mira ($c[2] -gt 100 -and $c[0] -gt $c[1]) "el fondo de mentira se ve: $c"
 Abre '{"seen":true,"welcomed":true,"live":false,"tongue":"Spanish","comets":"None"}'
 Foto 'foto'; $c = Medio $v; "color: $c"
 Mira ($c[0] -gt $c[1] + 12) 'con «Translúcido» se ve el fondo del otro programa'

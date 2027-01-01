@@ -16,6 +16,7 @@ public class Fondo : Form {
     [DllImport("user32.dll")] static extern int GetWindowLong(IntPtr h, int i);
     [DllImport("user32.dll")] static extern int SetWindowLong(IntPtr h, int i, int v);
     [DllImport("user32.dll")] static extern bool SetLayeredWindowAttributes(IntPtr h, uint c, byte a, uint f);
+    [DllImport("user32.dll")] static extern bool SystemParametersInfo(uint a, uint b, IntPtr p, uint f);
     protected override bool ShowWithoutActivation { get { return true; } }
     delegate bool Each(IntPtr h, IntPtr l);
     int step; readonly bool moves;
@@ -36,7 +37,11 @@ public class Fondo : Form {
     protected override void OnShown(EventArgs e) {
         base.OnShown(e);
         IntPtr r, desk = FindWindow("Progman", null), host = IntPtr.Zero, icons = IntPtr.Zero;
+        // Con las animaciones apagadas, Windows no separa los iconos del fondo.
+        SystemParametersInfo(0x1043, 0, (IntPtr)1, 0);
+        SendMessageTimeout(desk, 0x052C, (IntPtr)0xD, IntPtr.Zero, 0, 1000, out r);
         SendMessageTimeout(desk, 0x052C, (IntPtr)0xD, (IntPtr)1, 0, 1000, out r);
+        System.Threading.Thread.Sleep(1000);
         EnumWindows((h, l) => { if (FindWindowEx(h, IntPtr.Zero, "SHELLDLL_DefView", null) != IntPtr.Zero && h != desk) host = FindWindowEx(IntPtr.Zero, h, "WorkerW", null); return true; }, IntPtr.Zero);
         if (host == IntPtr.Zero) { host = desk; icons = FindWindowEx(desk, IntPtr.Zero, "SHELLDLL_DefView", null); }
         // Hija de verdad, y de las que Windows mezcla: en los nuevos, si no, no se ve.
@@ -46,6 +51,7 @@ public class Fondo : Form {
         SetParent(Handle, host);
         var z = Screen.PrimaryScreen.Bounds;
         SetWindowPos(Handle, icons, 0, 0, z.Width, z.Height, 0x50);
+        Console.Error.WriteLine("padre " + host + ", iconos " + icons + ", escritorio " + desk + ", error " + Marshal.GetLastWin32Error());
     }
 
     public static void Pinta() { SetProcessDPIAware(); Application.Run(new Fondo(true)); }
