@@ -37,6 +37,7 @@ if (-not (Get-Process -Id $p.Id -ErrorAction SilentlyContinue)) { 'FALLO: se ha 
 (Foto 'antes').Dispose()
 $m = Mueve; Dice ($m[0] -gt 50) "el vídeo se mueve ($($m[0]))"; Dice ($m[1] -gt 5) "el GIF se mueve ($($m[1]))"
 $c = (Get-Process -Id $p.Id).CPU; Start-Sleep 10; $p.Refresh(); "procesador: {0:n1} % de un núcleo, {1:n0} MB" -f (((Get-Process -Id $p.Id).CPU - $c) * 10), ($p.WorkingSet64 / 1MB)
+if ($con -eq 'fondo') { $v = Foto ''; foreach ($i in 1..22) { Start-Sleep -Milliseconds 600; $n = Foto ''; "OK: $i  vídeo $(Cambia $v $n 130 130 260 260)  gif $(Cambia $v $n 530 130 120 120)  nota $(Cambia $v $n 110 510 300 130)  fondo $(Cambia $v $n 1000 600 500 300)  seg $((Get-Date).Second)"; $v.Dispose(); $v = $n } }
 if ($con -ne 'todo') { (Foto 'final').Dispose(); & $fallos; exit 0 }
 function Pulsa($x, $y) { [System.Windows.Forms.Cursor]::Position = New-Object System.Drawing.Point $x, $y; Start-Sleep 2; [Vigia]::Click($x, $y); Start-Sleep 3 }
 Pulsa 260 260; $m = Mueve; Dice ($m[0] -eq 0) "con un clic se para ($($m[0]))"; (Foto 'parado').Dispose()
