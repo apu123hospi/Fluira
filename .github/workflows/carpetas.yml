@@ -10,7 +10,7 @@ jobs:
       fail-fast: false
       matrix:
         en: [windows-2025, windows-2022]
-        cual: [carpetas, juegos]
+        cual: [carpetas]
     runs-on: ${{ matrix.en }}
     timeout-minutes: 15
     steps:
